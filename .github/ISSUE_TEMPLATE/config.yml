@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: Get help, or report a bug in the API
+    url: https://github.com/lukhed/yardage-hub-data#get-help
+    about: The API docs, then the lead developer on X (@LukeHeide1, faster) or theloopdiaries@gmail.com.
   - name: Fix a course's data (pars, tees, ratings, yardages, contact details)
     url: https://loopdiaries.com
     about: Find the course on Loop Diaries, then add its scorecard link or click "Suggest an edit". Changes are reviewed and credited to you.

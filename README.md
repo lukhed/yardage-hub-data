@@ -5,6 +5,7 @@
 - [API documentation](https://loopdiaries.com/developers/docs)
 - [Python client](https://github.com/lukhed/yardage-hub-python) (`pip install yardage-hub`)
 - [Data coverage dashboard](https://lukeheide.com/sports/yardage-hub/coverage)
+- [Get help](#get-help): stuck, or found a bug?
 
 Open golf course data for **16,000+ US courses**, free to use under the
 [Open Database License](#license). Every course has a location. Many also have contact details
@@ -23,6 +24,19 @@ spreadsheet or load into anything.
 >
 > **Built an app on yardage-hub?** [Open an issue](https://github.com/lukhed/yardage-hub-data/issues/new?template=app-listing.yml)
 > to have it listed under [Apps built on yardage-hub](#apps-built-on-yardage-hub).
+
+## Get help
+
+Stuck, or found a bug in the API or the data?
+
+1. **Start with the [API documentation](https://loopdiaries.com/developers/docs).** It covers
+   keys, every endpoint, limits, and errors.
+2. **Still stuck? Reach out to the lead developer:**
+   - On X: [@LukeHeide1](https://x.com/LukeHeide1) (faster)
+   - By email: [theloopdiaries@gmail.com](mailto:theloopdiaries@gmail.com)
+
+Say what you sent (the URL or call), what came back (the status and the response), and when.
+If it's about your key, send only its first few characters, never the whole key.
 
 ## How complete is the data
 

@@ -27,3 +27,9 @@ A free Loop Diaries account is needed to send edits, so they can be credited to 
 - An app you built on yardage-hub, to be listed in the README
   ([open an issue](https://github.com/lukhed/yardage-hub-data/issues/new?template=app-listing.yml)).
 - A problem with the files themselves (a broken CSV, a confusing column): open an issue.
+
+**Stuck, or found a bug in the API?** Start with the
+[API documentation](https://loopdiaries.com/developers/docs). Still stuck? Reach out to the lead
+developer on X, [@LukeHeide1](https://x.com/LukeHeide1) (faster), or by email,
+[theloopdiaries@gmail.com](mailto:theloopdiaries@gmail.com). See
+[Get help](README.md#get-help) for what to send.
