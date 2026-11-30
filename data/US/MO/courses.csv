@@ -104,7 +104,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 52766225-eb00-4254-b898-95b95e462ef7,relation/5897059,The Oaks,,course,,,active,,,,,,https://www.tan-tar-a.com/play/golf/courses/,,,,,MO,,US,38.1334929,-92.6962683,2026-10-11T15:12:36Z
 529f5bce-b7ae-49c5-9319-5158b0f431f9,relation/5429230,Pevely Farms Golf Course,,course,,,active,18,72,,,+1 636 938 7000,https://www.pevelyfarms.com/,https://www.pevelyfarms.com/course/scorecard/,,400 Lewis Road,Saint Louis,MO,63025,US,38.5257814,-90.5981432,2026-11-28T08:43:43Z
 52c5db56-fc69-4a0d-82ed-ee198ecd29b3,way/391405348,Moila Country Club,,course,,,active,,,,,+1 816 232 5129,https://www.moilacountryclub.com/,,,701 North Noyes Boulevard,St. Joseph,MO,64506,US,39.7728425,-94.820048,2026-10-11T15:12:15Z
-53380959-e075-40dd-b0cb-a45af72c3d7d,way/316101761,Winterstone Golf Course,,course,,,active,18,72,,,+1-816-257-5755,http://www.winterstonegolf.com/,,,17101 East Kentucky Road,Independence,MO,64058,US,39.1250818,-94.3787228,2026-10-11T15:06:24Z
+53380959-e075-40dd-b0cb-a45af72c3d7d,way/316101761,Winterstone Golf Course,,course,,,active,18,72,,,+1-816-257-5755,http://www.winterstonegolf.com/,https://www.winterstonegolf.com/About,,17101 East Kentucky Road,Independence,MO,64058,US,39.1250818,-94.3787228,2026-11-29T05:44:32Z
 53c8de69-6c3e-452f-a726-55465b26ddaa,relation/5981089,Rivercut Golf Course,,course,,,active,18,72,,,+1 417 891 1645,https://www.parkboard.org/935/Rivercut-Golf-Course,,,2850 West Farm Road 150,Springfield,MO,65810,US,37.1008791,-93.3421133,2026-10-11T15:12:36Z
 53c9c06c-a667-4e53-9a2d-553999d5f594,way/358461043,,,course,,,active,18,71,,,,,,,,,MO,,US,38.1913337,-92.689222,2026-10-11T15:12:14Z
 53f4547b-2838-4e05-b792-addb79aa91e7,way/210811931,Viburnum Golf & Country Club,,course,,,active,9,36,,,,,,,,,MO,,US,37.731257,-91.1114539,2026-10-11T15:12:03Z
@@ -166,7 +166,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 80a8d1c7-4e24-426e-ab7c-25fb59e89f7c,way/502915922,Highland Springs Country Club,,course,,,active,18,72,,,,https://www.highlandsprings.com/,,,,,MO,,US,37.1137765,-93.2164035,2026-10-30T17:04:48Z
 80f1fdce-3a57-4a85-b5de-d4308bc6e582,way/844385993,Piney Valley,,course,,,active,,,,,,,,,,,MO,,US,37.7349811,-92.0687396,2026-10-11T15:12:23Z
 8219aec9-7ff4-4152-8891-a5866f4d3aa3,relation/3939928,The Falls Golf Club,,course,,,active,18,71,,,+1-636-240-4653,https://www.fallsgolf.com/,https://fallsgolf.com/scorecard/,,1170 Turtle Creek Drive,O'Fallon,MO,63366,US,38.7895076,-90.7237109,2026-11-28T08:43:45Z
-835650c5-6fcb-446a-bd6e-4732496e80d1,way/481051543,Wolf Hollow Golf Club,,course,,,active,,,,,,https://www.wolfhollowgolf.com/,,,4504 Highway 100,Labadie,MO,63055,US,38.507072,-90.9238156,2026-10-11T15:12:17Z
+835650c5-6fcb-446a-bd6e-4732496e80d1,way/481051543,Wolf Hollow Golf Club,,course,,,active,18,71,,,,https://www.wolfhollowgolf.com/,https://www.wolfhollowgolf.com/course/,,4504 Highway 100,Labadie,MO,63055,US,38.507072,-90.9238156,2026-11-29T05:44:33Z
 83bdb462-5477-4531-8b6b-6827962a125f,way/390351834,,,course,,,active,,,,,,,,,,,MO,,US,38.6400743,-92.5813854,2026-10-11T13:30:44Z
 83c15080-c5b2-4e84-9260-98690fdb8b1c,way/1356728104,,,course,,,active,,,,,,,,,,,MO,,US,38.5222539,-90.4057272,2026-10-11T15:12:29Z
 854794a7-f53b-4a01-9eaf-a0a970343a85,way/497902966,MariMack Golf Complex,,par3,,,active,18,54,,,,,,,525 South Marimack Drive,Kearney,MO,64060,US,39.371535,-94.3503011,2026-10-11T15:12:17Z
@@ -237,7 +237,7 @@ b6e2e7c5-0dfe-4505-a1db-aa26625ca8ea,way/398022887,Gene Pray Memorial Golf Cours
 b72d67dd-5467-4422-be27-201a566a8c87,way/1085143863,,,course,,,active,,,,,,,,,,,MO,,US,38.6057631,-92.1698914,2026-10-11T15:12:24Z
 b744bbbb-4dc9-4c14-8cb7-e9a592234a0e,relation/5893754,The Club at Porto Cima,,course,,,active,18,72,,,,https://www.4seasonsresort.com/golf/club-porto-cima-en.html,,,,,MO,,US,38.1739709,-92.653761,2026-10-11T15:12:36Z
 b7661125-8858-49ab-a5bc-5ca6f7abc5e1,node/2838921442,Posse Course,,course,,,active,,,,,,,,,,,MO,,US,39.4213658,-94.5476547,2026-10-11T13:29:32Z
-b7819316-b160-4302-aa63-e38ff44cd92b,relation/9392550,Woods Fort Golf Course,,course,,,active,18,72,,,+1 636 528 0040,https://woodsfortgolf.com/,,,1 Country Club Drive,Troy,MO,63379,US,38.9930739,-90.9785763,2026-10-11T15:12:38Z
+b7819316-b160-4302-aa63-e38ff44cd92b,relation/9392550,Woods Fort Golf Course,,course,,,active,18,72,,,+1 636 528 0040,https://woodsfortgolf.com/,https://woodsfortgolf.com/scorecard/,,1 Country Club Drive,Troy,MO,63379,US,38.9930739,-90.9785763,2026-11-29T05:44:34Z
 b7a2ae3d-0bad-4774-833d-3624f5d066b1,relation/1424708,Tiffany Greens Golf Club,,course,,,active,18,,,,,https://tiffanygreensgolf.com/,,,,,MO,,US,39.280377,-94.6433335,2026-10-30T17:04:11Z
 b804bf97-3144-471b-bfbd-205a5fb747fa,way/385067034,Mozingo Lake Golf Course,,course,,,active,18,72,,,+1 660 562 3864,https://mozingolake.com/golf/,,,25055 Liberty Road,Maryville,MO,64468,US,40.3576199,-94.766348,2026-10-11T15:12:14Z
 b97c93be-2a0b-48c9-93f7-9f791fa641ef,way/397185479,,,course,,,active,,,,,,,,,,,MO,,US,37.5912357,-90.6136299,2026-10-11T13:30:44Z

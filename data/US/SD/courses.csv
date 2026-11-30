@@ -1,7 +1,7 @@
 id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,year_built,phone,website,scorecard_url,scorecard_image_url,address,city,state,postcode,country,lat,lon,updated_at
 00ba4b93-0110-4386-8f46-28ffeb1f302a,way/1347357290,Sutton Bay Golf Course,,course,,,active,18,72,,,,https://suttonbay.com/,,,,,SD,,US,44.9009776,-100.3656677,2026-11-27T19:59:22Z
 02d31580-667c-446c-866d-69423fde1b2d,relation/3286321,Elkhorn Ridge Golf Club,,course,,,active,18,72,,,+1-605-722-4653,https://elkhornridgeresort.com/golf,,,6845 Saint Onge Road,Spearfish,SD,57783,US,44.4797344,-103.7292882,2026-10-11T15:12:33Z
-04f7f89b-2fca-4edb-85fc-f9e36ae66068,relation/19976302,Northern Links Golf Course,,course,,,active,9,36,,,,,,,7701 North Cliff Avenue,Mapleton Township,SD,57104,US,43.6327067,-96.7165428,2026-10-11T13:31:51Z
+04f7f89b-2fca-4edb-85fc-f9e36ae66068,relation/19976302,Northern Links Golf Course,,course,,,active,9,36,,,,https://www.northernlinksgolfcourse.com/,,,7701 North Cliff Avenue,Mapleton Township,SD,57104,US,43.6327067,-96.7165428,2026-11-28T18:52:08Z
 07fdfb6e-ea13-48cc-9b85-99333f6ba21f,relation/17207913,Wild Oak Golf Course,,course,,,active,18,71,,,,https://wildoakgolfcourse.com/,,,2500 East 1st Avenue,Mitchell,SD,57301,US,43.7063336,-97.9857038,2026-10-11T15:12:43Z
 0d272d4b-2f0a-461c-9de4-faef1585b3e9,relation/5583936,Rocky Knolls Golf Course,,course,,,active,9,36,,,,https://www.rockyknollsgolfcourse.com/,,,,,SD,,US,43.7563153,-103.6231481,2026-11-27T19:58:33Z
 0d79fe94-c632-4fc8-9897-6444fadffb10,way/243220614,Belle Fourche Country Club,,course,,,active,9,,,,,https://www.bellefourchecountryclub.com/,,,,,SD,,US,44.6451037,-103.8637686,2026-11-27T19:55:12Z

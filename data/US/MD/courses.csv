@@ -38,7 +38,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 3d3b7985-41e8-4d07-878e-d7fc81355e94,way/767768597,Sherwood Forest,,course,,,active,,,,,,,,,,,MD,,US,39.0261915,-76.5436967,2026-10-11T15:12:21Z
 3d48c48c-9a2f-4430-bf27-6e7af8f5dc90,way/61148612,South River Golf Course,,course,,,active,,,,,,,,,,,MD,,US,38.9194168,-76.571401,2026-10-11T15:11:55Z
 3d877f7f-b64d-4dc8-a832-6e846c45585e,way/45759322,Burning Tree Country Club,,course,,,active,18,71,,,,,,,,,MD,,US,38.9979386,-77.1509062,2026-10-11T15:11:53Z
-3fa35321-53af-415b-b15f-4bc5b7f6e9c8,way/1322372200,The Courses at Andrews,,course,,,active,,,,,+1 301 736 4595,,,,4442 West Perimeter Road,Joint Base Andrews,MD,20762,US,38.7874928,-76.8873267,2026-10-11T15:12:29Z
+3fa35321-53af-415b-b15f-4bc5b7f6e9c8,way/1322372200,The Courses at Andrews,,course,,,active,,,,,+1 301 736 4595,https://thecoursesatandrews.com/,,,4442 West Perimeter Road,Joint Base Andrews,MD,20762,US,38.7874928,-76.8873267,2026-11-30T03:06:11Z
 410d7f7c-8e60-49ea-b6c7-823d8d21d266,way/45751311,Argyle Country Club,,course,,private,active,18,71,,,+1-301-598-5500,https://www.argylecc.net/,,,14600 Argyle Club Lane,Silver Spring,MD,20906,US,39.0969159,-77.0518834,2026-10-11T15:11:53Z
 45c15a27-8814-4ed4-a46f-ca4e29c1c95b,way/266489451,Renditions Golf Course,,course,,,active,18,72,,,+1-410-798-9798,https://www.renditionsgolf.com/,https://www.renditionsgolf.com/golf/course,,1380 West Central Avenue,Davidsonville,MD,21035,US,38.9191306,-76.6782216,2026-11-24T08:40:45Z
 4716d1ee-295f-4b34-b22d-05f07378a5b8,way/907803844,Congressional Country Club,,course,,,active,,,,,,https://www.ccclub.org/,,,8500 River Road,Besthesda,MD,20817,US,38.9944074,-77.1786101,2026-10-11T15:12:23Z
@@ -163,7 +163,7 @@ d217ed2d-2a8b-42dd-97b7-49a49fc8e8ee,relation/6435161,Pine Ridge Golf Course,,co
 d338e9e8-401a-4922-9182-53ca380163a0,relation/13248612,Bretton Woods Golf Course,,course,,,active,18,72,,,,,,,,,MD,,US,39.0733635,-77.3341165,2026-10-11T15:12:41Z
 d433de3c-228a-4faa-9149-40534216aa8c,way/45757694,PB Dye Golf Club,,course,,,active,18,72,,,,https://pbdyegolf.com/,,,,,MD,,US,39.2917869,-77.3424036,2026-10-28T17:21:15Z
 d6452ee1-eda9-4735-b0c4-9f5aed2b9810,way/45759323,Bethesda Country Club,,course,,,active,,,,,,https://www.bethesdacountryclub.org/,,,,,MD,,US,39.0158959,-77.1521748,2026-10-28T17:19:24Z
-d7a7a696-554e-4a88-b9ad-234d97ef7197,way/152627866,White Plains Golf Course,,course,,,active,18,70,,,,,,,1015 Saint Charles Parkway,White Plains,MD,20695,US,38.5725262,-76.9168222,2026-10-11T15:12:00Z
+d7a7a696-554e-4a88-b9ad-234d97ef7197,way/152627866,White Plains Golf Course,,course,,,active,18,70,,,,https://www.charlescountyparks.com/parks/white-plains-golf-course,,,1015 Saint Charles Parkway,White Plains,MD,20695,US,38.5725262,-76.9168222,2026-11-30T03:06:16Z
 d7fe606d-a2fb-48c6-a9b2-c3174c4d2559,way/298203496,Wetlands Golf Course,,course,,,active,18,71,,,+1-410-273-7488,https://www.golfwetlands.com/,,,740 Gilbert Road,Aberdeen,MD,21001,US,39.545563,-76.1855766,2026-10-11T15:12:10Z
 d8351637-ecd8-439d-a3a5-f3ad9567f576,way/553376775,Ocean Pines Golf Course,,course,,,active,,,,,,https://www.oceanpinesgolf.org/,,,,,MD,,US,38.390225,-75.1498278,2026-10-28T17:17:43Z
 d88a5579-421c-4862-8041-465b17d92931,way/52835762,Woodholme Country Club,,course,,,active,18,,,,,,,,,,MD,,US,39.3843038,-76.7457287,2026-10-11T15:11:55Z

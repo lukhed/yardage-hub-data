@@ -166,7 +166,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 362b24a4-1476-4c5e-af39-8ebf4842874d,way/1412310353,Riverhill Country Club,,course,,,active,18,72,,,,https://riverhillcc.com/golf/,,,,,TX,,US,30.0187608,-99.1344842,2026-10-11T15:12:29Z
 364c7acb-dd4b-457e-8a1d-862d0fc94462,way/178757547,,,course,,,active,,,,,,,,,,,TX,,US,32.7400037,-97.2970785,2026-10-11T15:12:01Z
 3675a747-f2ea-444f-b012-2d5ca295b1c6,relation/9081806,McAllen Country Club,,course,,,active,,,,,,,,,,,TX,,US,26.1764531,-98.2276562,2026-10-11T13:31:37Z
-371c5cd5-6ba4-4708-8a5d-d6bae34494ab,node/2881922828,Austin Country Club,,course,,,active,,,,,,,,,4408 Long Champ Drive,Austin,TX,78746,US,30.3428971,-97.7975095,2026-10-11T13:29:32Z
+371c5cd5-6ba4-4708-8a5d-d6bae34494ab,node/2881922828,Austin Country Club,,course,,,active,,,,,,https://www.austincountryclub.com/,,,4408 Long Champ Drive,Austin,TX,78746,US,30.3428971,-97.7975095,2026-11-29T19:15:27Z
 378c7d9b-a52d-414c-a3f3-c32db0fa7fc2,way/659783705,Indian Hills Country Club,,course,,,active,,,,,,,,,1313 O'Farrell Road,Atlanta,TX,75551,US,33.1089413,-94.1977734,2026-10-11T15:12:20Z
 37d3db84-54c7-429e-b03d-fba2fad1c9f4,way/402377947,The Links Course at The Odessa Country Club,,course,,,active,,,,,,,,,,,TX,,US,31.9124982,-102.2815462,2026-10-11T15:12:15Z
 38024ebd-336d-474d-b955-19fb9c20e91b,way/529269879,,,course,,,active,,,,,,,,,,,TX,,US,33.0415785,-96.8468234,2026-10-11T15:12:18Z
@@ -235,7 +235,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 4f327995-4c97-404b-9c41-522db9121316,way/302534362,Golf Club of Texas,,course,,,active,18,72,,,,https://www.golfcluboftexas.com/,,,13600 Briggs Ranch,San Antonio,TX,78245,US,29.385181,-98.7583014,2026-10-11T15:12:12Z
 4fc01f93-f296-44f6-9856-1b6237e34b97,way/468890985,Princedale Country Club,,course,,,active,9,36,,,,,,,,,TX,,US,33.003083,-94.9470768,2026-10-11T15:12:17Z
 4fc5e637-cf85-492a-9ffb-75a7f7b3aa86,relation/8766800,Weiskopf Course,,course,,,active,18,72,,,,,,,110 Somerton Drive,Montgomery,TX,77356,US,30.4247509,-95.6204701,2026-10-11T15:12:38Z
-502e4afe-d1e3-43ab-946b-131fcbb34357,way/1482734144,Avery Ranch Golf Club,,course,,,active,18,72,,,,,,,,,TX,,US,30.503561,-97.7702359,2026-10-11T15:12:29Z
+502e4afe-d1e3-43ab-946b-131fcbb34357,way/1482734144,Avery Ranch Golf Club,,course,,,active,18,72,,,,https://averyranch.com/,,,,,TX,,US,30.503561,-97.7702359,2026-11-29T19:15:34Z
 50d0ddeb-38e1-42bf-877f-e11b41f36d68,relation/19131633,Kissing Tree Golf Club,,course,,,active,18,71,,,+1-512-749-1031,https://www.kissingtreegolfclub.com/,,,201 Kissing Tree,San Marcos,TX,78666,US,29.8451021,-98.0002587,2026-10-11T15:12:45Z
 50d2ffc7-d2b9-418d-9dcd-bcfbc847c458,way/1553679251,Spring Ranch Golf & RV Club,,course,,,active,,,,,,,,,,,TX,,US,33.8543953,-100.8566105,2026-10-11T13:31:18Z
 513b1892-2ba4-4e40-b939-91aecc957134,way/299872279,Cross Timbers Golf Course,,course,,,active,18,72,,,+1-817-444-4940,https://www.crosstimbersgc.com/,,,1181 South Stewart Street,Azle,TX,76020,US,32.8799295,-97.5655751,2026-10-11T15:12:10Z

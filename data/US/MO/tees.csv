@@ -68,6 +68,10 @@ course_id,tee_key,name,color,total_yardage
 529f5bce-b7ae-49c5-9319-5158b0f431f9,red,Red,red,5140
 529f5bce-b7ae-49c5-9319-5158b0f431f9,white,White,white,6170
 529f5bce-b7ae-49c5-9319-5158b0f431f9,yellow,Yellow,yellow,5628
+53380959-e075-40dd-b0cb-a45af72c3d7d,blue,Blue,blue,4976
+53380959-e075-40dd-b0cb-a45af72c3d7d,gold,Gold,gold,6785
+53380959-e075-40dd-b0cb-a45af72c3d7d,red,Red,red,6266
+53380959-e075-40dd-b0cb-a45af72c3d7d,white,White,white,5651
 55a33275-c2b9-4d31-a7e7-89ec638ad563,blue,Blue,blue,6360
 55a33275-c2b9-4d31-a7e7-89ec638ad563,gold,Gold,gold,5671
 55a33275-c2b9-4d31-a7e7-89ec638ad563,red,Red,red,5141
@@ -94,6 +98,11 @@ course_id,tee_key,name,color,total_yardage
 8219aec9-7ff4-4152-8891-a5866f4d3aa3,green,Green,green,5212
 8219aec9-7ff4-4152-8891-a5866f4d3aa3,red,Red,red,4729
 8219aec9-7ff4-4152-8891-a5866f4d3aa3,white,White,white,5698
+835650c5-6fcb-446a-bd6e-4732496e80d1,championship-blue,Championship Blue,blue,6488
+835650c5-6fcb-446a-bd6e-4732496e80d1,forward-gold,Forward Gold,gold,5546
+835650c5-6fcb-446a-bd6e-4732496e80d1,forward-red,Forward Red,red,4913
+835650c5-6fcb-446a-bd6e-4732496e80d1,regulation-white,Regulation White,white,5934
+835650c5-6fcb-446a-bd6e-4732496e80d1,tournament-black,Tournament Black,black,6803
 86b7bc8e-1315-4459-a0a3-5f4a16b11c4c,b-w-combo,B/W Combo,,6183
 86b7bc8e-1315-4459-a0a3-5f4a16b11c4c,blue,Blue,blue,6616
 86b7bc8e-1315-4459-a0a3-5f4a16b11c4c,buffalo,Buffalo,,7036
@@ -162,6 +171,10 @@ b62f097f-90d7-4547-a954-b060fc71db54,purple,Purple,purple,4199
 b62f097f-90d7-4547-a954-b060fc71db54,red,Red,red,5130
 b62f097f-90d7-4547-a954-b060fc71db54,the-beast,The Beast,,7406
 b62f097f-90d7-4547-a954-b060fc71db54,white,White,white,6112
+b7819316-b160-4302-aa63-e38ff44cd92b,blue,Blue,blue,6536
+b7819316-b160-4302-aa63-e38ff44cd92b,gold,Gold,gold,5531
+b7819316-b160-4302-aa63-e38ff44cd92b,red,Red,red,4845
+b7819316-b160-4302-aa63-e38ff44cd92b,white,White,white,5964
 bb645132-8a1b-4373-8438-bef4845ac459,blue,Blue,blue,6534
 bb645132-8a1b-4373-8438-bef4845ac459,red,Red,red,4899
 bb645132-8a1b-4373-8438-bef4845ac459,white,White,white,5990

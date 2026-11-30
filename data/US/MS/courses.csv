@@ -24,7 +24,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 34fa166d-c153-49b9-b770-bffb401cbba9,way/300110059,Dogwood Hills Golf Club,,course,,,active,,,,,+1-228-392-9805,https://dogwoodhillsgolfclub.com/,,,17476 Dogwood Hills Drive,Biloxi,MS,39532,US,30.5446616,-89.0081483,2026-10-11T15:12:10Z
 35ade3f3-3dda-4ea5-89f9-da6fc889d1f5,way/941661963,Lake Caroline Golf Club,,course,,,active,,,,,,,,,,,MS,,US,32.546672,-90.1500295,2026-10-11T15:12:23Z
 3b55f22a-f662-4788-865a-bcc47098d0e5,way/205417521,,,course,,,active,,,,,,,,,,,MS,,US,30.3801216,-89.1381779,2026-10-11T15:12:03Z
-3cf054dc-e02d-4586-8b5d-26362f8f3c07,relation/3990654,Whisper Lake Country Club,,course,,,active,,,,,+1-601-853-0202,http://www.randywatkinsgolf.com/golf/proto/randywatkinsgolf2/wl_course/wl_course.htm,,,414 Annandale Parkway,Madison,MS,39110,US,32.4991402,-90.1862527,2026-10-11T15:12:35Z
+3cf054dc-e02d-4586-8b5d-26362f8f3c07,relation/3990654,Whisper Lake Country Club,,course,,,active,18,64,,,+1-601-853-0202,http://www.randywatkinsgolf.com/golf/proto/randywatkinsgolf2/wl_course/wl_course.htm,https://randywatkinsgolf.com/golf-courses/whisper-lake/,,414 Annandale Parkway,Madison,MS,39110,US,32.4991402,-90.1862527,2026-11-29T05:44:34Z
 40195bf0-0abb-4945-bc54-98ea6db0631e,way/166260032,,,course,,,active,,,,,,,,,,,MS,,US,30.4366259,-88.9766825,2026-10-11T15:12:01Z
 407a8b26-b1f0-4c6b-be95-06d4b49e97a8,way/1074815052,Greenville Golf Course,,course,,,active,,,,,,,,,,,MS,,US,33.4950933,-90.9924413,2026-10-11T15:12:24Z
 4181fdd9-935b-444c-bcdc-58b450fa3037,relation/2758286,Diamondhead Golf Club,,course,,,active,,,,,,,,,,,MS,,US,30.394516,-89.3664499,2026-10-11T15:06:43Z
@@ -41,7 +41,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 5bdc7f34-abe6-4522-be00-630b3145b2d9,way/1076823852,,,course,,,active,,,,,,,,,,,MS,,US,31.6791593,-89.6002845,2026-10-11T15:12:24Z
 5f08539b-4e6b-4ea0-9068-bcc60762f519,way/1430549640,The Meadows Golf and Driving Range,,practice,,,active,,,,,+1-601-940-1960,,,,110 Spell Lane,Florence,MS,39073,US,32.1347265,-90.0929284,2026-10-11T15:12:29Z
 62ccf89c-b52f-4cc0-9fc9-f0d76d302ac7,relation/2758295,,,course,,,active,,,,,,,,,,,MS,,US,30.3219814,-89.2780798,2026-10-11T15:12:33Z
-62ed6ca8-3127-4398-afd9-a1939f62a57a,relation/7158449,Cherokee Valley Golf Course,,course,,,active,,,,,+1 662 893 4444,https://www.olivebranchgolf.com/,,,6635 Crumpler Boulevard,Olive Branch,MS,38654,US,34.9538979,-89.8595962,2026-10-11T15:12:38Z
+62ed6ca8-3127-4398-afd9-a1939f62a57a,relation/7158449,Cherokee Valley Golf Course,,course,,,active,18,72,,,+1 662 893 4444,https://www.olivebranchgolf.com/,https://olivebranchgolf.com/scorecard/,,6635 Crumpler Boulevard,Olive Branch,MS,38654,US,34.9538979,-89.8595962,2026-11-29T05:44:35Z
 6501239c-de31-4d2a-a960-5a7e6af09658,way/1071097565,Wedgewood Golfer's Club,,course,,,active,18,72,,,,,,,,,MS,,US,34.9522782,-89.896752,2026-10-11T15:12:24Z
 65e0fef7-2d4f-44d5-b9a3-d13a5c0008e4,way/533470072,Ackia Golf Course,,course,,,active,,,,,,,,,,,MS,,US,33.9765297,-88.5010255,2026-10-11T13:30:51Z
 6714df22-9c34-462a-8e8d-3afeaed5f68a,way/342598347,The Ole Miss Golf Course,,course,,,active,18,72,,,+1-662-234-4816,https://theolemissgolfcourse.com,,,147 Golf Club Drive,Oxford,MS,38655,US,34.3897123,-89.5328085,2026-10-11T15:12:14Z
@@ -100,7 +100,7 @@ d84b56c6-01ac-4696-9ae2-d30f11ed0ac5,way/563973621,Green Oaks Golf Club,,course,
 d8a35544-66f0-4e61-b47b-1d21ab2f8264,way/468617802,Clarksdale Country Club,,course,,,active,18,71,,,+1 662 624 4170,http://clarksdalecountryclub.net/,,,,,MS,,US,34.2273815,-90.5767142,2026-10-11T15:12:17Z
 d93257ef-15e0-45c1-84e2-9d031d24d20a,way/486272544,,,course,,,active,,,,,,,,,,,MS,,US,32.7603312,-89.0861724,2026-10-11T15:06:29Z
 de7c1647-92eb-48a6-9c95-ff9c7d4ec8dc,way/590627072,Country Club of Canton,,course,,,active,18,72,,,+1 601 859 6359,https://countryclubofcanton.net/,,,183 Country Club Road,Canton,MS,39046,US,32.6085706,-89.9904514,2026-10-11T15:12:20Z
-e7356ec2-77cd-4093-8762-d2872ba0f7fd,way/486474423,Mississippi State University Golf Course,,course,,,active,18,71,,,+1-662-325-3028,https://www.golf.msstate.edu/,,,14279 Old Highway 82 East,Starkville,MS,39759,US,33.4826568,-88.7352102,2026-10-11T15:12:17Z
+e7356ec2-77cd-4093-8762-d2872ba0f7fd,way/486474423,Mississippi State University Golf Course,,course,,,active,18,71,,,+1-662-325-3028,https://www.golf.msstate.edu/,https://www.golf.msstate.edu/golf/scorecard,,14279 Old Highway 82 East,Starkville,MS,39759,US,33.4826568,-88.7352102,2026-11-29T05:44:36Z
 e7b5a40f-ddd6-457e-827b-d714b7df2596,relation/2758285,,,course,,,active,,,,,,,,,,,MS,,US,30.3858627,-89.3577212,2026-10-11T15:12:33Z
 e8775c4b-6d16-4e0f-91d6-15ffa1e9b938,way/590782421,,,course,,,active,,,,,,,,,,,MS,,US,32.7643506,-89.205667,2026-10-11T15:12:20Z
 ea62947a-6e9c-466d-8fe1-a120be568b2e,way/485763661,Duncan Park Golf,,course,,,active,,,,,+1 601 442 5955,http://cityofnatchez.us/Facilities/Facility/Details/Duncan-Park-Golf-21,,,,,MS,,US,31.540512,-91.3898914,2026-10-11T15:06:29Z

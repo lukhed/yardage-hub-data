@@ -1,14 +1,14 @@
 {
- "snapshot": "2026-11-28",
+ "snapshot": "2026-11-30",
  "license": "ODbL-1.0",
  "attribution": "yardage-hub (lukeheide.com/sports/yardage-hub). Contains information from OpenStreetMap (\u00a9 OpenStreetMap contributors), available under the ODbL.",
  "contribute": "https://lukeheide.com/sports/yardage-hub",
  "counts": {
   "courses": 16646,
-  "holes": 132721,
-  "tees": 5416,
-  "tee_ratings": 6549,
-  "tee_holes": 94394
+  "holes": 133182,
+  "tees": 5678,
+  "tee_ratings": 6875,
+  "tee_holes": 99074
  },
  "regions": {
   "US/AK": 25,
