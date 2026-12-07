@@ -379,7 +379,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 752c20fc-a37a-4a98-aec8-cde63e3c9e16,way/31191487,Dutchess Golf Club,,course,,,active,,,,,,,,,,,NY,,US,41.6666927,-73.9224562,2026-10-11T15:11:49Z
 7608ea9f-878c-4b28-bca1-0d7da1de6f1c,way/136437672,Parkview Fairways,,course,,,active,18,72,,,+1-585-657-7539,https://parkviewgc.com/,,,7100 Boughton Road,Victor,NY,14564,US,42.9335221,-77.4250287,2026-10-11T15:06:12Z
 7617c85d-7b62-4c28-ada7-419502d24c0b,way/1270606835,Lancaster Country Club,,course,,,active,18,72,,,+1-716-684-3700,https://www.lccny.com/,,,6061 Broadway Street,Lancaster,NY,14086,US,42.88952,-78.625006,2026-10-11T15:12:28Z
-76f5d75e-feb6-4ce8-8531-762844d8dbf7,way/1036171148,Sunnyside Par 3 Golf Course,,par3,,,active,9,27,,,,,,,170 Sunnyside Road,Queensbury,NY,12804,US,43.3736497,-73.6333902,2026-10-11T15:12:24Z
+76f5d75e-feb6-4ce8-8531-762844d8dbf7,way/1036171148,Sunnyside Par 3 Golf Course,,par3,,,active,18,54,,,,https://www.sunnysidepar3.com/,https://images.squarespace-cdn.com/content/v1/5c699688ab1a62663ac18941/8a1292b1-856d-4878-aace-657ce4b42d95/Untitled+3.jpg?format=750w,,170 Sunnyside Road,Queensbury,NY,12804,US,43.3736497,-73.6333902,2026-12-04T05:39:12Z
 7775afe2-0f65-4094-a122-f2238532ebcf,way/32073479,Rockland Country Club,,course,,,active,,,,,,https://www.rocklandcountryclub.org/,,,,,NY,,US,41.023037,-73.9225277,2026-11-09T21:29:22Z
 78381336-58f1-4217-a731-17d835709a21,way/136629922,,,course,,,active,,,,,,,,,,,NY,,US,42.0133913,-76.5588826,2026-10-11T15:12:00Z
 78744871-1279-4a0b-89a2-9a22961c7499,way/142514393,Fox Run Golf Club,,course,,,active,,,,,,https://www.foxrungolf.club/,,,,,NY,,US,42.9968496,-74.3226433,2026-11-06T17:56:30Z
@@ -554,7 +554,7 @@ aa085901-50b2-4767-abb4-4803f469c8d2,way/139557144,Greenwood Golf Course,,course
 aad0addb-f2f9-4d66-9db3-acd8b74a671f,relation/3105637,Oak Hill Country Club,,course,,private,active,,,,,,https://oakhillcc.com/,,,,,NY,,US,43.1119061,-77.5339623,2026-11-10T18:39:58Z
 aadf3498-cee4-4cc2-a377-48772211ecde,way/200734181,Sag Harbor Golf Course,,course,,,active,,,,,,,,,,,NY,,US,40.9972272,-72.2614644,2026-10-11T13:30:07Z
 abf0ee47-ec38-4f6a-a9b7-f1ad8968f106,way/135966313,Big Oak Public Golf Course,,course,,,active,18,70,,,,,,,,,NY,,US,42.90782,-76.9671131,2026-10-11T13:29:54Z
-abfe030d-9220-44d0-975d-6180564a655f,relation/19559552,South Fork Country Club,,course,,,active,,,,,,,,,730 Old Stone Highway,Amagansett,NY,,US,40.9831075,-72.1336752,2026-10-11T15:12:45Z
+abfe030d-9220-44d0-975d-6180564a655f,relation/19559552,Amagansett Golf Club,,course,,private,active,,,,,,https://www.amagansettgc.net/,,,730 Old Stone Highway,Amagansett,NY,,US,40.9831075,-72.1336752,2026-12-04T03:35:09Z
 ac12aec9-28a2-405b-903e-97d46af6479b,way/1350910917,,,course,,,active,,,,,,,,,,,NY,,US,42.5146446,-78.9064226,2026-10-11T13:31:14Z
 ac1a3253-3984-44ae-ab47-db4f8f545aec,way/136643363,Ely Park Golf Course,,course,,,active,,,,,,http://www.elyparkgolf.com,,,67 Ridge St,Binghamton,NY,13905,US,42.1218543,-75.9229859,2026-10-11T15:12:00Z
 ac932928-bb03-41d1-9342-0321c4ee26e5,way/136329837,Cragie Brae,,course,,,active,18,72,,,+1 585-889-1440,https://cragiebrae.com/,,,4391 Union Street,Scottsville,NY,14546,US,43.0439789,-77.7991936,2026-10-11T15:12:00Z
@@ -678,7 +678,7 @@ d37f8941-c310-45c3-abfd-00fa55abaedb,way/1163123867,Winged Pheasant / The Roc Co
 d3879a08-794b-40da-95bf-69d2e0a999fc,way/196723908,,,course,,,active,,,,,,,,,,,NY,,US,40.9498373,-72.6826109,2026-10-11T13:30:03Z
 d3d28209-cb60-41dc-8a57-7acf31fee094,way/136707274,Hyde Park Municipal Golf Course,,course,,,active,,,,,,https://niagarafallsusa.org/golfcourse.cfm,,,,,NY,,US,43.1061208,-79.0153807,2026-10-11T15:12:00Z
 d3f677cd-1a52-448b-9cbe-9327d8e47bda,relation/18083135,Golden Oak Golf Course,,course,,,active,18,70,,,+1-607-655-3217,https://goldenoakgolfcourse.com/,,,679 NY-79,Windsor,NY,,US,42.0391964,-75.6189749,2026-10-11T15:12:45Z
-d3f8e1f4-19dc-4e33-8f7a-11c2512844ad,way/62254087,Schenectady Municipal Golf Course,,course,,,active,,,,,+1-518-382-5155,,,,400 Oregon Avenue,Schenectady,NY,12304,US,42.7893883,-73.8979793,2026-10-11T15:11:55Z
+d3f8e1f4-19dc-4e33-8f7a-11c2512844ad,way/62254087,Schenectady Municipal Golf Course,,course,,,active,18,72,,,+1-518-382-5155,https://smgc.golf/,https://smgc.golf/wp-content/uploads/2021/04/New-Scorecard-scaled-e1619453115332.jpg,,400 Oregon Avenue,Schenectady,NY,12304,US,42.7893883,-73.8979793,2026-12-03T05:39:42Z
 d54eb5f8-6871-47ba-b15a-8ff91293eaff,way/308478297,Brynwood Golf & Country Club,,course,,,active,,,,,+1-914-273-9300,http://www.brynwoodclub.com/,,,568 Bedford Road,Armonk,NY,10504,US,41.1479838,-73.689155,2026-10-11T15:12:12Z
 d5d647ea-0fd2-484c-9553-1b428e9c27a7,node/5616067006,Peninsula Golf Club,,course,,,active,,,,,,https://peninsulagolfny.com/,,,,,NY,,US,40.6592646,-73.4393675,2026-11-08T17:02:08Z
 d5f7d6cf-75cf-4540-ae77-be6f2ef6a8ea,node/12336867753,Tappan Golf Center,,course,,,active,,,,,+1 845-359-0642,https://www.clostergolfcenter.com/,,,116 New York 303,Tappan,NY,10983,US,41.033587,-73.9462382,2026-10-11T13:29:32Z

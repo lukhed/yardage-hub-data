@@ -3,6 +3,15 @@ course_id,tee_key,name,color,total_yardage
 03e78c9a-4a48-4ede-8c26-c5b85b1a9a70,gold,Gold,gold,5329
 03e78c9a-4a48-4ede-8c26-c5b85b1a9a70,gray,Gray,gray,5828
 03e78c9a-4a48-4ede-8c26-c5b85b1a9a70,white,White,white,6378
+0aea4d94-4128-424a-882a-171a4e3d7c59,black,Black,black,7042
+0aea4d94-4128-424a-882a-171a4e3d7c59,black-blue,Black/Blue,,6746
+0aea4d94-4128-424a-882a-171a4e3d7c59,blue,Blue,blue,6536
+0aea4d94-4128-424a-882a-171a4e3d7c59,blue-white,Blue/White,,6345
+0aea4d94-4128-424a-882a-171a4e3d7c59,gold,Gold,gold,5376
+0aea4d94-4128-424a-882a-171a4e3d7c59,gold-green,Gold/Green,,5080
+0aea4d94-4128-424a-882a-171a4e3d7c59,green,Green,green,4744
+0aea4d94-4128-424a-882a-171a4e3d7c59,white,White,white,5993
+0aea4d94-4128-424a-882a-171a4e3d7c59,white-gold,White/Gold,,5639
 0be3f48b-59d4-48f4-bd20-6940f8a74cdc,blue,Blue,blue,3145
 0be3f48b-59d4-48f4-bd20-6940f8a74cdc,gold,Gold,gold,2609
 0be3f48b-59d4-48f4-bd20-6940f8a74cdc,red,Red,red,2448
@@ -17,6 +26,8 @@ course_id,tee_key,name,color,total_yardage
 0f8c449f-b164-43e0-948e-68b671553c48,gold,Gold,gold,5839
 0f8c449f-b164-43e0-948e-68b671553c48,red,Red,red,5219
 0f8c449f-b164-43e0-948e-68b671553c48,white,White,white,6353
+160576a2-8c7d-4f24-948d-79da9f706435,red,Red,red,5258
+160576a2-8c7d-4f24-948d-79da9f706435,white,White,white,6154
 28077b7f-fed8-4472-8002-ca87851f8290,blue,Blue,blue,6563
 28077b7f-fed8-4472-8002-ca87851f8290,gold,Gold,gold,5149
 28077b7f-fed8-4472-8002-ca87851f8290,red,Red,red,4946
@@ -35,6 +46,11 @@ course_id,tee_key,name,color,total_yardage
 338f2a20-5aa3-4644-912d-cde62a41a997,silver,Silver,silver,7126
 338f2a20-5aa3-4644-912d-cde62a41a997,white,White,white,6046
 338f2a20-5aa3-4644-912d-cde62a41a997,white-gold,White/Gold,,5679
+3919459f-fe79-4fba-8885-337eba99d57d,black,Black,black,6330
+3919459f-fe79-4fba-8885-337eba99d57d,combo,Combo,,5724
+3919459f-fe79-4fba-8885-337eba99d57d,gold,Gold,gold,6639
+3919459f-fe79-4fba-8885-337eba99d57d,green,Green,green,6979
+3919459f-fe79-4fba-8885-337eba99d57d,silver,Silver,silver,5236
 3c2e4bcb-768f-4aa2-be24-27a94e1fae35,black,Black,black,6323
 3c2e4bcb-768f-4aa2-be24-27a94e1fae35,combo,Combo,,6077
 3c2e4bcb-768f-4aa2-be24-27a94e1fae35,red,Red,red,4805

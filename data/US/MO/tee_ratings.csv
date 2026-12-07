@@ -16,6 +16,10 @@ course_id,tee_key,gender,par,rating,slope
 1b52ccf5-f8e7-4bc0-959a-bde54ea4dad3,gold,F,72,70.8,118
 1b52ccf5-f8e7-4bc0-959a-bde54ea4dad3,gold,M,72,63.3,99
 1b52ccf5-f8e7-4bc0-959a-bde54ea4dad3,white,,72,68.2,117
+1eb1ca32-548e-4b41-905d-9ce8f3c03f34,blue,,71,70.2,117
+1eb1ca32-548e-4b41-905d-9ce8f3c03f34,gold,,71,65.1,106
+1eb1ca32-548e-4b41-905d-9ce8f3c03f34,red,,71,68.4,112
+1eb1ca32-548e-4b41-905d-9ce8f3c03f34,white,,71,68.9,114
 223ceafd-cfc7-4020-bc6d-159792e7da1c,black,,72,,
 223ceafd-cfc7-4020-bc6d-159792e7da1c,bronze,,72,,
 223ceafd-cfc7-4020-bc6d-159792e7da1c,red,,72,,

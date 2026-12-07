@@ -59,7 +59,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 7b654a1d-cafc-4511-927e-9037ab16410d,way/300114519,The Country Club of Jackson,,course,,,active,18,72,,,+1-601-956-1411,https://www.ccjackson.com/,,,345 Saint Andrews Drive,Jackson,MS,39211,US,32.3957326,-90.0973009,2026-10-11T13:30:27Z
 7ec9d78a-e9c1-437f-8f66-96663ccd1fd3,way/486974284,,,course,,,active,,,,,,,,,,,MS,,US,34.3009766,-89.9349921,2026-10-11T15:12:17Z
 7ef54794-7751-4d33-9e70-3e509bfe96cb,way/1273350011,Canebrake Country Club,,course,,,active,18,71,,,+1-601-271-2010,https://canebrakecountryclub.com/golf/,,,1 Cane Drive,Hattiesburg,MS,39402,US,31.3279218,-89.469166,2026-10-11T15:12:28Z
-7fe67810-effe-4220-8a3c-58d71cd1fa5c,way/1083072485,Greenville Golf & Country Club,,course,,,active,,,,,,,,,2476 MS-1,Greenville,MS,38701,US,33.3508828,-91.0355194,2026-10-11T15:12:24Z
+7fe67810-effe-4220-8a3c-58d71cd1fa5c,way/1083072485,Greenville Golf & Country Club,,course,,,active,,,,,,https://ggccgolf.com,,,2476 MS-1,Greenville,MS,38701,US,33.3508828,-91.0355194,2026-12-01T00:35:41Z
 80ce8bb9-80f6-4b0c-98fc-46b853976265,way/1311536444,Chadwick Lake Disc Golf Course,,disc,,,active,,,,,,,,,,,MS,,US,33.4636328,-88.7906938,2026-10-11T15:12:29Z
 82b074ab-8864-4959-9ed6-5d8a7816bfed,way/705631151,Big Oaks Colf Course,,course,,,active,18,71,,,,,,,,,MS,,US,34.3082732,-88.690274,2026-10-11T15:12:21Z
 84440284-bf04-4747-a742-f3e88572d8b3,node/11644692572,,,course,,,active,,,,,,,,,,,MS,,US,33.5795028,-88.6182302,2026-10-11T13:29:32Z

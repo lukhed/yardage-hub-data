@@ -4,7 +4,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 05730321-1b59-418b-9268-47487bcf99aa,node/2710805018,Hunewills Mason Valley Country Club,,course,,,active,,,,,+1-775-463-3300,,,,111 Yerington Road (NV 208),Yerington,NV,89447,US,38.9670991,-119.1640914,2026-10-11T13:29:32Z
 065b7c76-dd7f-407a-bb50-863d6c544ae1,way/232819008,Stallion Mountain,,course,,private,active,,,,,,,,,,,NV,,US,36.1226078,-115.048268,2026-10-11T15:12:03Z
 06ac552b-0c8f-45a4-91a7-fea2d3c59286,way/443760894,,,course,,,active,18,71,,,,,,,,,NV,,US,39.1005128,-119.8427152,2026-10-11T15:06:28Z
-06b79dc6-924d-46a7-a3ea-4dc33e3e656a,way/228175139,Chimney Rock Municipal Golf Course,,course,,,active,,,,,+1-775-752-3928,,,,750 Ventosa,Wells,NV,89835,US,41.0998338,-114.9738626,2026-10-11T15:06:16Z
+06b79dc6-924d-46a7-a3ea-4dc33e3e656a,way/228175139,Chimney Rock Municipal Golf Course,,course,,,active,,,,,+1-775-752-3928,https://cityofwellsnv.com/community-events/recreation-filler-page/golf-course/,,,750 Ventosa,Wells,NV,89835,US,41.0998338,-114.9738626,2026-12-03T03:01:49Z
 07952860-a536-4abe-9bcd-bb34879549ba,way/201812570,Desert Rose Golf Course,,course,,private,active,,,,,+1-702-431-4653,,,,5483 Club House Drive,Las Vegas,NV,89142,US,36.1463761,-115.0569558,2026-10-11T15:12:03Z
 0aa55ba3-0909-4daf-89a6-bfa270ab2ebd,way/63521167,Edgewood Tahoe Golf Course,,course,,,active,18,73,,,+1 775-588-3566,https://www.edgewoodtahoe.com/,,,100 Lake Parkway,Lake Tahoe,NV,89449,US,38.9679364,-119.9435582,2026-10-11T15:11:55Z
 0ab79fb4-ca72-477e-b302-e015a01af3f9,way/1188773660,Durango Hills Golf Club,,course,,,active,18,59,,,+1-702-229-4653,https://www.durangohillsgolf.com/,,,3501 North Durango Drive,Las Vegas,NV,89129,US,36.2228264,-115.2824389,2026-10-11T15:12:27Z

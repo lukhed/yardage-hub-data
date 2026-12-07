@@ -1,0 +1,69 @@
+course_id,tee_key,name,color,total_yardage
+0fa4dc88-57ba-4f80-8fad-8233aa8f37b2,blue,Blue,blue,6155
+0fa4dc88-57ba-4f80-8fad-8233aa8f37b2,red,Red,red,5251
+0fa4dc88-57ba-4f80-8fad-8233aa8f37b2,white,White,white,5921
+1015c255-549b-4090-82d1-6dd53270b7b0,black,Black,black,7169
+1015c255-549b-4090-82d1-6dd53270b7b0,blue,Blue,blue,6352
+1015c255-549b-4090-82d1-6dd53270b7b0,forward,Forward,,3957
+1015c255-549b-4090-82d1-6dd53270b7b0,orange,Orange,orange,6737
+1015c255-549b-4090-82d1-6dd53270b7b0,red,Red,red,4977
+1015c255-549b-4090-82d1-6dd53270b7b0,white,White,white,5838
+285678e9-87c9-4789-b6e5-54564252cb7a,blue,Blue,blue,3313
+285678e9-87c9-4789-b6e5-54564252cb7a,gold,Gold,gold,2287
+285678e9-87c9-4789-b6e5-54564252cb7a,red,Red,red,2817
+285678e9-87c9-4789-b6e5-54564252cb7a,white,White,white,3184
+4824e45f-58c8-4a5d-98ad-380e7545f569,black,Black,black,6242
+4824e45f-58c8-4a5d-98ad-380e7545f569,gold,Gold,gold,5584
+4824e45f-58c8-4a5d-98ad-380e7545f569,red,Red,red,4816
+4824e45f-58c8-4a5d-98ad-380e7545f569,white,White,white,5933
+50793339-6795-49fa-ad56-2c8dc615f1bb,i,I,,7213
+50793339-6795-49fa-ad56-2c8dc615f1bb,ii,II,,6604
+50793339-6795-49fa-ad56-2c8dc615f1bb,iii,III,,6035
+50793339-6795-49fa-ad56-2c8dc615f1bb,iv,IV,,4721
+510abafe-c2bb-480a-863e-037b43c11302,blue,Blue,blue,5700
+510abafe-c2bb-480a-863e-037b43c11302,filly-red,Filly/Red,red,4411
+510abafe-c2bb-480a-863e-037b43c11302,gold,Gold,gold,6205
+510abafe-c2bb-480a-863e-037b43c11302,stallion-black,Stallion/Black,black,6500
+510abafe-c2bb-480a-863e-037b43c11302,white,White,white,5114
+7e6053f2-145b-4650-ab99-e0f81e16c5ff,ladies-red,Ladies' Red,red,4399
+7e6053f2-145b-4650-ab99-e0f81e16c5ff,men-s-blue,Men's Blue,blue,5798
+7e6053f2-145b-4650-ab99-e0f81e16c5ff,men-s-gold,Men's Gold,gold,6508
+7e6053f2-145b-4650-ab99-e0f81e16c5ff,men-s-white,Men's White,white,5104
+8531e764-3b16-458a-9cd0-ecfe5ce080f3,blue,Blue,blue,6309
+8531e764-3b16-458a-9cd0-ecfe5ce080f3,gold,Gold,gold,5424
+8531e764-3b16-458a-9cd0-ecfe5ce080f3,red,Red,red,5367
+8531e764-3b16-458a-9cd0-ecfe5ce080f3,white,White,white,6050
+8c66e199-6019-4147-9b60-f14c87570666,blue,Blue,blue,5770
+8c66e199-6019-4147-9b60-f14c87570666,red,Red,red,4816
+8c66e199-6019-4147-9b60-f14c87570666,white,White,white,5418
+a633fc81-811a-48d9-a061-ee8a74db4e56,1,#1,,7079
+a633fc81-811a-48d9-a061-ee8a74db4e56,1-2,#1/2,,6792
+a633fc81-811a-48d9-a061-ee8a74db4e56,2,#2,,6553
+a633fc81-811a-48d9-a061-ee8a74db4e56,2-3,#2/3,,6237
+a633fc81-811a-48d9-a061-ee8a74db4e56,3,#3,,5837
+a633fc81-811a-48d9-a061-ee8a74db4e56,4,#4,,4831
+d844c031-f843-47c6-867e-b2cec2dfa1be,black,Black,black,6540
+d844c031-f843-47c6-867e-b2cec2dfa1be,blue,Blue,blue,6239
+d844c031-f843-47c6-867e-b2cec2dfa1be,red,Red,red,5025
+d844c031-f843-47c6-867e-b2cec2dfa1be,white,White,white,5813
+d844c031-f843-47c6-867e-b2cec2dfa1be,white-red,White/Red,,5571
+e2f96861-e31e-4b1b-b4ad-5e261a4f8130,black,Black,black,6408
+e2f96861-e31e-4b1b-b4ad-5e261a4f8130,blue,Blue,blue,6142
+e2f96861-e31e-4b1b-b4ad-5e261a4f8130,red,Red,red,5292
+e2f96861-e31e-4b1b-b4ad-5e261a4f8130,white,White,white,5880
+e44e8acd-c54d-4877-9644-2b74734335b9,red,Red,red,4982
+e44e8acd-c54d-4877-9644-2b74734335b9,white,White,white,5285
+e61dc265-b8c9-4654-b7b0-9f20f5e0a56c,blue,Blue,blue,6407
+e61dc265-b8c9-4654-b7b0-9f20f5e0a56c,forward,Forward,,5464
+e61dc265-b8c9-4654-b7b0-9f20f5e0a56c,white,White,white,6083
+e8d74950-6963-402e-8369-7efa16bd8a87,blue,Blue,blue,2708
+e8d74950-6963-402e-8369-7efa16bd8a87,gold,Gold,gold,2261
+e8d74950-6963-402e-8369-7efa16bd8a87,red,Red,red,2261
+e8d74950-6963-402e-8369-7efa16bd8a87,white,White,white,2612
+f17495b3-8286-47a5-b445-de38aea3e431,ladies-red,Ladies' Red,red,1558
+f17495b3-8286-47a5-b445-de38aea3e431,regular-white,Regular White,white,1660
+f2059e70-984d-4d6f-8cfa-d5f04d3af80d,i,I,,6998
+f2059e70-984d-4d6f-8cfa-d5f04d3af80d,ii,II,,6676
+f2059e70-984d-4d6f-8cfa-d5f04d3af80d,iii,III,,6289
+f2059e70-984d-4d6f-8cfa-d5f04d3af80d,iv,IV,,5719
+f2059e70-984d-4d6f-8cfa-d5f04d3af80d,v,V,,4961

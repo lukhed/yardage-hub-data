@@ -63,7 +63,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 84979394-2eb5-4292-adbf-d125c5a9c39e,way/457740099,,,course,,,active,,,,,,,,,,,ND,,US,46.4588349,-98.3748341,2026-10-11T13:30:48Z
 878d0ed5-a174-4b6b-8869-c786e47e5fe9,way/524281134,Hettinger Country Club,,course,,,active,9,36,,,,https://www.hettingercountryclub.net/,,,,,ND,,US,45.9555143,-102.6035436,2026-10-31T16:12:13Z
 88562cbe-9abd-4653-9c86-160f948c654d,way/499194319,,,course,,,active,,,,,,,,,,,ND,,US,48.3513446,-100.4019794,2026-10-11T15:06:30Z
-88573c26-758f-4896-a5ce-1fe0ef141fc2,way/97708259,El Zagal Golf Course,,course,,,active,9,28,,,+1 701-232-8156,,,,1400 Elm Street N,Fargo,ND,58102,US,46.8966363,-96.779352,2026-10-11T15:11:55Z
+88573c26-758f-4896-a5ce-1fe0ef141fc2,way/97708259,El Zagal Golf Course,,course,,,active,9,28,,,+1 701-232-8156,https://www.fargogolf.net/el-zagal/,,,1400 Elm Street N,Fargo,ND,58102,US,46.8966363,-96.779352,2026-12-01T00:47:52Z
 8d16a9c9-77db-455e-980e-9108ec8ed211,way/502156161,,,course,,,active,,,,,,,,,,,ND,,US,48.692637,-102.0957381,2026-10-11T15:06:30Z
 8d553fcd-0743-4f84-96d3-ce535bfbf9df,relation/5715634,,,course,,,active,,,,,,,,,,,ND,,US,46.233402,-97.6756772,2026-10-11T13:31:32Z
 900f1db0-b3a7-4e13-8d32-afa7b2a6e19e,way/504453161,,,course,,,active,9,36,,,,,,,,,ND,,US,48.8620471,-100.4180966,2026-10-11T15:12:18Z

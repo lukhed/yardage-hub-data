@@ -10,13 +10,13 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 07fd43c1-b98b-4e00-8b8e-12bfeddfadf7,way/445345628,Chappell Golf Course,,course,,,active,,,,,+1 308 874 2729,https://www.chappellne.org/9-hole-golf-course,,,,,NE,,US,41.0803528,-102.4617516,2026-10-11T15:12:15Z
 0a68b18c-8e3e-4f5b-9590-9f72c0b3be0f,way/447608554,,,course,,,active,9,36,,,,,,,,,NE,,US,42.4202182,-97.0934838,2026-10-11T13:30:44Z
 0cfcdaaa-2eb2-4679-b40c-eb7654dd9df5,way/183501579,Champions Run Country Club,,course,,,active,,,,,,https://www.championsomaha.com/Public/Champions-Run-6.html,,,,,NE,,US,41.2890723,-96.1291671,2026-10-11T15:12:01Z
-0fa4dc88-57ba-4f80-8fad-8233aa8f37b2,relation/6292447,Hidden Valley Golf Club,,course,,,active,18,70,,,+1-402-483-2532,https://www.hiddenvalleylincoln.com/,,,10501 Pine Lake Road,Lincoln,NE,68526,US,40.7369873,-96.5705345,2026-10-11T15:06:47Z
-1015c255-549b-4090-82d1-6dd53270b7b0,way/261168037,Beatrice Country Club,,course,,,active,18,72,,,+1-402-223-2710,https://www.beatricecc.com/,,,,,NE,,US,40.2391265,-96.7330931,2026-10-11T15:12:05Z
+0fa4dc88-57ba-4f80-8fad-8233aa8f37b2,relation/6292447,Hidden Valley Golf Club,,course,,,active,18,70,,,+1-402-483-2532,https://www.hiddenvalleylincoln.com/,https://hiddenvalleylincoln.com/about/,,10501 Pine Lake Road,Lincoln,NE,68526,US,40.7369873,-96.5705345,2026-12-01T08:47:55Z
+1015c255-549b-4090-82d1-6dd53270b7b0,way/261168037,Beatrice Country Club,,course,,,active,18,72,,,+1-402-223-2710,https://www.beatricecc.com/,https://www.beatricecc.com/golf/course,,,,NE,,US,40.2391265,-96.7330931,2026-12-01T08:47:56Z
 128d7425-c42e-4901-b3ce-f3d9c5e96794,way/374945122,,,course,,,active,,,,,,,,,,,NE,,US,41.6903628,-97.4751074,2026-10-11T15:12:14Z
 12cf60a0-6e77-41ff-8920-b6d466b223f4,way/134969011,,,course,,,active,9,,,,,,,,,,NE,,US,42.3732738,-97.3631068,2026-10-11T15:11:57Z
 15fff471-da88-4a3a-9042-b19b53c069d5,relation/11150852,,,course,,,active,,,,,,,,,,,NE,,US,40.4402724,-101.5202137,2026-10-11T15:12:38Z
 186cd159-8aa6-4935-86fb-c39a39ee8140,way/318696648,River’s Edge Golf Club,,course,,,active,,,,,+1-308-532-7550,http://riversedgegolfnp.com/,,,1008 West 18th Street,North Platte,NE,69101,US,41.1531933,-100.7685591,2026-10-11T15:12:12Z
-18add34f-020d-4f9f-a043-fbbc88af191b,way/1350301893,Frederick Peak Golf Club,,course,,,active,,,,,,,,,1000 Dowden St,Valentine,NE,69201,US,42.8899411,-100.5243332,2026-10-11T15:12:29Z
+18add34f-020d-4f9f-a043-fbbc88af191b,way/1350301893,Frederick Peak Golf Club,,course,,,active,,,,,,https://valentinegolf.com/,,,1000 Dowden St,Valentine,NE,69201,US,42.8899411,-100.5243332,2026-12-01T00:45:01Z
 19f0ef97-7bab-42d4-958a-6ca3f37e5f54,way/383732412,,,course,,,active,,,,,,,,,,,NE,,US,40.9455897,-100.1630926,2026-10-11T15:12:14Z
 1a6a8e29-4a0f-4802-9a4d-cb4ec2b9d958,way/747954645,,,course,,,active,18,72,,,,,,,,,NE,,US,42.0527763,-97.4145598,2026-10-11T15:12:21Z
 1bcb3a2e-e17f-4f15-a832-dc2e8369adbb,way/447530002,,,course,,,active,,,,,,,,,,,NE,,US,42.7543339,-98.0308368,2026-10-11T15:12:15Z
@@ -34,7 +34,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 27613f4f-1f07-4e57-ada3-1b4a21f763ab,way/32616380,,,course,,,active,,,,,,,,,,,NE,,US,41.7514908,-97.7801874,2026-10-11T15:11:51Z
 2762c9d1-94ee-4954-8ed6-81b29571ed16,way/236352698,Jackrabbit Run Golf Course,,course,,,active,18,72,,,,https://www.jackrabbitrungolf.com/,,,,,NE,,US,40.9558852,-98.3071204,2026-10-31T16:14:08Z
 280bb5b1-97dd-4e9e-9b4f-e8fe24cbe32b,way/1303842049,Country Drive Golf Course,,course,,,active,,,,,,https://www.countrydrivegolf.com/golf-events/,,,951 County Road 4,Ashland,NE,68003,US,41.1429834,-96.3710959,2026-10-31T16:17:21Z
-285678e9-87c9-4789-b6e5-54564252cb7a,way/446987438,Hidden Hills Country Club,,course,,,active,9,36,,,+1 402 759 3084,https://www.hiddenhillscountryclub.com/,,,1115 Road L,Geneva,NE,68361,US,40.5369812,-97.6201954,2026-10-11T15:12:15Z
+285678e9-87c9-4789-b6e5-54564252cb7a,way/446987438,Hidden Hills Country Club,,course,,,active,9,36,,,+1 402 759 3084,https://www.hiddenhillscountryclub.com/,https://hiddenhillscountryclub.com/about-us/,,1115 Road L,Geneva,NE,68361,US,40.5369812,-97.6201954,2026-12-01T08:47:57Z
 2c6d2a0d-08f1-4e4a-b5cd-23336bf4384c,way/446939362,Fox Hollow Golf Course,,course,,,active,9,36,,,+1 402 773 5365,http://foxhollowgolfsutton.com/,,,500 Fox Hollow Lane,Sutton,NE,68979,US,40.6007972,-97.8510562,2026-10-11T15:12:15Z
 2e369cd5-1252-4b6b-bd38-e2f4881a47d6,relation/17909927,Links at Lincoln,,course,,,active,,,,,+1-402-476-1012,http://www.lindseymanagement.com/cgi-bin/detail.cgi?type=golf&id=46&city=Lincoln&state=NE,,,419 Fletcher Avenue,Lincoln,NE,68521,US,40.8682092,-96.7154474,2026-10-11T15:12:45Z
 30367781-8e5e-45f8-9669-b3926874b531,way/445788600,Elk Creek Country Club,,course,,,active,,,,,,,,,,,NE,,US,40.1946927,-98.0649076,2026-10-11T15:06:28Z
@@ -56,7 +56,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 4122509b-d572-43db-aec2-58b34091ebc1,way/183502303,Champions Run Country Club,,course,,,active,,,,,,https://www.championsomaha.com/Public/Champions-Run-6.html,,,,,NE,,US,41.286102,-96.1286425,2026-10-11T15:12:01Z
 41b816f9-2c32-40a4-b6ab-76efa30ba8e8,way/208004011,The Golf Club at Table Creek,,course,,,active,18,71,,,,https://www.tablecreek.com/index.htm,,,56331 Road 1,,NE,68401,US,40.6713588,-95.9290618,2026-10-11T15:12:03Z
 448804ee-0a47-4d0f-ac8d-fff1acf24146,relation/14498056,Jim Ager Memorial Golf Course,,course,,,active,,,,,+1-402-441-8963,https://lincolncitygolf.org/ager/,,,3761 Normal Boulevard,Lincoln,NE,68506,US,40.794637,-96.6691213,2026-10-11T15:12:41Z
-4824e45f-58c8-4a5d-98ad-380e7545f569,way/321231225,Ashland Golf Club,,course,,,active,18,71,,,+1-402-944-3344,https://ashlandgolfclub.com/,,,16119 Highway 6,Ashland,NE,68003,US,41.0044561,-96.3976316,2026-10-11T15:12:12Z
+4824e45f-58c8-4a5d-98ad-380e7545f569,way/321231225,Ashland Golf Club,,course,,,active,18,71,,,+1-402-944-3344,https://ashlandgolfclub.com/,https://www.ashlandgolfclub.com/golf/course,,16119 Highway 6,Ashland,NE,68003,US,41.0044561,-96.3976316,2026-12-01T08:47:59Z
 48e393ba-d7ee-4f75-a113-475efe817302,relation/13812254,Holmes Park Golf Course,,course,,,active,,,,,+1-402-441-8960,http://www.holmesgolfcourse.com/,,,3701 South 70th Street,Lincoln,NE,68506,US,40.7744963,-96.6335876,2026-10-11T15:12:41Z
 4952b1c7-6d3b-4c7d-910f-2dccb3399065,way/445180832,Gordon Country Club GC and Park,,course,,,active,,,,,,,,,,,NE,,US,42.8036758,-102.2256184,2026-10-11T15:12:15Z
 499eefc5-ec2a-4052-92b1-21bfed55604a,relation/13673644,Hillcrest Country Club,,course,,,active,18,71,,,,https://hillcrestcountryclub.com/,,,,Lincoln,NE,,US,40.8073269,-96.5911575,2026-10-31T16:16:46Z
@@ -66,10 +66,10 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 4f28357c-9b14-46ea-97de-4d6a6d0ffd2b,way/822291424,Alliance Municipal Golf Course,,course,,,active,,,,,,,,,,,NE,,US,42.0677709,-102.8109775,2026-10-11T15:12:23Z
 4f5a27be-34fd-4439-b779-badbdfac691a,way/335691615,Imperial Country Club,,course,,,active,9,,,,,,,,,,NE,,US,40.516111,-101.6546023,2026-10-11T15:12:14Z
 4fdf5756-ebd6-4aec-b376-c122663fb3c3,way/375887029,Driving & Practice Range,,practice,,,active,,,,,,,,,,,NE,,US,42.2524973,-97.0122914,2026-10-11T15:12:14Z
-50793339-6795-49fa-ad56-2c8dc615f1bb,way/296308071,Quarry Oaks Golf Course,,course,,,active,18,71,,,+1-402-944-6000,https://quarryoaks.com/,,,16600 Quarry Oaks Drive,Ashland,NE,68003,US,41.0138743,-96.2785186,2026-10-11T15:12:10Z
+50793339-6795-49fa-ad56-2c8dc615f1bb,way/296308071,Quarry Oaks Golf Course,,course,,,active,18,72,,,+1-402-944-6000,https://quarryoaks.com/,https://quarryoaks.com/scorecard/,,16600 Quarry Oaks Drive,Ashland,NE,68003,US,41.0138743,-96.2785186,2026-12-01T08:48:00Z
 507a00c3-85af-4f8a-a216-7fe5934dd629,way/183947412,Oak Hills Country Club,,course,,,active,,,,,,https://www.oakhillscountryclub.org/,,,,,NE,,US,41.1997913,-96.110392,2026-10-31T17:22:39Z
 50ee607a-e68c-4697-995a-87d062de5bf0,relation/6653364,Northridge Country Club,,course,,,active,,,,,+1 402 374 2661,https://www.golfnorthridge.com/,,,3398 County Road H,Tekamah,NE,68061,US,41.7877668,-96.2359881,2026-10-11T13:31:37Z
-510abafe-c2bb-480a-863e-037b43c11302,relation/4473489,Iron Horse Golf Club,,course,,,active,18,71,,,+1-402-944-9800,https://www.golfironhorse.com/,,,900 Clubhouse Drive,Ashland,NE,68003,US,41.0376125,-96.348095,2026-10-11T15:12:36Z
+510abafe-c2bb-480a-863e-037b43c11302,relation/4473489,Iron Horse Golf Club,,course,,,active,18,71,,,+1-402-944-9800,https://www.golfironhorse.com/,https://www.golfironhorse.com/-the-course,,900 Clubhouse Drive,Ashland,NE,68003,US,41.0376125,-96.348095,2026-12-01T08:48:01Z
 5290730e-211b-404e-abdd-4f227d085c73,way/186579720,Field Club of Omaha (south),,course,,,active,,,,,,https://www.fcomaha.com/,,,,,NE,,US,41.2433808,-95.9691195,2026-10-11T13:30:03Z
 5318f153-699a-49d9-8a40-3965ead7ce1f,relation/12668089,Highlands Golf Course,,course,,,active,18,72,,,,,,,,,NE,,US,40.8651546,-96.7432393,2026-10-11T15:12:41Z
 550a0570-f990-491f-8c42-c7de7c975cab,way/1350305109,Southern Hills Golf Club,,course,,,active,,,,,,https://southernhillshastings.com/,,,3005 South Southern Hills Drive,Hastings,NE,68901,US,40.5462817,-98.4379115,2026-10-31T16:16:17Z
@@ -110,12 +110,12 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 7a42155f-1bfd-4f55-b58f-e3ab804491c0,way/318696635,Iron Eagle Golf Course,,course,,,active,,,,,+1-308-535-6730,http://www.ironeaglegolf.com/,,,2401 Halligan Drive,North Platte,NE,69101,US,41.1118871,-100.7347497,2026-10-11T15:12:12Z
 7b5e7ebe-5407-41be-ae66-d2bc5b48008e,way/445720443,Hebron Country Club,,course,,,active,,,,,,,,,,,NE,,US,40.1505828,-97.5929598,2026-10-11T15:12:15Z
 7bb868c9-af69-4bd0-81c6-d9e2271084c7,way/543262807,,,course,,,active,,,,,,,,,,,NE,,US,40.0755757,-101.4892423,2026-10-11T13:30:51Z
-7e6053f2-145b-4650-ab99-e0f81e16c5ff,relation/3417151,Tregaron Golf Course,,course,,,active,,,,,,https://www.tregarongolf.com/,,,,,NE,,US,41.1067014,-95.9430202,2026-10-11T15:12:33Z
+7e6053f2-145b-4650-ab99-e0f81e16c5ff,relation/3417151,Tregaron Golf Course,,course,,,active,18,71,,,,https://www.tregarongolf.com/,https://tregarongolf.com/golf-course/,,,,NE,,US,41.1067014,-95.9430202,2026-12-02T08:35:22Z
 832e7d4a-812b-4965-8447-98a9b107b7ec,way/445604592,Wymore Country Club,,course,,,active,,,,,,https://www.wymorecountryclub.net/,,,,,NE,,US,40.1195763,-96.6854163,2026-10-11T15:12:15Z
 842efee6-0847-4608-82ed-8440fc60be97,way/446115479,Minden Country Club,,course,,,active,,,,,,,,,,,NE,,US,40.512457,-98.9485494,2026-10-11T15:12:15Z
 84cf617a-de12-46b1-b52f-7f20175e407e,way/183667270,The Knolls Golf Course,,course,,,active,,,,,,https://www.knollsgolf.com/,,,,,NE,,US,41.2959032,-96.0888023,2026-10-11T15:12:01Z
 851baf19-eba7-44fb-a77a-3fef67798c59,way/184258394,Johnny Goodman Golf Course,,course,,,active,18,72,,,,,,,,,NE,,US,41.1968325,-96.0669314,2026-10-11T15:12:01Z
-8531e764-3b16-458a-9cd0-ecfe5ce080f3,way/62789958,Indian Trails Country Club,,course,,,active,,,,,+1-402-528-3404,https://www.indiantrailsclub.com/,,,,,NE,,US,41.9067131,-96.8209279,2026-10-11T13:29:49Z
+8531e764-3b16-458a-9cd0-ecfe5ce080f3,way/62789958,Indian Trails Country Club,,course,,,active,18,71,,,+1-402-528-3404,https://www.indiantrailsclub.com/,https://www.indiantrailsclub.com/course/,,,,NE,,US,41.9067131,-96.8209279,2026-12-01T08:47:57Z
 856a2a91-843e-4652-8ab6-ed45bd17441d,way/487896428,Vanberg Golf Course,,course,,,active,,,,,,,,,560 33rd Avenue,Columbus,NE,68521,US,41.4205527,-97.3753757,2026-10-11T15:12:17Z
 8656edba-e821-4b09-bc55-561f0a58a9a2,way/44795358,Elks Country Club,,course,,,active,18,72,,,,https://theelkscc.com/,,,,,NE,,US,41.478646,-97.3938088,2026-10-31T16:16:32Z
 87685d36-bc81-4e2c-9b76-3a0f64440c1e,way/587940759,Superior Country Club,,course,,,active,,,,,,https://superiorcountryclub.com,,,,,NE,,US,40.0640083,-98.0591356,2026-10-11T15:12:20Z
@@ -123,9 +123,9 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 8886f59a-5539-4071-ae31-82c308ee115a,way/447531619,Tatanka Golf Club,,course,,,active,18,72,,,+1 402 857 3504,https://www.tatankagolfclub.com/,,,Ne 12,Niobrara,NE,68760,US,42.7279535,-97.8978435,2026-10-11T15:12:15Z
 88881b86-9835-4e02-97d2-e0bab34d5c69,way/183655347,Eagle Run Golf Course,,course,,,active,,,,,,https://www.eaglerungolf.com/,,,,,NE,,US,41.2889973,-96.1148597,2026-10-31T16:17:25Z
 895d124e-b0cb-4d89-aabe-7a0a4e00f90f,relation/6616065,Eldorado Hills Golf Club,,course,,,active,18,72,,,+1 402 371 1453,https://www.eldogolf.com/,,,1227 Eldorado Road,Norfolk,NE,68701,US,42.048757,-97.4603182,2026-10-11T15:12:38Z
-89a30488-6d9f-4c9e-8746-4111ea5748f8,way/842897967,Kirkman's Lakeview Golf Course,,course,,,active,,,,,,,,,71550 631 Avenue,Humboldt,NE,68376,US,40.1935649,-95.9983086,2026-10-11T15:12:23Z
+89a30488-6d9f-4c9e-8746-4111ea5748f8,way/842897967,Kirkman's Lakeview Golf Course,,course,,,active,,,,,,https://klgcgolf.com/,https://klgcgolf.com/home/score-cards/,,71550 631 Avenue,Humboldt,NE,68376,US,40.1935649,-95.9983086,2026-12-02T00:36:48Z
 8c018ef6-6aef-4904-8269-dfb2898d9f67,way/361652620,Old Dane Golf Club,,course,,,active,,,,,+1-402-987-1100,http://www.olddanegolf.com/,,,466 Highway 35,Dakota City,NE,68731,US,42.4117465,-96.4361182,2026-10-11T13:30:39Z
-8c66e199-6019-4147-9b60-f14c87570666,way/448134487,North Bend Golf Course,,course,,,active,,,,,+1 402 652 3666,https://www.northbendgolfcourse.com/,,,400 Cottonwood Street,North Bend,NE,68649,US,41.4587648,-96.7885661,2026-10-11T15:12:15Z
+8c66e199-6019-4147-9b60-f14c87570666,way/448134487,North Bend Golf Course,,course,,,active,18,70,,,+1 402 652 3666,https://www.northbendgolfcourse.com/,https://www.northbendgolfcourse.com/course-info/,,400 Cottonwood Street,North Bend,NE,68649,US,41.4587648,-96.7885661,2026-12-01T08:48:02Z
 8c938c6a-98eb-4e74-892e-e9f5380bb2cd,way/444795693,,,course,,,active,9,36,,,,,,,,,NE,,US,42.6239391,-97.2743394,2026-10-11T15:12:15Z
 8cbd3dff-9366-4e4c-b1be-79aac6dee958,way/445854822,Alma Municipal Golf Course,,course,,,active,9,36,,,+1-308-928-2341,https://www.almacity.com/golf-course.html,,,102 Dick Brown Drive,Alma,NE,,US,40.0995721,-99.3769056,2026-10-11T15:12:15Z
 8dce75a6-001a-4867-a3a7-9fc47e385bb9,way/605470193,Hidden Acres Golf Course,,course,,,active,,,,,,https://hiddenacresgolfcourse.com/,,,5536 West Lilac Road,Beatrice,NE,68310,US,40.2376679,-96.7984814,2026-10-31T16:16:41Z
@@ -148,7 +148,7 @@ a0f42c63-34d3-4f77-b91d-785f8d553cb6,way/296142788,Golf at Indian Creek - Red Fe
 a34c8dec-5ffd-4f32-9d65-0ba59d52aa54,way/150706539,Meadowlark Hills Golf Course,,course,,,active,18,71,,,,https://meadowlarkhillsgolf.com/,,,,,NE,,US,40.7061222,-99.1269204,2026-10-31T16:14:12Z
 a351b1ef-1c63-4805-a939-958706371407,way/445824031,Red Cloud Golf Course,,course,,,active,9,36,,,,,,,,,NE,,US,40.0998358,-98.4775252,2026-10-11T15:12:15Z
 a476c8f2-ec19-4b04-a364-eb18c9818720,node/12068447827,GrayBull Club,,course,,,active,,,,,,,,,10847 Dormie Road,Maxwell,NE,69151,US,41.2341531,-100.5116103,2026-10-11T13:29:32Z
-a633fc81-811a-48d9-a061-ee8a74db4e56,way/183811343,Shadow Ridge Country Club,,course,,,active,18,72,,,+1-402-333-4020,https://shadowridgecountryclub.com/,,,1501 South 188th Plaza,Omaha,NE,68130,US,41.2413848,-96.2051283,2026-10-11T15:12:01Z
+a633fc81-811a-48d9-a061-ee8a74db4e56,way/183811343,Shadow Ridge Country Club,,course,,,active,18,72,,,+1-402-333-4020,https://shadowridgecountryclub.com/,https://shadowridgecountryclub.com/golf/golf-scorecard/,,1501 South 188th Plaza,Omaha,NE,68130,US,41.2413848,-96.2051283,2026-12-01T08:48:02Z
 a6a8ada0-f341-49c9-b80d-bdbfb80c35de,relation/13703622,Pine Lake Golf Course,,course,,,active,,,,,,https://pinelakegolfandtennis.com/,,,6801 South 84th Street,Lincoln,NE,68516,US,40.744676,-96.6085408,2026-10-31T16:16:55Z
 a72211fb-da4e-4a70-9c7c-e6e699744018,way/445388357,Arrowhead Meadows Golf Course,,course,,,active,,,,,,http://curtis-ne.com/arrowheadgolfcourse.php,,,,,NE,,US,40.6314989,-100.5051418,2026-10-11T15:12:15Z
 a958b5c9-013a-4325-a4ff-7b1c14e7b136,way/445258749,O'Neill Golf Club,,course,,,active,,,,,+1 402 336 1676,http://www.oneillcountryclub.com/,,,49175 West Hynes Avenue,O'Neill,NE,68763,US,42.4619171,-98.6630917,2026-10-11T15:12:15Z
@@ -177,30 +177,30 @@ d38e46e4-9f76-459c-959a-30b6d866506f,way/565151631,Miracle Hill Driving Range,,p
 d788a5b6-48a7-44bb-a404-cf12e8bcc21b,way/59139107,Riverside Country Club,,course,,,active,18,71,,,+1-308-382-7298,https://www.riversidegolfclub.org/,,,2820 Riverside Drive,Grand Island,NE,68801,US,40.8913881,-98.3493912,2026-10-11T15:11:55Z
 d839677b-9df5-4f17-9b53-30614d79a7c6,way/150820326,Kearney Country Club,,course,,,active,18,70,,,,https://kearneycountryclub.com/,,,,,NE,,US,40.70429,-99.1059736,2026-10-31T16:14:09Z
 d83f047b-8549-4578-bfc0-acdd2d473953,way/823172060,Chimney Rock Golf Course,,course,,,active,9,,,,,https://www.chimneyrockgolf.com/,,,,,NE,,US,41.7768159,-103.328582,2026-10-31T16:13:17Z
-d844c031-f843-47c6-867e-b2cec2dfa1be,way/321229567,Fremont Golf Club,,course,,,active,,,,,+1-402-721-6641,https://www.fremontgolfclub.org/,,,2710 North Somers Avenue,Fremont,NE,68025,US,41.4584261,-96.5030544,2026-10-11T15:12:12Z
+d844c031-f843-47c6-867e-b2cec2dfa1be,way/321229567,Fremont Golf Club,,course,,,active,18,71,,,+1-402-721-6641,https://www.fremontgolfclub.org/,https://www.fremontgolfclub.org/public/golf/scorecard,,2710 North Somers Avenue,Fremont,NE,68025,US,41.4584261,-96.5030544,2026-12-01T08:48:03Z
 d85d56bd-c592-4cb5-a243-5c62fe7e84ee,way/446369533,Calamus Golf Course,,course,,,active,,,,,+1 308 346 5559,https://www.calamusgolf.com/,,,82796 Whitetail Lane,Burwell,NE,68823,US,41.8237382,-99.1882485,2026-10-11T15:12:15Z
 d8797e32-5582-4775-9dbc-9dc653cf37d3,way/182967882,Golf at Indian Creek,,course,,,active,,,,,,https://www.golfatindiancreek.com/wp-content/themes/golf/splash.php,,,,,NE,,US,41.2968497,-96.2292724,2026-10-11T15:12:01Z
 d997ff36-ff9b-4489-b2e5-26f3b1dfb137,way/445234120,Ainsworth Municipal Golf Course,,course,,,active,,,,,+1 402 387 1658,http://www.golfainsworth.com/,,,,Ainsworth,NE,69210,US,42.5629956,-99.9919468,2026-10-11T15:12:15Z
 daef7c51-5f23-4f0f-8c49-cd3d54b75995,way/323264639,Crooked Creek Course,,course,,,active,,,,,,https://www.crookedcreekgolf.net/,,,,,NE,,US,40.5302935,-98.0563554,2026-10-31T16:13:24Z
 db007db4-4b26-45d1-9112-ec2a6e94a4c3,way/675110718,Sand Hills Golf Club,,course,,,active,18,71,,,,https://www.golf.com/courses/us/nebraska/mullen/sand-hills-golf-club,,,36430 Crenshaw Drive,Mullen,NE,69152,US,41.8703394,-101.1005771,2026-10-11T15:06:32Z
 dfc99e81-f874-45fc-a158-3face2fe53f4,way/683488924,Lochland Country Club,,course,,,active,18,72,,,+1-402-462-8783,https://lochlandcc.com/,,,601 W. Lochland Rd.,Hastings,NE,68902,US,40.6369857,-98.390217,2026-10-11T13:30:54Z
-e2f96861-e31e-4b1b-b4ad-5e261a4f8130,way/447120805,Thornridge Golf Course,,course,,,active,,,,,+1 402 761 3606,https://www.thornridgegolfcourse.com/,,,801 South D Street,Milford,NE,68405,US,40.7667931,-97.0596264,2026-10-11T15:12:15Z
-e44e8acd-c54d-4877-9644-2b74734335b9,way/143722544,Valley View Golf Course,,course,,,active,,,,,+1-402-721-7772,https://www.vvgolfcourse.com/,,,1126 County Road X,Fremont,NE,68025,US,41.3977117,-96.5087452,2026-10-11T15:06:12Z
+e2f96861-e31e-4b1b-b4ad-5e261a4f8130,way/447120805,Thornridge Golf Course,,course,,,active,18,72,,,+1 402 761 3606,https://www.thornridgegolfcourse.com/,https://www.thornridgegolfcourse.com/golf/rates-scorecard,,801 South D Street,Milford,NE,68405,US,40.7667931,-97.0596264,2026-12-01T08:47:58Z
+e44e8acd-c54d-4877-9644-2b74734335b9,way/143722544,Valley View Golf Course,,course,,,active,18,71,,,+1-402-721-7772,https://www.vvgolfcourse.com/,https://www.vvgolfcourse.com/about-us/,,1126 County Road X,Fremont,NE,68025,US,41.3977117,-96.5087452,2026-12-02T08:35:23Z
 e48c4f5f-e4f6-4aad-a25c-d329af1b3df9,relation/6955491,,,course,,,active,,,,,,,,,,,NE,,US,40.9174337,-95.8872882,2026-10-11T15:12:38Z
 e4c3317d-37ff-4f3e-aab7-266818b74ace,way/169065046,Warren Swigart 9-Hole Golf Course,,course,,,active,,,,,,,,,,,NE,,US,41.2941409,-96.0628841,2026-10-11T15:12:01Z
 e5688980-044d-406a-9918-8240581b3e11,way/319357975,Ord Golf Course,,course,,,active,,,,,,,,,,,NE,,US,41.6086365,-98.941746,2026-10-11T15:12:12Z
-e61dc265-b8c9-4654-b7b0-9f20f5e0a56c,way/376318038,Wayne Country Club,,course,,,active,,,,,+1-402-375-1152,http://www.waynecountryclub.org/,,,East 21st Street,Wayne,NE,68787,US,42.2508975,-97.0129529,2026-10-11T13:30:39Z
+e61dc265-b8c9-4654-b7b0-9f20f5e0a56c,way/376318038,Wayne Country Club,,course,,,active,18,72,,,+1-402-375-1152,http://www.waynecountryclub.org/,https://waynecountryclub.com/course/,,East 21st Street,Wayne,NE,68787,US,42.2508975,-97.0129529,2026-12-03T05:41:34Z
 e6d671aa-b164-48ba-abc0-e184f80de69f,way/446740967,Ravenna Golf Club,,course,,,active,,,,,,,,,,,NE,,US,41.0370748,-98.9150398,2026-10-11T15:12:15Z
 e72811f9-0673-4218-848f-ef668a9c37af,way/151558576,Oakland Golf Club,,course,,,active,,,,,,https://www.oaklandnegolfclub.com/,,,,,NE,,US,41.835201,-96.4765852,2026-10-31T17:22:44Z
 e8c833b5-31cf-409a-95a9-097fac407e4a,way/129025203,Mahoney Golf Course,,course,,,active,,,,,,,,,,,NE,,US,40.8454622,-96.6132924,2026-10-11T15:11:57Z
-e8d74950-6963-402e-8369-7efa16bd8a87,way/361652907,Elkhorn Valley Golf Course,,course,,,active,,,,,+1 402 654 3512,https://www.elkhornvalleygolfclub.com/,,,410 North Main Street,Hooper,NE,68031,US,41.6155519,-96.5448961,2026-10-11T15:12:14Z
+e8d74950-6963-402e-8369-7efa16bd8a87,way/361652907,Elkhorn Valley Golf Course,,course,,,active,9,35,,,+1 402 654 3512,https://www.elkhornvalleygolfclub.com/,https://www.elkhornvalleygolfclub.com/course-details/,,410 North Main Street,Hooper,NE,68031,US,41.6155519,-96.5448961,2026-12-01T08:48:04Z
 ea659c9a-8860-494e-ae71-b4c97ac73316,way/183933317,Sunset Valley Country Club,,course,,,active,9,35,,,,https://www.sunsetvalleygolf.org/,,,,,NE,,US,41.2378964,-96.0571781,2026-10-11T15:12:01Z
 eb5564f8-4305-47f6-8108-1b93e6e26317,relation/15432816,Country Club of Lincoln,,course,,,active,18,72,,,+1-402-423-8502,https://www.ccl.cc/viewCustomPage.aspx?id=1,,,3200 South 24th Street,Lincoln,NE,68502,US,40.7807737,-96.6873159,2026-10-11T15:12:43Z
 f07adbbb-21e8-4321-ab9b-3d170dc11125,way/487441984,Arnold Golf Course,,course,,,active,,,,,,,,,,,NE,,US,41.4053009,-100.1871419,2026-10-11T15:12:17Z
 f0d7ec3d-11ff-48c8-a901-7fe06bdf5c57,way/318696626,,,course,,,active,,,,,,,,,,,NE,,US,41.102442,-100.7966859,2026-10-11T15:12:12Z
 f0e47c4b-e91d-4f60-871f-1e12c4517cfe,relation/15670884,,,course,,,active,,,,,,,,,,,NE,,US,41.3138006,-96.1667915,2026-10-11T15:12:43Z
-f17495b3-8286-47a5-b445-de38aea3e431,way/292671184,Grandpa's Woods Golf Course,,course,,,active,,,,,,https://grandpaswoods.com/,,,,,NE,,US,40.8768706,-96.2724183,2026-10-11T15:12:07Z
-f2059e70-984d-4d6f-8cfa-d5f04d3af80d,relation/14129821,CapRock Ranch,,course,,,active,,,,,,https://www.caprockranch.com/,,,38248 CapRock Lane,Valentine,NE,69201,US,42.7348273,-100.8115813,2026-10-11T15:12:41Z
+f17495b3-8286-47a5-b445-de38aea3e431,way/292671184,Grandpa's Woods Golf Course,,course,,,active,9,30,,,,https://grandpaswoods.com/,https://www.grandpaswoods.com/the-course,,,,NE,,US,40.8768706,-96.2724183,2026-12-01T08:48:05Z
+f2059e70-984d-4d6f-8cfa-d5f04d3af80d,relation/14129821,CapRock Ranch,,course,,,active,18,71,,,,https://www.caprockranch.com/,https://www.caprockranch.com/golf,,38248 CapRock Lane,Valentine,NE,69201,US,42.7348273,-100.8115813,2026-12-01T08:47:54Z
 f3b39465-e8c7-43fb-9b62-914515454b32,way/445841373,,,course,,,active,,,,,,,,,,,NE,,US,40.0998521,-98.9690509,2026-10-11T15:12:15Z
 f765f58e-6ae6-4928-9afd-9885c8fe9d4b,way/447939423,,,course,,,active,,,,,,,,,,,NE,,US,41.8400929,-97.4588125,2026-10-11T15:12:15Z
 faedc509-e2ff-4447-8ef2-b4f256a8103d,way/1025614187,Evergreen Hills,,course,,,active,9,37,,,,,,,,,NE,,US,41.9564603,-97.5959665,2026-10-11T15:12:24Z

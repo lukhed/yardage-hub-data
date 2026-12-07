@@ -1,7 +1,7 @@
 id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,year_built,phone,website,scorecard_url,scorecard_image_url,address,city,state,postcode,country,lat,lon,updated_at
 00bdccd5-153b-4da5-b5ca-cf2d53a19706,way/949141042,,,course,,,active,18,72,,,,,,,,,TN,,US,35.4445791,-86.7518202,2026-10-11T13:31:02Z
 00e0b37c-c4f8-492c-a906-d6e69dde8fe1,way/208261464,Valleybrook Golf and Country Club,,course,,,active,,,,,,,,,,,TN,,US,35.1554275,-85.2073304,2026-10-11T15:12:03Z
-014bd871-988a-4a9e-96a6-2395095b93eb,relation/20784196,Stonebridge Golf Course,,course,,,active,,,,,,,,,,,TN,,US,35.2123699,-89.752984,2026-10-11T15:12:45Z
+014bd871-988a-4a9e-96a6-2395095b93eb,relation/20784196,Stonebridge Golf Course,,course,,,active,,,,,,https://www.stonebridgegolf.com/,,,,,TN,,US,35.2123699,-89.752984,2026-12-01T00:01:31Z
 015edab5-2533-451a-8458-2c787acd1fbf,way/648246676,Wynridge Golf Club,,course,,,active,,,,,,https://wynridgegolf.com/,,,,,TN,,US,36.3533421,-89.1442021,2026-11-29T19:15:25Z
 0181b223-d301-4f26-8aa9-98d8b23557ee,way/714964563,,,course,,,active,,,,,,,,,,,TN,,US,35.1474356,-85.334459,2026-10-11T15:12:21Z
 026bc055-01e7-400b-93d2-389b44bdeb05,way/1168159871,The Crossings Golf Club,,course,,,active,,,,,,https://thecrossingsgolfclub.net/,,,,,TN,,US,36.359463,-82.6007278,2026-11-29T19:12:33Z
@@ -12,7 +12,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 09849449-cb81-4e75-aa91-9fb543be07da,way/1014651386,,,course,,,active,,,,,,,,,,,TN,,US,36.2316816,-88.7958538,2026-10-11T15:12:24Z
 0a2613c0-eee0-4367-9aec-91b778c95ee9,way/1353838551,Clarksville Country Club,,course,,,active,,,,,,https://theclarksvillecountryclub.com/,,,,,TN,,US,36.5318251,-87.2891812,2026-11-29T19:14:23Z
 0d0284b8-2ff8-4ba9-a2e8-7733bb752b70,way/280058619,,,course,,,active,,,,,,,,,,,TN,,US,35.4570207,-86.4113698,2026-10-11T15:12:07Z
-0ed7c63f-5c61-40fa-88ba-102f0a0369f0,relation/13851922,Sevierville Golf Club,,course,,,active,,,,,,,,,,,TN,,US,35.902283,-83.5909019,2026-10-11T13:31:42Z
+0ed7c63f-5c61-40fa-88ba-102f0a0369f0,relation/13851922,Sevierville Golf Club,,course,,,active,,,,,,https://seviervillegolfpackages.com/,,,,,TN,,US,35.902283,-83.5909019,2026-12-01T00:00:33Z
 13624e4e-ff4f-4776-882c-2c511933efdc,node/11610995427,,,course,,,active,,,,,,,,,,,TN,,US,36.5597088,-82.4241113,2026-10-11T13:29:32Z
 17248282-22a9-42d3-9a08-d271a1d55e3f,way/896078723,Graysburg Hills Golf Course,,course,,,active,,,,,,https://graysburghillsgolf.com/,,,,,TN,,US,36.3126137,-82.7069238,2026-11-28T18:55:59Z
 18c61a78-bf31-4ca8-a952-beae944c3360,way/1165263055,Warrior's Path State Park Golf Course,,course,,,active,18,72,,,,,,,,,TN,,US,36.5047374,-82.4773531,2026-10-11T15:12:27Z

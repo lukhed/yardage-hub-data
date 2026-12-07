@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-11-30",
+ "snapshot": "2026-12-07",
  "counts": "golf courses (kinds course and par3), active",
  "measures": {
   "website": "The course or its facility has a website",
@@ -13,17 +13,17 @@
  },
  "national": {
   "name": "United States",
-  "courses": 16286,
-  "website": 9542,
-  "card": 1190,
-  "confirmed": 1190,
-  "pars": 6220,
-  "handicaps": 3149,
-  "tees": 1274,
-  "ratings": 927,
-  "yardages": 1240,
-  "fixes": 3872,
-  "reports": 1
+  "courses": 16291,
+  "website": 9726,
+  "card": 1287,
+  "confirmed": 1287,
+  "pars": 6256,
+  "handicaps": 3214,
+  "tees": 1358,
+  "ratings": 1000,
+  "yardages": 1326,
+  "fixes": 4176,
+  "reports": 356
  },
  "states": {
   "AK": {
@@ -38,7 +38,7 @@
    "ratings": 1,
    "yardages": 1,
    "fixes": 7,
-   "reports": 0,
+   "reports": 1,
    "regions": {
     "ak-alaska": {
      "name": "Alaska",
@@ -52,7 +52,7 @@
      "ratings": 1,
      "yardages": 1,
      "fixes": 7,
-     "reports": 0
+     "reports": 1
     }
    }
   },
@@ -60,15 +60,15 @@
    "name": "Alabama",
    "courses": 201,
    "website": 100,
-   "card": 7,
-   "confirmed": 7,
+   "card": 8,
+   "confirmed": 8,
    "pars": 40,
    "handicaps": 18,
    "tees": 7,
    "ratings": 6,
    "yardages": 7,
-   "fixes": 44,
-   "reports": 0,
+   "fixes": 45,
+   "reports": 9,
    "regions": {
     "al-birmingham-central": {
      "name": "Birmingham, Tuscaloosa and Central Alabama",
@@ -82,21 +82,21 @@
      "ratings": 0,
      "yardages": 0,
      "fixes": 10,
-     "reports": 0
+     "reports": 2
     },
     "al-north": {
      "name": "Huntsville and North Alabama",
      "courses": 52,
      "website": 23,
-     "card": 0,
-     "confirmed": 0,
+     "card": 1,
+     "confirmed": 1,
      "pars": 13,
      "handicaps": 1,
      "tees": 0,
      "ratings": 0,
      "yardages": 0,
-     "fixes": 10,
-     "reports": 0
+     "fixes": 11,
+     "reports": 1
     },
     "al-south": {
      "name": "Montgomery, Mobile and South Alabama",
@@ -110,7 +110,7 @@
      "ratings": 6,
      "yardages": 7,
      "fixes": 24,
-     "reports": 0
+     "reports": 6
     }
    }
   },
@@ -126,7 +126,7 @@
    "ratings": 5,
    "yardages": 7,
    "fixes": 35,
-   "reports": 0,
+   "reports": 2,
    "regions": {
     "ar-arkansas": {
      "name": "Arkansas",
@@ -140,7 +140,7 @@
      "ratings": 5,
      "yardages": 7,
      "fixes": 35,
-     "reports": 0
+     "reports": 2
     }
    }
   },
@@ -186,7 +186,7 @@
    "ratings": 65,
    "yardages": 77,
    "fixes": 109,
-   "reports": 0,
+   "reports": 23,
    "regions": {
     "az-northern-western": {
      "name": "Northern and Western Arizona",
@@ -200,7 +200,7 @@
      "ratings": 5,
      "yardages": 8,
      "fixes": 12,
-     "reports": 0
+     "reports": 6
     },
     "az-phoenix": {
      "name": "Phoenix and Maricopa County",
@@ -214,7 +214,7 @@
      "ratings": 43,
      "yardages": 51,
      "fixes": 72,
-     "reports": 0
+     "reports": 12
     },
     "az-tucson-southern": {
      "name": "Tucson and Southern Arizona",
@@ -228,7 +228,7 @@
      "ratings": 17,
      "yardages": 18,
      "fixes": 25,
-     "reports": 0
+     "reports": 5
     }
    }
   },
@@ -244,7 +244,7 @@
    "ratings": 139,
    "yardages": 175,
    "fixes": 339,
-   "reports": 0,
+   "reports": 36,
    "regions": {
     "ca-central-coast": {
      "name": "Central Coast",
@@ -258,7 +258,7 @@
      "ratings": 4,
      "yardages": 7,
      "fixes": 30,
-     "reports": 0
+     "reports": 1
     },
     "ca-far-north": {
      "name": "Chico, Redding and the Far North",
@@ -272,7 +272,7 @@
      "ratings": 4,
      "yardages": 4,
      "fixes": 21,
-     "reports": 0
+     "reports": 3
     },
     "ca-fresno-bakersfield": {
      "name": "Fresno, Bakersfield and the Eastern Sierra",
@@ -286,7 +286,7 @@
      "ratings": 4,
      "yardages": 4,
      "fixes": 11,
-     "reports": 0
+     "reports": 2
     },
     "ca-los-angeles-ventura": {
      "name": "Los Angeles and Ventura",
@@ -300,7 +300,7 @@
      "ratings": 26,
      "yardages": 39,
      "fixes": 53,
-     "reports": 0
+     "reports": 6
     },
     "ca-north-bay-north-coast": {
      "name": "North Bay and North Coast",
@@ -314,7 +314,7 @@
      "ratings": 11,
      "yardages": 11,
      "fixes": 25,
-     "reports": 0
+     "reports": 3
     },
     "ca-orange-san-bernardino": {
      "name": "Orange County and San Bernardino",
@@ -328,7 +328,7 @@
      "ratings": 19,
      "yardages": 20,
      "fixes": 34,
-     "reports": 0
+     "reports": 3
     },
     "ca-riverside": {
      "name": "Riverside County and the Coachella Valley",
@@ -342,7 +342,7 @@
      "ratings": 16,
      "yardages": 20,
      "fixes": 46,
-     "reports": 0
+     "reports": 6
     },
     "ca-sacramento": {
      "name": "Sacramento and the Foothills",
@@ -356,7 +356,7 @@
      "ratings": 14,
      "yardages": 18,
      "fixes": 26,
-     "reports": 0
+     "reports": 3
     },
     "ca-san-diego": {
      "name": "San Diego and Imperial",
@@ -370,7 +370,7 @@
      "ratings": 14,
      "yardages": 17,
      "fixes": 39,
-     "reports": 0
+     "reports": 1
     },
     "ca-san-francisco-east-bay": {
      "name": "San Francisco, Marin and the East Bay",
@@ -384,7 +384,7 @@
      "ratings": 10,
      "yardages": 13,
      "fixes": 20,
-     "reports": 0
+     "reports": 3
     },
     "ca-san-jose-peninsula": {
      "name": "San Jose, the Peninsula and Santa Cruz",
@@ -398,7 +398,7 @@
      "ratings": 11,
      "yardages": 15,
      "fixes": 20,
-     "reports": 0
+     "reports": 1
     },
     "ca-stockton-modesto": {
      "name": "Stockton, Modesto and Yosemite",
@@ -412,7 +412,7 @@
      "ratings": 6,
      "yardages": 7,
      "fixes": 14,
-     "reports": 0
+     "reports": 4
     }
    }
   },
@@ -428,7 +428,7 @@
    "ratings": 20,
    "yardages": 24,
    "fixes": 84,
-   "reports": 0,
+   "reports": 7,
    "regions": {
     "co-denver": {
      "name": "Denver Metro",
@@ -442,7 +442,7 @@
      "ratings": 6,
      "yardages": 8,
      "fixes": 29,
-     "reports": 0
+     "reports": 3
     },
     "co-mountains-western-slope": {
      "name": "Mountains and Western Slope",
@@ -470,7 +470,7 @@
      "ratings": 4,
      "yardages": 4,
      "fixes": 16,
-     "reports": 0
+     "reports": 3
     },
     "co-southern": {
      "name": "Colorado Springs, Pueblo and Southern Colorado",
@@ -484,7 +484,7 @@
      "ratings": 1,
      "yardages": 2,
      "fixes": 14,
-     "reports": 0
+     "reports": 1
     }
    }
   },
@@ -500,7 +500,7 @@
    "ratings": 26,
    "yardages": 35,
    "fixes": 50,
-   "reports": 0,
+   "reports": 13,
    "regions": {
     "ct-hartford-new-haven-eastern": {
      "name": "Hartford, New Haven and Eastern Connecticut",
@@ -514,7 +514,7 @@
      "ratings": 16,
      "yardages": 22,
      "fixes": 29,
-     "reports": 0
+     "reports": 11
     },
     "ct-western": {
      "name": "Fairfield County and Western Connecticut",
@@ -528,7 +528,7 @@
      "ratings": 10,
      "yardages": 13,
      "fixes": 21,
-     "reports": 0
+     "reports": 2
     }
    }
   },
@@ -574,7 +574,7 @@
    "ratings": 5,
    "yardages": 7,
    "fixes": 20,
-   "reports": 0,
+   "reports": 1,
    "regions": {
     "de-delaware": {
      "name": "Delaware",
@@ -588,7 +588,7 @@
      "ratings": 5,
      "yardages": 7,
      "fixes": 20,
-     "reports": 0
+     "reports": 1
     }
    }
   },
@@ -604,7 +604,7 @@
    "ratings": 103,
    "yardages": 125,
    "fixes": 219,
-   "reports": 0,
+   "reports": 42,
    "regions": {
     "fl-charlotte": {
      "name": "Punta Gorda and Charlotte County",
@@ -632,7 +632,7 @@
      "ratings": 9,
      "yardages": 9,
      "fixes": 13,
-     "reports": 0
+     "reports": 6
     },
     "fl-daytona": {
      "name": "Daytona Beach and Flagler",
@@ -646,7 +646,7 @@
      "ratings": 3,
      "yardages": 3,
      "fixes": 8,
-     "reports": 0
+     "reports": 1
     },
     "fl-gainesville-ocala": {
      "name": "Gainesville, Ocala and North Central Florida",
@@ -660,7 +660,7 @@
      "ratings": 3,
      "yardages": 4,
      "fixes": 8,
-     "reports": 0
+     "reports": 3
     },
     "fl-heartland": {
      "name": "Sebring and the Heartland",
@@ -674,7 +674,7 @@
      "ratings": 0,
      "yardages": 0,
      "fixes": 3,
-     "reports": 0
+     "reports": 2
     },
     "fl-jacksonville": {
      "name": "Jacksonville and the First Coast",
@@ -688,7 +688,7 @@
      "ratings": 2,
      "yardages": 5,
      "fixes": 13,
-     "reports": 0
+     "reports": 2
     },
     "fl-lake": {
      "name": "Lake County",
@@ -702,7 +702,7 @@
      "ratings": 3,
      "yardages": 3,
      "fixes": 7,
-     "reports": 0
+     "reports": 1
     },
     "fl-lee": {
      "name": "Fort Myers and Lee County",
@@ -716,7 +716,7 @@
      "ratings": 11,
      "yardages": 12,
      "fixes": 20,
-     "reports": 0
+     "reports": 1
     },
     "fl-manatee": {
      "name": "Bradenton and Manatee County",
@@ -744,7 +744,7 @@
      "ratings": 13,
      "yardages": 14,
      "fixes": 21,
-     "reports": 0
+     "reports": 1
     },
     "fl-orlando-space-coast": {
      "name": "Orlando and the Space Coast",
@@ -758,7 +758,7 @@
      "ratings": 14,
      "yardages": 16,
      "fixes": 19,
-     "reports": 0
+     "reports": 5
     },
     "fl-palm-beach": {
      "name": "Palm Beach County",
@@ -772,7 +772,7 @@
      "ratings": 6,
      "yardages": 9,
      "fixes": 19,
-     "reports": 0
+     "reports": 2
     },
     "fl-panama-city-tallahassee": {
      "name": "Panama City, Tallahassee and the Big Bend",
@@ -800,7 +800,7 @@
      "ratings": 2,
      "yardages": 2,
      "fixes": 4,
-     "reports": 0
+     "reports": 2
     },
     "fl-pensacola-emerald-coast": {
      "name": "Pensacola and the Emerald Coast",
@@ -814,7 +814,7 @@
      "ratings": 0,
      "yardages": 3,
      "fixes": 11,
-     "reports": 0
+     "reports": 2
     },
     "fl-polk": {
      "name": "Lakeland and Polk County",
@@ -828,7 +828,7 @@
      "ratings": 3,
      "yardages": 5,
      "fixes": 11,
-     "reports": 0
+     "reports": 5
     },
     "fl-sarasota": {
      "name": "Sarasota County",
@@ -856,7 +856,7 @@
      "ratings": 13,
      "yardages": 15,
      "fixes": 19,
-     "reports": 0
+     "reports": 2
     },
     "fl-treasure-coast": {
      "name": "Treasure Coast",
@@ -870,7 +870,7 @@
      "ratings": 6,
      "yardages": 7,
      "fixes": 7,
-     "reports": 0
+     "reports": 5
     },
     "fl-villages-citrus": {
      "name": "The Villages and Citrus County",
@@ -884,7 +884,7 @@
      "ratings": 0,
      "yardages": 0,
      "fixes": 2,
-     "reports": 0
+     "reports": 2
     }
    }
   },
@@ -900,7 +900,7 @@
    "ratings": 27,
    "yardages": 34,
    "fixes": 98,
-   "reports": 0,
+   "reports": 7,
    "regions": {
     "ga-athens-augusta": {
      "name": "Athens, Augusta and East Georgia",
@@ -928,7 +928,7 @@
      "ratings": 5,
      "yardages": 6,
      "fixes": 14,
-     "reports": 0
+     "reports": 1
     },
     "ga-coast": {
      "name": "Savannah, Golden Isles and Southeast Georgia",
@@ -942,7 +942,7 @@
      "ratings": 5,
      "yardages": 5,
      "fixes": 17,
-     "reports": 0
+     "reports": 2
     },
     "ga-cobb-northwest": {
      "name": "Cobb, Cherokee and Northwest Georgia",
@@ -970,7 +970,7 @@
      "ratings": 1,
      "yardages": 3,
      "fixes": 13,
-     "reports": 0
+     "reports": 3
     },
     "ga-south-metro-macon": {
      "name": "South Metro Atlanta and Macon",
@@ -984,7 +984,7 @@
      "ratings": 0,
      "yardages": 0,
      "fixes": 4,
-     "reports": 0
+     "reports": 1
     },
     "ga-southwest": {
      "name": "Columbus, Albany and South Georgia",
@@ -1044,7 +1044,7 @@
    "ratings": 1,
    "yardages": 6,
    "fixes": 34,
-   "reports": 0,
+   "reports": 1,
    "regions": {
     "hi-hawaii": {
      "name": "Hawaii",
@@ -1058,7 +1058,7 @@
      "ratings": 1,
      "yardages": 6,
      "fixes": 34,
-     "reports": 0
+     "reports": 1
     }
    }
   },
@@ -1074,7 +1074,7 @@
    "ratings": 14,
    "yardages": 20,
    "fixes": 102,
-   "reports": 0,
+   "reports": 25,
    "regions": {
     "ia-des-moines": {
      "name": "Des Moines and Central Iowa",
@@ -1088,7 +1088,7 @@
      "ratings": 3,
      "yardages": 3,
      "fixes": 15,
-     "reports": 0
+     "reports": 1
     },
     "ia-east": {
      "name": "Cedar Rapids, Iowa City and the Quad Cities",
@@ -1102,7 +1102,7 @@
      "ratings": 6,
      "yardages": 9,
      "fixes": 25,
-     "reports": 0
+     "reports": 3
     },
     "ia-north-central": {
      "name": "Mason City, Fort Dodge and North Central Iowa",
@@ -1116,7 +1116,7 @@
      "ratings": 0,
      "yardages": 0,
      "fixes": 14,
-     "reports": 0
+     "reports": 3
     },
     "ia-northeast": {
      "name": "Waterloo, Dubuque and Northeast Iowa",
@@ -1130,7 +1130,7 @@
      "ratings": 2,
      "yardages": 4,
      "fixes": 21,
-     "reports": 0
+     "reports": 4
     },
     "ia-northwest": {
      "name": "Sioux City, Okoboji and Northwest Iowa",
@@ -1144,7 +1144,7 @@
      "ratings": 2,
      "yardages": 3,
      "fixes": 21,
-     "reports": 0
+     "reports": 7
     },
     "ia-southern": {
      "name": "Council Bluffs and Southern Iowa",
@@ -1158,7 +1158,7 @@
      "ratings": 1,
      "yardages": 1,
      "fixes": 6,
-     "reports": 0
+     "reports": 7
     }
    }
   },
@@ -1204,7 +1204,7 @@
    "ratings": 70,
    "yardages": 88,
    "fixes": 238,
-   "reports": 0,
+   "reports": 19,
    "regions": {
     "il-central": {
      "name": "Springfield, Champaign and Central Illinois",
@@ -1218,7 +1218,7 @@
      "ratings": 11,
      "yardages": 15,
      "fixes": 22,
-     "reports": 0
+     "reports": 3
     },
     "il-chicago-cook": {
      "name": "Chicago and Cook County",
@@ -1232,7 +1232,7 @@
      "ratings": 18,
      "yardages": 20,
      "fixes": 52,
-     "reports": 0
+     "reports": 3
     },
     "il-dupage-fox-valley": {
      "name": "DuPage, Kane and the Fox Valley",
@@ -1260,7 +1260,7 @@
      "ratings": 12,
      "yardages": 17,
      "fixes": 40,
-     "reports": 0
+     "reports": 1
     },
     "il-metro-east-southern": {
      "name": "Metro East and Southern Illinois",
@@ -1274,7 +1274,7 @@
      "ratings": 2,
      "yardages": 4,
      "fixes": 24,
-     "reports": 0
+     "reports": 3
     },
     "il-northwest": {
      "name": "Rockford, the Quad Cities and Northwest Illinois",
@@ -1288,7 +1288,7 @@
      "ratings": 5,
      "yardages": 5,
      "fixes": 16,
-     "reports": 0
+     "reports": 5
     },
     "il-peoria-bloomington": {
      "name": "Peoria, Bloomington and the Illinois Valley",
@@ -1302,7 +1302,7 @@
      "ratings": 7,
      "yardages": 8,
      "fixes": 15,
-     "reports": 0
+     "reports": 3
     },
     "il-will-kankakee": {
      "name": "Will, Kankakee and the South Suburbs",
@@ -1316,7 +1316,7 @@
      "ratings": 10,
      "yardages": 13,
      "fixes": 27,
-     "reports": 0
+     "reports": 1
     }
    }
   },
@@ -1332,7 +1332,7 @@
    "ratings": 37,
    "yardages": 50,
    "fixes": 148,
-   "reports": 0,
+   "reports": 9,
    "regions": {
     "in-east-central": {
      "name": "Muncie, Kokomo and East Central Indiana",
@@ -1360,7 +1360,7 @@
      "ratings": 3,
      "yardages": 3,
      "fixes": 18,
-     "reports": 0
+     "reports": 1
     },
     "in-indianapolis": {
      "name": "Indianapolis",
@@ -1374,7 +1374,7 @@
      "ratings": 13,
      "yardages": 17,
      "fixes": 39,
-     "reports": 0
+     "reports": 3
     },
     "in-northwest-south-bend": {
      "name": "Northwest Indiana, South Bend and Elkhart",
@@ -1388,7 +1388,7 @@
      "ratings": 7,
      "yardages": 9,
      "fixes": 24,
-     "reports": 0
+     "reports": 4
     },
     "in-southern": {
      "name": "Evansville and Southern Indiana",
@@ -1416,7 +1416,7 @@
      "ratings": 1,
      "yardages": 4,
      "fixes": 20,
-     "reports": 0
+     "reports": 1
     }
    }
   },
@@ -1432,7 +1432,7 @@
    "ratings": 8,
    "yardages": 13,
    "fixes": 60,
-   "reports": 0,
+   "reports": 8,
    "regions": {
     "ks-kansas-city-lawrence": {
      "name": "Kansas City and Lawrence",
@@ -1446,7 +1446,7 @@
      "ratings": 3,
      "yardages": 6,
      "fixes": 15,
-     "reports": 0
+     "reports": 1
     },
     "ks-topeka-manhattan-salina": {
      "name": "Topeka, Manhattan and Salina",
@@ -1460,7 +1460,7 @@
      "ratings": 2,
      "yardages": 3,
      "fixes": 18,
-     "reports": 0
+     "reports": 4
     },
     "ks-western": {
      "name": "Western Kansas",
@@ -1474,7 +1474,7 @@
      "ratings": 1,
      "yardages": 2,
      "fixes": 8,
-     "reports": 0
+     "reports": 1
     },
     "ks-wichita-southeast": {
      "name": "Wichita and Southeast Kansas",
@@ -1488,7 +1488,7 @@
      "ratings": 2,
      "yardages": 2,
      "fixes": 19,
-     "reports": 0
+     "reports": 2
     }
    }
   },
@@ -1504,7 +1504,7 @@
    "ratings": 12,
    "yardages": 17,
    "fixes": 54,
-   "reports": 0,
+   "reports": 6,
    "regions": {
     "ky-bluegrass-northern": {
      "name": "Lexington, the Bluegrass and Northern Kentucky",
@@ -1518,7 +1518,7 @@
      "ratings": 4,
      "yardages": 7,
      "fixes": 19,
-     "reports": 0
+     "reports": 1
     },
     "ky-eastern": {
      "name": "Richmond and Eastern Kentucky",
@@ -1532,7 +1532,7 @@
      "ratings": 1,
      "yardages": 1,
      "fixes": 7,
-     "reports": 0
+     "reports": 3
     },
     "ky-louisville": {
      "name": "Louisville",
@@ -1560,7 +1560,7 @@
      "ratings": 1,
      "yardages": 3,
      "fixes": 14,
-     "reports": 0
+     "reports": 2
     }
    }
   },
@@ -1576,7 +1576,7 @@
    "ratings": 7,
    "yardages": 9,
    "fixes": 29,
-   "reports": 0,
+   "reports": 7,
    "regions": {
     "la-louisiana": {
      "name": "Louisiana",
@@ -1590,7 +1590,7 @@
      "ratings": 7,
      "yardages": 9,
      "fixes": 29,
-     "reports": 0
+     "reports": 7
     }
    }
   },
@@ -1606,7 +1606,7 @@
    "ratings": 69,
    "yardages": 84,
    "fixes": 108,
-   "reports": 0,
+   "reports": 12,
    "regions": {
     "ma-boston-south-shore": {
      "name": "Boston, Norfolk and the South Shore",
@@ -1620,7 +1620,7 @@
      "ratings": 20,
      "yardages": 22,
      "fixes": 27,
-     "reports": 0
+     "reports": 1
     },
     "ma-cape-islands-south-coast": {
      "name": "Cape Cod, the Islands and the South Coast",
@@ -1634,7 +1634,7 @@
      "ratings": 12,
      "yardages": 13,
      "fixes": 17,
-     "reports": 0
+     "reports": 3
     },
     "ma-middlesex-essex": {
      "name": "North of Boston: Middlesex and Essex",
@@ -1648,7 +1648,7 @@
      "ratings": 14,
      "yardages": 18,
      "fixes": 26,
-     "reports": 0
+     "reports": 3
     },
     "ma-worcester-western": {
      "name": "Worcester and Western Massachusetts",
@@ -1662,7 +1662,7 @@
      "ratings": 23,
      "yardages": 31,
      "fixes": 38,
-     "reports": 0
+     "reports": 5
     }
    }
   },
@@ -1678,7 +1678,7 @@
    "ratings": 11,
    "yardages": 11,
    "fixes": 67,
-   "reports": 0,
+   "reports": 3,
    "regions": {
     "md-baltimore-eastern-shore": {
      "name": "Baltimore and the Eastern Shore",
@@ -1692,7 +1692,7 @@
      "ratings": 8,
      "yardages": 8,
      "fixes": 42,
-     "reports": 0
+     "reports": 1
     },
     "md-dc-suburbs-western": {
      "name": "Washington Suburbs, Southern and Western Maryland",
@@ -1706,7 +1706,7 @@
      "ratings": 3,
      "yardages": 3,
      "fixes": 25,
-     "reports": 0
+     "reports": 2
     }
    }
   },
@@ -1722,7 +1722,7 @@
    "ratings": 15,
    "yardages": 30,
    "fixes": 41,
-   "reports": 0,
+   "reports": 6,
    "regions": {
     "me-maine": {
      "name": "Maine",
@@ -1736,37 +1736,37 @@
      "ratings": 15,
      "yardages": 30,
      "fixes": 41,
-     "reports": 0
+     "reports": 6
     }
    }
   },
   "MI": {
    "name": "Michigan",
-   "courses": 880,
-   "website": 763,
-   "card": 256,
-   "confirmed": 256,
-   "pars": 469,
-   "handicaps": 334,
-   "tees": 259,
-   "ratings": 176,
-   "yardages": 256,
-   "fixes": 465,
-   "reports": 1,
+   "courses": 882,
+   "website": 767,
+   "card": 275,
+   "confirmed": 275,
+   "pars": 474,
+   "handicaps": 343,
+   "tees": 270,
+   "ratings": 185,
+   "yardages": 267,
+   "fixes": 502,
+   "reports": 62,
    "regions": {
     "mi-detroit-ann-arbor": {
      "name": "Detroit, Ann Arbor and Downriver",
      "courses": 104,
-     "website": 97,
-     "card": 49,
-     "confirmed": 49,
-     "pars": 75,
-     "handicaps": 55,
-     "tees": 52,
-     "ratings": 34,
-     "yardages": 50,
-     "fixes": 117,
-     "reports": 0
+     "website": 98,
+     "card": 60,
+     "confirmed": 60,
+     "pars": 76,
+     "handicaps": 59,
+     "tees": 56,
+     "ratings": 38,
+     "yardages": 54,
+     "fixes": 137,
+     "reports": 2
     },
     "mi-flint-thumb": {
      "name": "Flint and the Thumb",
@@ -1780,7 +1780,7 @@
      "ratings": 13,
      "yardages": 16,
      "fixes": 20,
-     "reports": 0
+     "reports": 4
     },
     "mi-lansing-jackson": {
      "name": "Lansing and Jackson",
@@ -1794,7 +1794,7 @@
      "ratings": 6,
      "yardages": 15,
      "fixes": 27,
-     "reports": 0
+     "reports": 1
     },
     "mi-macomb-blue-water": {
      "name": "Macomb and the Blue Water Area",
@@ -1808,7 +1808,7 @@
      "ratings": 15,
      "yardages": 23,
      "fixes": 47,
-     "reports": 0
+     "reports": 5
     },
     "mi-north": {
      "name": "Northern Michigan",
@@ -1822,7 +1822,7 @@
      "ratings": 8,
      "yardages": 14,
      "fixes": 28,
-     "reports": 0
+     "reports": 3
     },
     "mi-northwest": {
      "name": "Traverse City and Northwest Michigan",
@@ -1836,21 +1836,21 @@
      "ratings": 21,
      "yardages": 24,
      "fixes": 38,
-     "reports": 0
+     "reports": 7
     },
     "mi-oakland-livingston": {
      "name": "Oakland and Livingston",
-     "courses": 111,
-     "website": 105,
-     "card": 43,
-     "confirmed": 43,
-     "pars": 82,
-     "handicaps": 47,
-     "tees": 43,
-     "ratings": 30,
-     "yardages": 42,
-     "fixes": 84,
-     "reports": 1
+     "courses": 113,
+     "website": 108,
+     "card": 51,
+     "confirmed": 51,
+     "pars": 86,
+     "handicaps": 52,
+     "tees": 50,
+     "ratings": 35,
+     "yardages": 49,
+     "fixes": 101,
+     "reports": 4
     },
     "mi-saginaw-bay": {
      "name": "Saginaw Bay and Central Michigan",
@@ -1864,7 +1864,7 @@
      "ratings": 15,
      "yardages": 19,
      "fixes": 31,
-     "reports": 0
+     "reports": 7
     },
     "mi-southwest": {
      "name": "Southwest Michigan",
@@ -1878,7 +1878,7 @@
      "ratings": 9,
      "yardages": 13,
      "fixes": 24,
-     "reports": 0
+     "reports": 8
     },
     "mi-upper-peninsula": {
      "name": "Upper Peninsula",
@@ -1892,7 +1892,7 @@
      "ratings": 6,
      "yardages": 10,
      "fixes": 14,
-     "reports": 0
+     "reports": 11
     },
     "mi-west": {
      "name": "West Michigan",
@@ -1906,23 +1906,23 @@
      "ratings": 19,
      "yardages": 30,
      "fixes": 35,
-     "reports": 0
+     "reports": 10
     }
    }
   },
   "MN": {
    "name": "Minnesota",
    "courses": 460,
-   "website": 254,
-   "card": 36,
-   "confirmed": 36,
-   "pars": 197,
-   "handicaps": 87,
-   "tees": 39,
-   "ratings": 28,
-   "yardages": 39,
-   "fixes": 176,
-   "reports": 0,
+   "website": 257,
+   "card": 39,
+   "confirmed": 39,
+   "pars": 198,
+   "handicaps": 90,
+   "tees": 42,
+   "ratings": 30,
+   "yardages": 42,
+   "fixes": 185,
+   "reports": 8,
    "regions": {
     "mn-central-southwest": {
      "name": "St. Cloud, Mankato and Southwest Minnesota",
@@ -1936,35 +1936,35 @@
      "ratings": 5,
      "yardages": 9,
      "fixes": 34,
-     "reports": 0
+     "reports": 1
     },
     "mn-duluth-brainerd": {
      "name": "Duluth, the Arrowhead and Brainerd Lakes",
      "courses": 85,
-     "website": 39,
-     "card": 4,
-     "confirmed": 4,
-     "pars": 30,
-     "handicaps": 11,
-     "tees": 5,
-     "ratings": 4,
-     "yardages": 5,
-     "fixes": 28,
-     "reports": 0
+     "website": 40,
+     "card": 5,
+     "confirmed": 5,
+     "pars": 31,
+     "handicaps": 12,
+     "tees": 6,
+     "ratings": 5,
+     "yardages": 6,
+     "fixes": 31,
+     "reports": 2
     },
     "mn-minneapolis-west-metro": {
      "name": "Minneapolis and the West Metro",
      "courses": 81,
-     "website": 48,
-     "card": 5,
-     "confirmed": 5,
+     "website": 49,
+     "card": 6,
+     "confirmed": 6,
      "pars": 40,
-     "handicaps": 19,
-     "tees": 6,
+     "handicaps": 20,
+     "tees": 7,
      "ratings": 4,
-     "yardages": 6,
-     "fixes": 36,
-     "reports": 0
+     "yardages": 7,
+     "fixes": 39,
+     "reports": 1
     },
     "mn-northwest": {
      "name": "Moorhead, Bemidji and Northwest Minnesota",
@@ -1978,7 +1978,7 @@
      "ratings": 3,
      "yardages": 3,
      "fixes": 16,
-     "reports": 0
+     "reports": 1
     },
     "mn-southeast": {
      "name": "Rochester and Southeast Minnesota",
@@ -1992,37 +1992,37 @@
      "ratings": 6,
      "yardages": 8,
      "fixes": 24,
-     "reports": 0
+     "reports": 1
     },
     "mn-st-paul-east-metro": {
      "name": "St. Paul and the East Metro",
      "courses": 87,
-     "website": 61,
-     "card": 8,
-     "confirmed": 8,
+     "website": 62,
+     "card": 9,
+     "confirmed": 9,
      "pars": 40,
-     "handicaps": 15,
-     "tees": 8,
-     "ratings": 6,
-     "yardages": 8,
-     "fixes": 38,
-     "reports": 0
+     "handicaps": 16,
+     "tees": 9,
+     "ratings": 7,
+     "yardages": 9,
+     "fixes": 41,
+     "reports": 2
     }
    }
   },
   "MO": {
    "name": "Missouri",
    "courses": 320,
-   "website": 200,
-   "card": 44,
-   "confirmed": 44,
+   "website": 202,
+   "card": 45,
+   "confirmed": 45,
    "pars": 142,
    "handicaps": 92,
-   "tees": 45,
-   "ratings": 31,
-   "yardages": 44,
-   "fixes": 88,
-   "reports": 0,
+   "tees": 46,
+   "ratings": 32,
+   "yardages": 45,
+   "fixes": 92,
+   "reports": 17,
    "regions": {
     "mo-central-lake-ozarks": {
      "name": "Columbia, Jefferson City and Lake of the Ozarks",
@@ -2036,7 +2036,7 @@
      "ratings": 3,
      "yardages": 4,
      "fixes": 13,
-     "reports": 0
+     "reports": 4
     },
     "mo-kansas-city-north": {
      "name": "Kansas City and North Missouri",
@@ -2050,12 +2050,12 @@
      "ratings": 10,
      "yardages": 12,
      "fixes": 26,
-     "reports": 0
+     "reports": 4
     },
     "mo-springfield-ozarks": {
      "name": "Springfield, Branson and the Ozarks",
      "courses": 57,
-     "website": 35,
+     "website": 36,
      "card": 6,
      "confirmed": 6,
      "pars": 21,
@@ -2063,22 +2063,22 @@
      "tees": 7,
      "ratings": 5,
      "yardages": 6,
-     "fixes": 11,
-     "reports": 0
+     "fixes": 12,
+     "reports": 7
     },
     "mo-st-louis-southeast": {
      "name": "St. Louis and Southeast Missouri",
      "courses": 103,
-     "website": 69,
-     "card": 22,
-     "confirmed": 22,
+     "website": 70,
+     "card": 23,
+     "confirmed": 23,
      "pars": 66,
      "handicaps": 48,
-     "tees": 22,
-     "ratings": 13,
-     "yardages": 22,
-     "fixes": 38,
-     "reports": 0
+     "tees": 23,
+     "ratings": 14,
+     "yardages": 23,
+     "fixes": 41,
+     "reports": 2
     }
    }
   },
@@ -2115,7 +2115,7 @@
   "MS": {
    "name": "Mississippi",
    "courses": 109,
-   "website": 49,
+   "website": 50,
    "card": 3,
    "confirmed": 3,
    "pars": 22,
@@ -2123,13 +2123,13 @@
    "tees": 3,
    "ratings": 3,
    "yardages": 3,
-   "fixes": 18,
-   "reports": 0,
+   "fixes": 19,
+   "reports": 7,
    "regions": {
     "ms-mississippi": {
      "name": "Mississippi",
      "courses": 109,
-     "website": 49,
+     "website": 50,
      "card": 3,
      "confirmed": 3,
      "pars": 22,
@@ -2137,8 +2137,8 @@
      "tees": 3,
      "ratings": 3,
      "yardages": 3,
-     "fixes": 18,
-     "reports": 0
+     "fixes": 19,
+     "reports": 7
     }
    }
   },
@@ -2174,22 +2174,22 @@
   },
   "NC": {
    "name": "North Carolina",
-   "courses": 488,
-   "website": 297,
-   "card": 35,
-   "confirmed": 35,
-   "pars": 167,
-   "handicaps": 82,
-   "tees": 36,
-   "ratings": 26,
-   "yardages": 35,
-   "fixes": 119,
-   "reports": 0,
+   "courses": 490,
+   "website": 302,
+   "card": 47,
+   "confirmed": 47,
+   "pars": 173,
+   "handicaps": 93,
+   "tees": 48,
+   "ratings": 37,
+   "yardages": 47,
+   "fixes": 135,
+   "reports": 13,
    "regions": {
     "nc-asheville-mountains": {
      "name": "Asheville and the Mountains",
      "courses": 75,
-     "website": 40,
+     "website": 41,
      "card": 7,
      "confirmed": 7,
      "pars": 24,
@@ -2197,13 +2197,13 @@
      "tees": 7,
      "ratings": 4,
      "yardages": 7,
-     "fixes": 23,
+     "fixes": 24,
      "reports": 0
     },
     "nc-charlotte": {
      "name": "Charlotte Metro",
      "courses": 81,
-     "website": 62,
+     "website": 63,
      "card": 10,
      "confirmed": 10,
      "pars": 39,
@@ -2211,8 +2211,8 @@
      "tees": 11,
      "ratings": 6,
      "yardages": 10,
-     "fixes": 21,
-     "reports": 0
+     "fixes": 22,
+     "reports": 2
     },
     "nc-east": {
      "name": "Greenville, the Outer Banks and Eastern North Carolina",
@@ -2226,70 +2226,70 @@
      "ratings": 3,
      "yardages": 3,
      "fixes": 12,
-     "reports": 0
+     "reports": 2
     },
     "nc-sandhills": {
      "name": "Pinehurst, Fayetteville and the Sandhills",
      "courses": 66,
      "website": 33,
-     "card": 5,
-     "confirmed": 5,
+     "card": 6,
+     "confirmed": 6,
      "pars": 18,
-     "handicaps": 7,
-     "tees": 5,
-     "ratings": 5,
-     "yardages": 5,
-     "fixes": 10,
-     "reports": 0
+     "handicaps": 8,
+     "tees": 6,
+     "ratings": 6,
+     "yardages": 6,
+     "fixes": 11,
+     "reports": 3
     },
     "nc-triad-high-country": {
      "name": "Greensboro, Winston-Salem and the High Country",
      "courses": 86,
-     "website": 55,
-     "card": 5,
-     "confirmed": 5,
-     "pars": 30,
-     "handicaps": 16,
-     "tees": 5,
-     "ratings": 4,
-     "yardages": 5,
-     "fixes": 20,
-     "reports": 0
+     "website": 56,
+     "card": 8,
+     "confirmed": 8,
+     "pars": 31,
+     "handicaps": 19,
+     "tees": 8,
+     "ratings": 7,
+     "yardages": 8,
+     "fixes": 24,
+     "reports": 3
     },
     "nc-triangle": {
      "name": "Raleigh, Durham and the Triangle",
      "courses": 70,
      "website": 55,
-     "card": 5,
-     "confirmed": 5,
-     "pars": 35,
-     "handicaps": 15,
-     "tees": 5,
-     "ratings": 4,
-     "yardages": 5,
-     "fixes": 19,
-     "reports": 0
+     "card": 8,
+     "confirmed": 8,
+     "pars": 36,
+     "handicaps": 17,
+     "tees": 8,
+     "ratings": 6,
+     "yardages": 8,
+     "fixes": 22,
+     "reports": 2
     },
     "nc-wilmington-coast": {
      "name": "Wilmington and the Southern Coast",
-     "courses": 53,
-     "website": 25,
-     "card": 0,
-     "confirmed": 0,
-     "pars": 12,
-     "handicaps": 6,
-     "tees": 0,
-     "ratings": 0,
-     "yardages": 0,
-     "fixes": 14,
-     "reports": 0
+     "courses": 55,
+     "website": 27,
+     "card": 5,
+     "confirmed": 5,
+     "pars": 16,
+     "handicaps": 11,
+     "tees": 5,
+     "ratings": 5,
+     "yardages": 5,
+     "fixes": 20,
+     "reports": 1
     }
    }
   },
   "ND": {
    "name": "North Dakota",
    "courses": 122,
-   "website": 24,
+   "website": 25,
    "card": 0,
    "confirmed": 0,
    "pars": 63,
@@ -2297,13 +2297,13 @@
    "tees": 0,
    "ratings": 0,
    "yardages": 0,
-   "fixes": 8,
-   "reports": 0,
+   "fixes": 9,
+   "reports": 1,
    "regions": {
     "nd-north-dakota": {
      "name": "North Dakota",
      "courses": 122,
-     "website": 24,
+     "website": 25,
      "card": 0,
      "confirmed": 0,
      "pars": 63,
@@ -2311,65 +2311,65 @@
      "tees": 0,
      "ratings": 0,
      "yardages": 0,
-     "fixes": 8,
-     "reports": 0
+     "fixes": 9,
+     "reports": 1
     }
    }
   },
   "NE": {
    "name": "Nebraska",
    "courses": 204,
-   "website": 129,
-   "card": 0,
-   "confirmed": 0,
-   "pars": 64,
-   "handicaps": 25,
-   "tees": 0,
-   "ratings": 0,
-   "yardages": 0,
-   "fixes": 45,
-   "reports": 0,
+   "website": 131,
+   "card": 18,
+   "confirmed": 18,
+   "pars": 74,
+   "handicaps": 37,
+   "tees": 17,
+   "ratings": 13,
+   "yardages": 17,
+   "fixes": 65,
+   "reports": 11,
    "regions": {
     "ne-central-western": {
      "name": "Central and Western Nebraska",
      "courses": 80,
-     "website": 47,
-     "card": 0,
-     "confirmed": 0,
-     "pars": 23,
+     "website": 48,
+     "card": 1,
+     "confirmed": 1,
+     "pars": 24,
      "handicaps": 3,
-     "tees": 0,
+     "tees": 1,
      "ratings": 0,
-     "yardages": 0,
-     "fixes": 19,
-     "reports": 0
+     "yardages": 1,
+     "fixes": 21,
+     "reports": 6
     },
     "ne-lincoln-eastern": {
      "name": "Lincoln and Eastern Nebraska",
      "courses": 70,
-     "website": 44,
-     "card": 0,
-     "confirmed": 0,
-     "pars": 26,
-     "handicaps": 11,
-     "tees": 0,
-     "ratings": 0,
-     "yardages": 0,
-     "fixes": 13,
-     "reports": 0
+     "website": 45,
+     "card": 7,
+     "confirmed": 7,
+     "pars": 29,
+     "handicaps": 17,
+     "tees": 6,
+     "ratings": 5,
+     "yardages": 6,
+     "fixes": 21,
+     "reports": 5
     },
     "ne-omaha": {
      "name": "Omaha",
      "courses": 54,
      "website": 38,
-     "card": 0,
-     "confirmed": 0,
-     "pars": 15,
-     "handicaps": 11,
-     "tees": 0,
-     "ratings": 0,
-     "yardages": 0,
-     "fixes": 13,
+     "card": 10,
+     "confirmed": 10,
+     "pars": 21,
+     "handicaps": 17,
+     "tees": 10,
+     "ratings": 8,
+     "yardages": 10,
+     "fixes": 23,
      "reports": 0
     }
    }
@@ -2378,72 +2378,72 @@
    "name": "New Hampshire",
    "courses": 98,
    "website": 85,
-   "card": 0,
-   "confirmed": 0,
-   "pars": 64,
-   "handicaps": 22,
-   "tees": 4,
-   "ratings": 0,
-   "yardages": 2,
-   "fixes": 18,
+   "card": 16,
+   "confirmed": 16,
+   "pars": 67,
+   "handicaps": 34,
+   "tees": 19,
+   "ratings": 13,
+   "yardages": 18,
+   "fixes": 34,
    "reports": 0,
    "regions": {
     "nh-new-hampshire": {
      "name": "New Hampshire",
      "courses": 98,
      "website": 85,
-     "card": 0,
-     "confirmed": 0,
-     "pars": 64,
-     "handicaps": 22,
-     "tees": 4,
-     "ratings": 0,
-     "yardages": 2,
-     "fixes": 18,
+     "card": 16,
+     "confirmed": 16,
+     "pars": 67,
+     "handicaps": 34,
+     "tees": 19,
+     "ratings": 13,
+     "yardages": 18,
+     "fixes": 34,
      "reports": 0
     }
    }
   },
   "NJ": {
    "name": "New Jersey",
-   "courses": 322,
-   "website": 164,
-   "card": 0,
-   "confirmed": 0,
-   "pars": 90,
-   "handicaps": 38,
-   "tees": 3,
-   "ratings": 0,
-   "yardages": 1,
-   "fixes": 111,
+   "courses": 323,
+   "website": 167,
+   "card": 22,
+   "confirmed": 22,
+   "pars": 100,
+   "handicaps": 53,
+   "tees": 24,
+   "ratings": 21,
+   "yardages": 23,
+   "fixes": 138,
    "reports": 0,
    "regions": {
     "nj-bergen-essex": {
      "name": "Bergen, Essex and the Gateway",
      "courses": 51,
      "website": 33,
-     "card": 0,
-     "confirmed": 0,
-     "pars": 17,
-     "handicaps": 3,
-     "tees": 0,
-     "ratings": 0,
-     "yardages": 0,
-     "fixes": 22,
+     "card": 1,
+     "confirmed": 1,
+     "pars": 18,
+     "handicaps": 4,
+     "tees": 1,
+     "ratings": 1,
+     "yardages": 1,
+     "fixes": 23,
      "reports": 0
     },
     "nj-central-monmouth": {
      "name": "Central Jersey and Monmouth",
      "courses": 109,
-     "website": 58,
-     "card": 0,
-     "confirmed": 0,
-     "pars": 38,
-     "handicaps": 17,
-     "tees": 1,
-     "ratings": 0,
-     "yardages": 0,
-     "fixes": 33,
+     "website": 60,
+     "card": 12,
+     "confirmed": 12,
+     "pars": 41,
+     "handicaps": 24,
+     "tees": 12,
+     "ratings": 12,
+     "yardages": 12,
+     "fixes": 49,
      "reports": 0
     },
     "nj-delaware-valley": {
@@ -2464,28 +2464,28 @@
      "name": "Atlantic City, Cape May and Ocean County",
      "courses": 56,
      "website": 22,
-     "card": 0,
-     "confirmed": 0,
-     "pars": 14,
-     "handicaps": 8,
-     "tees": 0,
-     "ratings": 0,
-     "yardages": 0,
-     "fixes": 19,
+     "card": 2,
+     "confirmed": 2,
+     "pars": 16,
+     "handicaps": 9,
+     "tees": 2,
+     "ratings": 2,
+     "yardages": 2,
+     "fixes": 21,
      "reports": 0
     },
     "nj-skylands": {
      "name": "Morris and the Skylands",
-     "courses": 53,
-     "website": 26,
-     "card": 0,
-     "confirmed": 0,
-     "pars": 12,
-     "handicaps": 7,
-     "tees": 2,
-     "ratings": 0,
-     "yardages": 1,
-     "fixes": 13,
+     "courses": 54,
+     "website": 27,
+     "card": 7,
+     "confirmed": 7,
+     "pars": 16,
+     "handicaps": 13,
+     "tees": 9,
+     "ratings": 6,
+     "yardages": 8,
+     "fixes": 21,
      "reports": 0
     }
    }
@@ -2493,29 +2493,29 @@
   "NM": {
    "name": "New Mexico",
    "courses": 98,
-   "website": 83,
-   "card": 0,
-   "confirmed": 0,
+   "website": 85,
+   "card": 3,
+   "confirmed": 3,
    "pars": 19,
-   "handicaps": 11,
-   "tees": 0,
-   "ratings": 0,
-   "yardages": 0,
-   "fixes": 7,
+   "handicaps": 13,
+   "tees": 2,
+   "ratings": 2,
+   "yardages": 2,
+   "fixes": 13,
    "reports": 0,
    "regions": {
     "nm-new-mexico": {
      "name": "New Mexico",
      "courses": 98,
-     "website": 83,
-     "card": 0,
-     "confirmed": 0,
+     "website": 85,
+     "card": 3,
+     "confirmed": 3,
      "pars": 19,
-     "handicaps": 11,
-     "tees": 0,
-     "ratings": 0,
-     "yardages": 0,
-     "fixes": 7,
+     "handicaps": 13,
+     "tees": 2,
+     "ratings": 2,
+     "yardages": 2,
+     "fixes": 13,
      "reports": 0
     }
    }
@@ -2523,7 +2523,7 @@
   "NV": {
    "name": "Nevada",
    "courses": 109,
-   "website": 90,
+   "website": 91,
    "card": 0,
    "confirmed": 0,
    "pars": 47,
@@ -2531,13 +2531,13 @@
    "tees": 0,
    "ratings": 0,
    "yardages": 0,
-   "fixes": 11,
+   "fixes": 12,
    "reports": 0,
    "regions": {
     "nv-nevada": {
      "name": "Nevada",
      "courses": 109,
-     "website": 90,
+     "website": 91,
      "card": 0,
      "confirmed": 0,
      "pars": 47,
@@ -2545,7 +2545,7 @@
      "tees": 0,
      "ratings": 0,
      "yardages": 0,
-     "fixes": 11,
+     "fixes": 12,
      "reports": 0
     }
    }
@@ -2553,15 +2553,15 @@
   "NY": {
    "name": "New York",
    "courses": 798,
-   "website": 500,
-   "card": 0,
-   "confirmed": 0,
-   "pars": 318,
-   "handicaps": 151,
-   "tees": 4,
-   "ratings": 0,
-   "yardages": 2,
-   "fixes": 194,
+   "website": 503,
+   "card": 2,
+   "confirmed": 2,
+   "pars": 319,
+   "handicaps": 152,
+   "tees": 6,
+   "ratings": 1,
+   "yardages": 4,
+   "fixes": 202,
    "reports": 0,
    "regions": {
     "ny-buffalo": {
@@ -2581,15 +2581,15 @@
     "ny-capital-region": {
      "name": "Albany and the Capital Region",
      "courses": 81,
-     "website": 52,
-     "card": 0,
-     "confirmed": 0,
-     "pars": 23,
-     "handicaps": 7,
-     "tees": 0,
-     "ratings": 0,
-     "yardages": 0,
-     "fixes": 23,
+     "website": 54,
+     "card": 2,
+     "confirmed": 2,
+     "pars": 24,
+     "handicaps": 8,
+     "tees": 2,
+     "ratings": 1,
+     "yardages": 2,
+     "fixes": 29,
      "reports": 0
     },
     "ny-hudson-valley": {
@@ -2609,7 +2609,7 @@
     "ny-long-island": {
      "name": "Long Island",
      "courses": 135,
-     "website": 82,
+     "website": 83,
      "card": 0,
      "confirmed": 0,
      "pars": 54,
@@ -2617,7 +2617,7 @@
      "tees": 0,
      "ratings": 0,
      "yardages": 0,
-     "fixes": 58,
+     "fixes": 60,
      "reports": 0
     },
     "ny-mohawk-valley": {
@@ -3257,7 +3257,7 @@
   "TN": {
    "name": "Tennessee",
    "courses": 238,
-   "website": 138,
+   "website": 140,
    "card": 0,
    "confirmed": 0,
    "pars": 93,
@@ -3265,7 +3265,7 @@
    "tees": 0,
    "ratings": 0,
    "yardages": 0,
-   "fixes": 55,
+   "fixes": 57,
    "reports": 0,
    "regions": {
     "tn-chattanooga-plateau": {
@@ -3285,7 +3285,7 @@
     "tn-knoxville-east": {
      "name": "Knoxville, the Smokies and the Tri-Cities",
      "courses": 70,
-     "website": 47,
+     "website": 48,
      "card": 0,
      "confirmed": 0,
      "pars": 23,
@@ -3293,7 +3293,7 @@
      "tees": 0,
      "ratings": 0,
      "yardages": 0,
-     "fixes": 29,
+     "fixes": 30,
      "reports": 0
     },
     "tn-nashville-middle": {
@@ -3313,7 +3313,7 @@
     "tn-west": {
      "name": "Memphis, Jackson and West Tennessee",
      "courses": 53,
-     "website": 32,
+     "website": 33,
      "card": 0,
      "confirmed": 0,
      "pars": 21,
@@ -3321,7 +3321,7 @@
      "tees": 0,
      "ratings": 0,
      "yardages": 0,
-     "fixes": 13,
+     "fixes": 14,
      "reports": 0
     }
    }
@@ -3329,7 +3329,7 @@
   "TX": {
    "name": "Texas",
    "courses": 797,
-   "website": 206,
+   "website": 361,
    "card": 0,
    "confirmed": 0,
    "pars": 232,
@@ -3337,13 +3337,13 @@
    "tees": 2,
    "ratings": 0,
    "yardages": 1,
-   "fixes": 4,
+   "fixes": 159,
    "reports": 0,
    "regions": {
     "tx-austin-central": {
      "name": "Austin, Waco and Central Texas",
      "courses": 116,
-     "website": 32,
+     "website": 67,
      "card": 0,
      "confirmed": 0,
      "pars": 42,
@@ -3351,13 +3351,13 @@
      "tees": 1,
      "ratings": 0,
      "yardages": 0,
-     "fixes": 2,
+     "fixes": 37,
      "reports": 0
     },
     "tx-coastal-bend-valley": {
      "name": "Corpus Christi and the Rio Grande Valley",
      "courses": 61,
-     "website": 11,
+     "website": 21,
      "card": 0,
      "confirmed": 0,
      "pars": 9,
@@ -3365,13 +3365,13 @@
      "tees": 0,
      "ratings": 0,
      "yardages": 0,
-     "fixes": 0,
+     "fixes": 10,
      "reports": 0
     },
     "tx-dallas": {
      "name": "Dallas and the East Metroplex",
      "courses": 93,
-     "website": 25,
+     "website": 53,
      "card": 0,
      "confirmed": 0,
      "pars": 33,
@@ -3379,13 +3379,13 @@
      "tees": 0,
      "ratings": 0,
      "yardages": 0,
-     "fixes": 0,
+     "fixes": 28,
      "reports": 0
     },
     "tx-east-texas": {
      "name": "East Texas and the Golden Triangle",
      "courses": 61,
-     "website": 9,
+     "website": 20,
      "card": 0,
      "confirmed": 0,
      "pars": 23,
@@ -3393,13 +3393,13 @@
      "tees": 0,
      "ratings": 0,
      "yardages": 0,
-     "fixes": 0,
+     "fixes": 11,
      "reports": 0
     },
     "tx-fort-worth": {
      "name": "Fort Worth and the West Metroplex",
      "courses": 117,
-     "website": 24,
+     "website": 48,
      "card": 0,
      "confirmed": 0,
      "pars": 30,
@@ -3407,13 +3407,13 @@
      "tees": 0,
      "ratings": 0,
      "yardages": 0,
-     "fixes": 0,
+     "fixes": 24,
      "reports": 0
     },
     "tx-houston": {
      "name": "Greater Houston",
      "courses": 142,
-     "website": 66,
+     "website": 90,
      "card": 0,
      "confirmed": 0,
      "pars": 57,
@@ -3421,13 +3421,13 @@
      "tees": 0,
      "ratings": 0,
      "yardages": 0,
-     "fixes": 2,
+     "fixes": 26,
      "reports": 0
     },
     "tx-panhandle-big-country": {
      "name": "Panhandle, South Plains and Big Country",
      "courses": 78,
-     "website": 16,
+     "website": 35,
      "card": 0,
      "confirmed": 0,
      "pars": 6,
@@ -3435,13 +3435,13 @@
      "tees": 1,
      "ratings": 0,
      "yardages": 1,
-     "fixes": 0,
+     "fixes": 19,
      "reports": 0
     },
     "tx-san-antonio": {
      "name": "San Antonio and the Hill Country",
      "courses": 72,
-     "website": 16,
+     "website": 20,
      "card": 0,
      "confirmed": 0,
      "pars": 26,
@@ -3449,7 +3449,7 @@
      "tees": 0,
      "ratings": 0,
      "yardages": 0,
-     "fixes": 0,
+     "fixes": 4,
      "reports": 0
     },
     "tx-west-texas": {

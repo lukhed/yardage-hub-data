@@ -13,7 +13,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 0879a657-4c3d-4e4a-b52e-3601693c4787,way/1549482620,Minneopa Golf Club,,course,,,active,9,33,,,,https://www.golfmankato.com/,,,,,MN,,US,44.1498993,-94.0666437,2026-10-11T15:12:30Z
 0971ac68-302c-449d-a714-547f78710a4d,way/876149193,,,course,,,active,18,,,,,,,,,,MN,,US,45.3686148,-92.8495863,2026-10-11T13:31:02Z
 0adc1d3a-2dcd-4459-a09a-40b6e119318f,way/1029425042,,,course,,,active,9,36,,,,,,,,,MN,,US,45.6555009,-93.8988388,2026-10-11T13:31:06Z
-0aea4d94-4128-424a-882a-171a4e3d7c59,way/45022711,Golden Valley Country Club,,course,,,active,18,73,,,,,,,7001 Golden Valley Road,Golden Valley,MN,55427,US,44.9891468,-93.36958,2026-10-11T15:11:53Z
+0aea4d94-4128-424a-882a-171a4e3d7c59,way/45022711,Golden Valley Country Club,,course,,,active,18,73,,,,https://www.theclubgv.com/,https://www.theclubgv.com/_filelib/ImageGallery/Golf/Course_Tour/Main_Scorecard_202400002.jpg,,7001 Golden Valley Road,Golden Valley,MN,55427,US,44.9891468,-93.36958,2026-12-02T05:46:04Z
 0b7a7927-d5db-47ff-a3f2-c80b785c9864,way/371543806,The Ledgend,,course,,,active,18,72,,,,,,,6325 Wynne Creek Dr,Aurora,MN,55705,US,47.5893145,-92.3093614,2026-10-11T15:12:14Z
 0be3f48b-59d4-48f4-bd20-6940f8a74cdc,way/486006170,Hendricks Golf Club,,course,,,active,9,36,,,,https://hendricksgolfclub.com/,https://hendricksgolfclub.com/wp-content/uploads/sites/70/2024/04/Scorecard.pdf,,,Hendricks,MN,56136,US,44.5082368,-96.4483481,2026-11-26T05:40:38Z
 0c30b793-f726-4a48-b78f-a5c61e760627,way/296377728,StoneRidge Golf Club,,course,,,active,18,72,,,+1-651-436-4653,https://stoneridgegc.com/,,,13600 North Hudson Boulevard,Stillwater,MN,55082,US,44.9534695,-92.8296488,2026-10-11T15:12:10Z
@@ -31,7 +31,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 14c3a0da-5381-4bce-a7f1-87952d10fcee,way/805562013,Tracy Country Club,,course,,,active,9,36,,,,https://www.tracymngolf.com/,,,,,MN,,US,44.2353141,-95.5758066,2026-10-28T17:27:36Z
 14dc2dd9-d717-4fb7-9a66-f2d0487a2f78,way/1054556892,Minniwaska Golf Club,,course,,,active,,,,,,https://www.minnewaskagolf.com/,,,,,MN,,US,45.6620844,-95.4182071,2026-10-11T15:12:24Z
 1581def9-6cd0-4e59-9051-3223bfcfe30d,way/234100224,Bluff Creek Golf Course,,course,,,active,18,72,,,,https://bluffcreek.com/,,,,,MN,,US,44.8226906,-93.5490049,2026-10-29T17:32:05Z
-160576a2-8c7d-4f24-948d-79da9f706435,way/161812937,Pine Beach East Golf Course,,course,,,active,,,,,,,,,11266 Pine Beach Peninsula,Brainerd,MN,56401,US,46.3918233,-94.3756937,2026-10-11T15:12:01Z
+160576a2-8c7d-4f24-948d-79da9f706435,way/161812937,Pine Beach East Golf Course,,course,,,active,18,72,,,,https://www.maddens.com/golf/courses/pine-beach-east/,https://www.maddens.com/content/uploads/2019/12/Pine-Beach-East-Scorecard.pdf,,11266 Pine Beach Peninsula,Brainerd,MN,56401,US,46.3918233,-94.3756937,2026-12-02T00:36:40Z
 161a142e-8bb6-4f8d-a002-c793185aed10,way/274480512,Veterans Golf Course,,course,,,active,,,,,,,,,,,MN,,US,45.572486,-94.221481,2026-10-11T13:30:16Z
 16b9c4f5-3bfb-4b44-838f-16eb43692bbe,way/75533915,Northern Hills Golf Course,,course,,,active,,,,,,,,,,,MN,,US,44.0724924,-92.5311975,2026-10-11T15:11:55Z
 16c7f002-35e2-4a76-b0af-5ccca550a2a7,way/1229283094,Pokegama Pitch & Putt,,par3,,,active,,,,,,https://www.pokegamalakerv.com/golf-course,,,,,MN,,US,45.870357,-93.0483533,2026-10-11T15:12:27Z
@@ -103,7 +103,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 361cb11a-f6e1-40f4-8101-ef3f82ba8e8f,way/296377729,Royal Golf Club,,course,,,active,18,72,,,+1-651-505-9050,https://royalclubmn.com/,,,11455 20th Street North,Lake Elmo,MN,55042,US,44.9722769,-92.8717113,2026-10-11T15:12:10Z
 376f0273-4f82-4d23-b99a-bba05830d2e2,way/45396323,Interlachen Country Club,,course,,,active,18,72,,,,https://www.interlachencc.org/,,,6200 Interlachen Boulevard,,MN,,US,44.9150467,-93.3775389,2026-10-11T15:06:05Z
 38143f92-cd1d-4c00-bbf8-e7635fc1c220,way/162834286,,,course,,,active,,,,,,,,,,,MN,,US,46.9768378,-93.59108,2026-10-11T15:12:01Z
-3919459f-fe79-4fba-8885-337eba99d57d,relation/2442689,Links at Northfork,,course,,,active,18,72,,,,,,,9333 Alpine Drive Northwest,Ramsey,MN,55303,US,45.2541901,-93.5011196,2026-10-11T15:12:33Z
+3919459f-fe79-4fba-8885-337eba99d57d,relation/2442689,Links at Northfork,,course,,,active,18,72,,,,https://www.golfthelinks.com/,https://www.golfthelinks.com/scorecard,,9333 Alpine Drive Northwest,Ramsey,MN,55303,US,45.2541901,-93.5011196,2026-12-02T05:46:05Z
 39c70712-cd57-400b-8d2a-69d16e84f400,way/475410483,,,course,,,active,,,,,,,,,,,MN,,US,48.6972516,-96.1908816,2026-10-11T15:06:29Z
 39ccaf23-74b5-42ad-a992-1be63464c6a0,way/1367397915,,,course,,,active,,,,,,,,,,,MN,,US,45.9357772,-95.3107927,2026-10-11T15:06:40Z
 3a07fce4-d29e-4707-8af8-8972404d6fd3,way/805560945,Rolling Hills Golf Club,,course,,,active,9,36,,,,,,,,,MN,,US,44.0473336,-95.4998122,2026-10-11T15:12:21Z

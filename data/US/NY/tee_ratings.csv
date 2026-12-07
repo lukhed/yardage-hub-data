@@ -1,0 +1,8 @@
+course_id,tee_key,gender,par,rating,slope
+76f5d75e-feb6-4ce8-8531-762844d8dbf7,blue,,54,,
+76f5d75e-feb6-4ce8-8531-762844d8dbf7,red,,54,,
+d3f8e1f4-19dc-4e33-8f7a-11c2512844ad,black,,72,70.7,124
+d3f8e1f4-19dc-4e33-8f7a-11c2512844ad,green,F,72,68.5,111
+d3f8e1f4-19dc-4e33-8f7a-11c2512844ad,green,M,72,63.6,109
+d3f8e1f4-19dc-4e33-8f7a-11c2512844ad,silver,F,72,74.1,123
+d3f8e1f4-19dc-4e33-8f7a-11c2512844ad,silver,M,72,68.7,115
