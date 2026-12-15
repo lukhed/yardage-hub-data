@@ -19,6 +19,8 @@ course_id,tee_key,gender,par,rating,slope
 0c407ccc-6afd-4e09-873f-448e720ee52f,gold,M,72,66.0,113
 0c407ccc-6afd-4e09-873f-448e720ee52f,red,F,72,65.7,111
 0c407ccc-6afd-4e09-873f-448e720ee52f,white,M,72,68.4,123
+148af01d-0ad9-4b3b-8ee6-9e0859991875,blue,,27,,
+148af01d-0ad9-4b3b-8ee6-9e0859991875,white,,27,,
 14ba3b73-c545-4b99-9074-280a665d8fb7,championship,M,72,74.3,139
 14ba3b73-c545-4b99-9074-280a665d8fb7,club,M,72,71.0,130
 14ba3b73-c545-4b99-9074-280a665d8fb7,island,F,72,68.4,114

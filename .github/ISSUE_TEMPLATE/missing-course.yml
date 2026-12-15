@@ -2,6 +2,8 @@ name: A course is missing
 description: A golf course that isn't in the data at all. (To fix a course that is, use the site.)
 title: "Missing course: "
 labels: ["missing course"]
+# Loop Diaries files these from its "Not here?" form with the same headings, in the same order
+# (lukheide_render#470, yardage-hub#317). Keep the two in step.
 body:
   - type: markdown
     attributes:
@@ -19,13 +21,31 @@ body:
       label: City and state
     validations:
       required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Golf course or par 3
+      options:
+        - Golf course
+        - Par 3
+  - type: dropdown
+    id: holes
+    attributes:
+      label: Holes
+      options:
+        - "18"
+        - "9"
+  - type: textarea
+    id: scorecard
+    attributes:
+      label: Scorecard
+      description: A link to its published scorecard (a page or PDF), or drag photos of the card in here. This is what lets us add the course.
   - type: input
     id: website
     attributes:
-      label: Website or scorecard link
-      description: A link to its published scorecard helps most.
+      label: Website
   - type: textarea
     id: notes
     attributes:
       label: Anything else
-      description: e.g. number of holes, or that it's part of a facility with several courses.
+      description: e.g. that it's part of a facility with several courses.

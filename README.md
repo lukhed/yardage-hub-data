@@ -40,7 +40,7 @@ If it's about your key, send only its first few characters, never the whole key.
 
 ## How complete is the data
 
-Of **16,291 golf courses** in the 2026-12-07 snapshot, **60%** have a website, **38%** have their holes and pars, and **8%** have a scorecard. Every measure, by state and region, and how it's grown: the [coverage dashboard](https://lukeheide.com/sports/yardage-hub/coverage).
+Of **16,396 golf courses** in the 2026-12-15 snapshot, **61%** have a website, **38%** have their holes and pars, and **8%** have a scorecard. Every measure, by state and region, and how it's grown: the [coverage dashboard](https://lukeheide.com/sports/yardage-hub/coverage).
 
 ## Download
 
@@ -163,6 +163,9 @@ to one region; the [API](https://loopdiaries.com/developers/docs) gives each cou
 The data is available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/)
 (see [LICENSE](LICENSE)). It contains information from
 [OpenStreetMap](https://www.openstreetmap.org/copyright), © OpenStreetMap contributors.
+Where a course had no address, its ZIP comes from the U.S. Census Bureau's ZIP areas (public
+domain) and its city from [GeoNames](https://www.geonames.org/) postal codes, under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 In short: you can use, share, and build on it, commercially too, as long as you:
 
