@@ -1,11 +1,33 @@
 course_id,tee_key,name,color,total_yardage
+0b673ace-26b5-40f8-b0ab-da53b9ea45bf,cibolo,Cibolo,,7106
+0b673ace-26b5-40f8-b0ab-da53b9ea45bf,club,Club,,5655
+0b673ace-26b5-40f8-b0ab-da53b9ea45bf,family,Family,,4247
+0b673ace-26b5-40f8-b0ab-da53b9ea45bf,forward,Forward,,5053
+0b673ace-26b5-40f8-b0ab-da53b9ea45bf,players,Players,,6236
+0b673ace-26b5-40f8-b0ab-da53b9ea45bf,players-club,Players/Club,,5937
+0b673ace-26b5-40f8-b0ab-da53b9ea45bf,tournament,Tournament,,6701
+0b673ace-26b5-40f8-b0ab-da53b9ea45bf,tournament-players,Tournament/Players,,6485
 295c7160-f79e-4498-80c4-41bab69e72bf,blue,Blue,blue,7109
 295c7160-f79e-4498-80c4-41bab69e72bf,plates,Plates,,7617
 295c7160-f79e-4498-80c4-41bab69e72bf,red,Red,red,5902
 295c7160-f79e-4498-80c4-41bab69e72bf,white,White,white,6576
+5eb7e448-c90b-4eee-a589-d8559310d31b,four-trees,Four Trees,,4996
+5eb7e448-c90b-4eee-a589-d8559310d31b,one-tree,One Tree,,6842
+5eb7e448-c90b-4eee-a589-d8559310d31b,spirit-tee,Spirit Tee,,7468
+5eb7e448-c90b-4eee-a589-d8559310d31b,three-trees,Three Trees,,5876
+5eb7e448-c90b-4eee-a589-d8559310d31b,two-trees,Two Trees,,6420
 6c4c6ebc-4a45-428c-9842-9d9969e58ddc,black,Black,black,
 6c4c6ebc-4a45-428c-9842-9d9969e58ddc,gold,Gold,gold,
 6c4c6ebc-4a45-428c-9842-9d9969e58ddc,green,Green,green,
 6c4c6ebc-4a45-428c-9842-9d9969e58ddc,red,Red,red,
 6c4c6ebc-4a45-428c-9842-9d9969e58ddc,white,White,white,
+6cfcac17-b9df-42db-8f07-2ef9037191e4,club,Club,,6242
+6cfcac17-b9df-42db-8f07-2ef9037191e4,club-forward,Club/Forward,,5987
+6cfcac17-b9df-42db-8f07-2ef9037191e4,family,Family,,3807
+6cfcac17-b9df-42db-8f07-2ef9037191e4,forward,Forward,,5514
+6cfcac17-b9df-42db-8f07-2ef9037191e4,players,Players,,6624
+6cfcac17-b9df-42db-8f07-2ef9037191e4,players-club,Players/Club,,6431
+6cfcac17-b9df-42db-8f07-2ef9037191e4,tiburon,Tiburon,,7435
+6cfcac17-b9df-42db-8f07-2ef9037191e4,tournament,Tournament,,7034
+6cfcac17-b9df-42db-8f07-2ef9037191e4,tournament-players,Tournament/Players,,6825
 e7b7ecec-52d4-4d19-8a91-59fd107b0d2d,blue,Blue,blue,

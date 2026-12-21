@@ -33,6 +33,14 @@ course_id,tee_key,gender,par,rating,slope
 510abafe-c2bb-480a-863e-037b43c11302,gold,,71,,
 510abafe-c2bb-480a-863e-037b43c11302,stallion-black,,71,,
 510abafe-c2bb-480a-863e-037b43c11302,white,,71,,
+746dc7db-14e1-4e8d-989b-c943c59f7890,black,M,72,70.7,133
+746dc7db-14e1-4e8d-989b-c943c59f7890,black-silver,M,72,68.3,125
+746dc7db-14e1-4e8d-989b-c943c59f7890,gold,M,72,73.1,138
+746dc7db-14e1-4e8d-989b-c943c59f7890,green,F,72,67.3,112
+746dc7db-14e1-4e8d-989b-c943c59f7890,green,M,72,63.0,106
+746dc7db-14e1-4e8d-989b-c943c59f7890,silver,F,72,71.5,130
+746dc7db-14e1-4e8d-989b-c943c59f7890,silver,M,72,66.4,113
+746dc7db-14e1-4e8d-989b-c943c59f7890,tips,M,72,73.9,140
 7e6053f2-145b-4650-ab99-e0f81e16c5ff,ladies-red,F,71,66.0,111
 7e6053f2-145b-4650-ab99-e0f81e16c5ff,men-s-blue,M,71,69.5,125
 7e6053f2-145b-4650-ab99-e0f81e16c5ff,men-s-gold,M,71,72.3,131

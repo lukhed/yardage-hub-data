@@ -28,7 +28,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 0dfda892-9973-4c9d-9d7d-3bc11942a4c6,way/723774476,Apple Valley Golf Course,,course,,,active,18,72,,,,,,,309 Winesap Road,Lake Lure,NC,28746,US,35.4564976,-82.1669799,2026-10-11T15:12:21Z
 0ed253c8-44c0-4744-a5f0-5d09bf13bf72,way/24487227,Hillandale Golf Course,,course,,,active,18,71,,,+1 919 286 4211,https://hillandalegolf.com/,https://hillandalegolf.com/golf-course/course-info/,,1600 Hillandale Road,Durham,NC,27705,US,36.0220231,-78.9385823,2026-11-30T08:46:41Z
 0f936b9b-7e56-4c7a-a7ff-6214c970fc65,relation/5242500,Country Club of Salisbury,,course,,,active,18,72,,,+1-704-637-3200,https://www.ccofsalisbury.com/,,,747 Club Drive,Salisbury,NC,28144,US,35.6879106,-80.4649736,2026-10-11T15:12:36Z
-0fbfe2e7-3396-4422-9e59-074f838fabcc,relation/6388053,Pinehurst Course No. 9,,course,,,active,,,,,,,,,,Pinehurst,NC,28374,US,35.1917254,-79.4383043,2026-10-11T15:12:36Z
+0fbfe2e7-3396-4422-9e59-074f838fabcc,relation/6388053,Pinehurst No. 9,Pinehurst Resort,course,ea6a2137-a1e2-454d-99e2-685f385aea8f,,active,,,,,,,,,,Pinehurst,NC,28374,US,35.1917254,-79.4383043,2026-12-20T19:43:00Z
 0ff2831d-6419-4cd2-92b9-8b5a9ca3a0c1,relation/6430208,The Heritage Club,,course,,,active,18,72,,,+1 919 453 2020,https://www.playheritagegolf.com/,https://www.playheritagegolf.com/Golf/Course_Tour.aspx,,1250 Heritage Club Avenue,Wake Forest,NC,27587,US,35.9524204,-78.495396,2026-12-01T05:48:35Z
 114157d6-f7b2-4aba-9404-2437bfa3bf10,way/464820137,Grassy Creek Golf & Country Club,,course,,,active,18,72,,,+1 828 765 7436,https://www.grassycreek.com/,https://grassycreek.com/course-details/,,2360 Swiss Pine Lake Drive,Spruce Pine,NC,28777,US,35.8907404,-82.0704355,2026-11-29T08:43:50Z
 11614694-de21-4f7f-bbeb-9c74f2cedf33,relation/20058530,,,course,,,active,,,,,,,,,,,NC,,US,35.0676598,-77.1463274,2026-10-11T13:31:51Z
@@ -55,7 +55,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 1c8ac858-1d8a-4847-b428-4d4e83462374,relation/6488898,Mooresville Golf Course,,course,,,active,18,,,,+1 704 663 2539,http://mooresvillegolfcourse.com/,,,800 Golf Course Drive,Mooresville,NC,28115,US,35.5727244,-80.8331498,2026-10-11T15:12:36Z
 1ce85f38-d031-405d-9b23-62f86b99a09b,way/506818224,,,course,,,active,,,,,,,,,,,NC,,US,36.1081815,-75.7340342,2026-10-11T13:30:51Z
 1ceeedf0-2a56-484e-8c95-a98e5a0d8e29,way/33139720,Finley Golf Course,,course,,public,active,18,72,,,,https://www.finleygolfclub.com/,,,,Chapel Hill,NC,27517,US,35.900307,-79.0200305,2026-10-31T16:09:25Z
-1d2600ad-3242-48c1-8227-958442555605,way/1554369793,Pinehurst No. 10,,course,,,active,,,,,,,,,1075 Sand Mines Crossing,Aberdeen,NC,28315,US,35.1508424,-79.460168,2026-10-11T15:12:30Z
+1d2600ad-3242-48c1-8227-958442555605,way/1554369793,Pinehurst No. 10,Pinehurst Resort,course,ea6a2137-a1e2-454d-99e2-685f385aea8f,,active,18,70,,,,https://www.pinehurst.com/golf/courses/no-10/,https://www.pinehurst.com/wp-content/uploads/2025/10/scorecard_web.jpg,,1075 Sand Mines Crossing,Aberdeen,NC,28315,US,35.1508424,-79.460168,2026-12-20T19:28:20Z
 1d33b2e4-3b35-4d49-9a67-095c3e8841b5,way/1333029139,,,course,,,active,,,,,,,,,,,NC,,US,36.1642001,-79.3054562,2026-10-11T15:12:29Z
 1e32799f-daed-401f-bfc7-9a2a7ea0a34b,relation/9045324,Broadmoor Golf Links,,course,,,active,18,72,,,+1 800 238-5795,http://broadmoorlinks.com/,https://www.broadmoorgolflinks.com/scorecard-2/,,101 French Broad Lane,Fletcher,NC,28732,US,35.4171889,-82.5321115,2026-11-29T08:43:51Z
 1effbe5e-4ca0-4937-941b-914deaf932f9,way/403391505,,,practice,,,active,,,,,,,,,,,NC,,US,34.1868968,-77.901065,2026-10-11T15:12:15Z
@@ -74,7 +74,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 27c161ef-5537-4081-93e0-3001e3fdd0a9,way/768400467,Forest City Municipal Golf Course,,course,,,active,,,,,,,,,211 Clay Street,Forest City,NC,28043,US,35.3361691,-81.8779284,2026-10-11T15:12:21Z
 28d8899c-6864-4407-ba49-69e607854bff,relation/9075922,Beech Mountain Club,,course,,,active,,,,,+1-828-387-4208,https://beechmtn.club/,,,103 Lakeledge Road,Beech Mountain,NC,28604,US,36.2137994,-81.8846535,2026-10-11T15:12:38Z
 28ec5b3c-961c-4d67-8649-5643a635de8c,way/627467512,Par 3 Golf Course,,par3,,,active,,,,,,,,,,Greensboro,NC,27410,US,36.1662412,-79.868848,2026-11-02T02:30:17Z
-29528461-060c-491c-8a65-08a9a505ba68,way/286113630,Pinehurst Course No.1,,course,,,active,,,,,,,,,,Pinehurst,NC,28374,US,35.1807824,-79.4602622,2026-10-11T15:12:07Z
+29528461-060c-491c-8a65-08a9a505ba68,way/286113630,Pinehurst No. 1,Pinehurst Resort,course,ea6a2137-a1e2-454d-99e2-685f385aea8f,,active,,,,,,,,,,Pinehurst,NC,28374,US,35.1807824,-79.4602622,2026-12-20T19:42:54Z
 297fcdff-d768-4448-8fa5-a593e0926846,relation/4253216,Ironwood Golf & Country Club,,course,,,active,,,,,+1-252-752-4653,https://www.ironwoodgolf.com/,,,200 Golf Club Wynd,Greenville,NC,27834,US,35.6420904,-77.4457167,2026-10-11T15:12:36Z
 299dac4d-30fb-4e75-a852-9c3623e34600,way/429556557,Carolina Lakes Golf Club,,course,,,active,18,,,,+1 919 499 5421,https://carolina-lakes.com,,,55 Carolina Lakes Road,Sanford,NC,27332,US,35.2873581,-79.0539477,2026-10-11T15:12:15Z
 29f49c0d-dfec-4600-88ba-835455cf5c73,relation/9142335,Linville Land Harbor Golf Club,,course,,,active,18,69,,,,https://linvillelandharborgolf.com/,https://linvillelandharborgolf.com/about/,,1665 Goose Hollow Road,Newland,NC,28657,US,36.0428201,-81.9011593,2026-11-29T08:43:52Z
@@ -156,7 +156,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 5444ec72-8f3f-485f-a1d6-33ca3e290e7a,way/50882053,Chockoyotte Country Club,,course,,,active,,,,,+1-252-536-3166,https://www.chockoyottecountryclub.com/,,,800 Country Club Road,Weldon,NC,27890,US,36.4206985,-77.621881,2026-10-11T15:11:53Z
 55018035-3c7d-48e1-96a1-c19431c8b47d,way/375327006,Brevofield Golf Links,,course,,,active,18,72,,,,https://brevofieldgolf.com/,,,,Wake Forest,NC,27587,US,36.0046603,-78.5701335,2026-10-31T16:08:54Z
 55608cb6-c47c-4449-8aab-f1aeda133ec1,relation/6487368,Mallard Head Country Club,,course,,,active,18,72,,,+1 704 664 7031,http://www.mallardheadcc.com/,,,185 Mallard Way,Mooresville,NC,28117,US,35.5651573,-80.8954245,2026-10-11T15:12:36Z
-55b4800e-5d3c-4dbe-a6ef-32a9288df472,way/845405482,Pinehurst No. 4,,course,,,active,,,,,,,,,,Pinehurst,NC,28374,US,35.1873346,-79.4585813,2026-10-11T15:12:23Z
+55b4800e-5d3c-4dbe-a6ef-32a9288df472,way/845405482,Pinehurst No. 4,Pinehurst Resort,course,ea6a2137-a1e2-454d-99e2-685f385aea8f,,active,18,72,,,,https://www.pinehurst.com/golf/courses/no-4/,https://www.pinehurst.com/wp-content/uploads/2025/10/NO4_scorecard_web-1.pdf,,,Pinehurst,NC,28374,US,35.1873346,-79.4585813,2026-12-20T19:28:21Z
 55ef93ca-dade-4002-b261-220de5651812,way/722999470,Sequoyah National Golf Club,,course,,,active,18,72,,,+1-828-497-3000,https://www.sequoyahnational.com/,https://www.sequoyahnational.com/wp-content/uploads/2019/05/scorecard-e1558972032830.jpg,,79 Cahons Road,Whittier,NC,28789,US,35.4317299,-83.3357763,2026-11-29T08:43:53Z
 55ff1e25-1e6a-411f-b696-f9b069c95f75,node/5547220920,Trillium Links and Lake Club,,course,,,active,,,,,,,,,,Cashiers,NC,28717,US,35.1441653,-83.1394864,2026-10-11T13:29:32Z
 5690cb8b-bb33-49dd-9980-230a6423233e,relation/12506159,,,course,,,active,,,,,,,,,,,NC,,US,35.0775078,-83.1638704,2026-10-11T15:06:51Z
@@ -253,7 +253,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 7fa2148b-6358-4e35-8577-71c98c960afa,way/1196861933,Greesnboro National Golf Course,,course,,,active,18,72,,,,,,,,Summerfield,NC,27358,US,36.2580373,-79.825871,2026-10-11T15:12:27Z
 80055c19-e8d3-4688-bd0b-fafa014beb24,relation/6490122,Verdict Ridge Golf & Country Club,,course,,,active,18,72,,,+1 704 257 0100,https://www.verdictridge.com/,,,7332 Kidville Road,Denver,NC,28037,US,35.4813474,-81.0314918,2026-10-11T15:12:36Z
 809c374a-b5bc-4c69-99bc-2338b19e58b3,way/1452741110,,,course,,,active,,,,,,,,,,,NC,,US,34.9835096,-78.4922289,2026-10-11T13:31:14Z
-83624cf0-5684-4d9f-a32f-97ea686783f9,way/428977993,Pinehurst Course No. 8,,course,,,active,18,72,,,,https://www.pinehurst.com/golf/courses/no-8/,,,,Pinehurst,NC,28374,US,35.2156919,-79.468976,2026-10-11T13:30:44Z
+83624cf0-5684-4d9f-a32f-97ea686783f9,way/428977993,Pinehurst No. 8,Pinehurst Resort,course,ea6a2137-a1e2-454d-99e2-685f385aea8f,,active,18,72,,,,https://www.pinehurst.com/golf/courses/no-8/,https://www.pinehurst.com/wp-content/uploads/2025/10/Pinehurst_Course_No_8_Scorecard.pdf,,,Pinehurst,NC,28374,US,35.2156919,-79.468976,2026-12-20T19:42:59Z
 836f48c3-3d4b-42ff-9e9f-4c8bcfb9d2e2,node/5547079791,Wade Hampton Golf Club,,course,,,active,,,,,,https://www.wadehamptongc.com/,,,,Cashiers,NC,28717,US,35.0902512,-83.0749831,2026-10-31T17:23:34Z
 83a455f3-4d7c-47f7-a551-9912708f9e28,way/440484529,McCanless Golf Club,,course,,,active,18,70,,,+1 704 637 1235,https://themacgc.com/,https://themacgc.com/scorecard/,,3515 Stokes Ferry Road,Salisbury,NC,28146,US,35.6283196,-80.4324068,2026-11-29T08:43:59Z
 83a98a10-baff-4c20-afc8-047d43926ff4,node/4059209842,Mallard Head Country Club,,course,,,active,,,,,,https://mallardheadcc.com/,,,185 Mallard Way,Mooresville,NC,28117,US,35.5683477,-80.894576,2026-10-30T17:18:25Z
@@ -301,7 +301,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 9da725fe-c366-4843-9392-51184422f7de,way/1334902352,The Golf Village,,par3,,,active,9,27,,,,,,,,Pineville,NC,28134,US,35.0902036,-80.8837508,2026-10-11T15:12:29Z
 9e458414-1f9c-47fc-99bf-5af2175afb73,way/316157762,Occoneechee Golf Club,,course,,,active,18,71,,,+1-919-732-3435,https://www.occoneechee.com/,,,1500 Lawrence Road,Hillsborough,NC,27278,US,36.0640778,-79.0597169,2026-10-11T15:12:12Z
 9e8e0a05-96cf-4399-9d89-f42fb9ee04da,node/9461644635,Carolina Colours Golf Club,,course,,,active,,,,,,https://carolinacoloursgolfclub.com/,,,,New Bern,NC,28562,US,35.0203789,-77.0152361,2026-10-30T17:19:01Z
-9ed082a1-67b5-4eb1-b272-4775f005c06c,way/844710542,The Cradle,,course,,,active,,,,,,,,,,Pinehurst,NC,28374,US,35.1870648,-79.4683057,2026-10-11T13:31:02Z
+9ed082a1-67b5-4eb1-b272-4775f005c06c,way/844710542,The Cradle,Pinehurst Resort,course,ea6a2137-a1e2-454d-99e2-685f385aea8f,,active,,,,,,,,,,Pinehurst,NC,28374,US,35.1870648,-79.4683057,2026-10-11T13:31:02Z
 9f1022b0-f043-4fb5-a7dd-2a54f7c9e255,relation/5253221,Bermuda Run Country Club,,course,,,active,,,,,+1-336-998-8155,https://www.clubcorp.com/Clubs/Bermuda-Run-Country-Club,,,324 Bermuda Run Drive,Advance,NC,27006,US,36.0017665,-80.42603,2026-10-11T13:31:32Z
 9fb0ddfa-c54a-4413-8296-dc781d5da9ef,way/1554946857,Rock Creek Golf Club,,course,,,active,18,70,,,,,,,825 Little Mtn Church Road,North Wilkesboro,NC,28659,US,36.2541775,-81.0756624,2026-10-11T15:12:30Z
 a0a81105-d716-4d57-b2cb-8d524efec08f,way/757323887,,,course,,,active,,,,,,,,,,,NC,,US,35.161179,-79.3934801,2026-10-11T15:12:21Z
@@ -312,7 +312,7 @@ a2c85be6-b408-4173-b56b-99f1a58ed6c6,relation/5253286,Salem Glen Country Club,,c
 a2ca0708-d3eb-48c0-882b-9c0bc0928c1d,relation/17270860,Cedar Rock Country Club,,course,,,active,,,,,,https://www.cedarrockcountryclub.com/,,,,Lenoir,NC,28645,US,35.945012,-81.460106,2026-10-31T16:06:51Z
 a2db2484-bae2-43b8-90e0-013e7b96e260,relation/6403268,,,course,,,active,,,,,,,,,,,NC,,US,35.8591833,-79.0189869,2026-10-11T15:12:36Z
 a358a947-490a-438d-9d10-3df200743e4e,way/1026675410,Twin Oaks Golf Course,,course,,,active,,,,,,https://www.thetwinoaksgolfclub.com/,,,320 Twin Oaks Road,Statesville,NC,28625,US,35.7733128,-80.8287848,2026-10-30T17:18:58Z
-a38f6fc5-5cb1-40e8-ab52-e47424bae127,relation/21284722,Oyster Bay Golf Links,,course,,,active,,,,,,https://www.legendsgolf.com/oyster-bay,,,614 Lakeshore Drive,Sunset Beach,NC,28468,US,33.8837987,-78.5329201,2026-10-11T15:12:45Z
+a38f6fc5-5cb1-40e8-ab52-e47424bae127,relation/21284722,Oyster Bay Golf Links,Legends Golf Resort,course,7a5f5c70-55d8-4279-9736-8b08b29de325,,active,,,,,,https://www.legendsgolf.com/oyster-bay,,,614 Lakeshore Drive,Sunset Beach,NC,28468,US,33.8837987,-78.5329201,2026-10-11T15:12:45Z
 a4164f1d-27d1-4ac1-a864-fed72981de69,relation/5231592,Rock Barn,,course,,,active,,,,,,https://www.rockbarn.com/,,,,Conover,NC,28613,US,35.7358157,-81.1774009,2026-10-30T17:18:39Z
 a4fa9d40-510d-46a6-aca4-475ee12c3d14,way/491709230,Harry L Jones Sr. Golf Course,,course,,public,active,18,72,Michael Hurdzan,,,https://www.meckcountygolf.com/harry-l-jones-sr-golf-course/,,,1525 West Tyvola Road,Charlotte,NC,28217,US,35.1721612,-80.9120768,2026-12-01T00:47:49Z
 a617e343-0f4b-459f-b47f-7198a0a5cfd4,node/10078964118,,,course,,,active,,,,,,,,,,,NC,,US,34.7641124,-76.6429427,2026-10-11T13:29:32Z
@@ -344,7 +344,7 @@ b4b124e3-d314-48be-8ee1-584fa12f0c3c,relation/16549890,Pine Island Country Club,
 b5b8034e-5234-4102-8a3c-ba17b68ca712,node/10129417519,,,course,,,active,,,,,,,,,,,NC,,US,33.9216394,-78.5120755,2026-10-11T13:29:32Z
 b5c20f98-11a8-4074-a6d4-930cc7030082,relation/3972774,NorthStone Country Club,,course,,,active,,,,,+1-704-948-4286,https://www.northstoneclub.com/,,,15801 Northstone Drive,Huntersville,NC,28078,US,35.4313093,-80.8232194,2026-10-11T15:12:35Z
 b60c165c-b980-4c89-8d26-b3c631400b13,way/429532921,,,course,,,active,18,72,,,+1 910 396 3980,https://bragg.armymwr.com/us/bragg/programs/stryker-golf-course,,,,,NC,,US,35.125974,-78.9667924,2026-10-11T15:12:15Z
-b6f7d08c-0102-499f-958d-3e50804fc7a5,relation/6383258,Pinehurst Course No. 6,,course,,,active,18,72,,,,https://www.pinehurst.com/golf/courses/no-6/,https://www.pinehurst.com/wp-content/uploads/2025/10/NO6_scorecard_web.jpg,,,Pinehurst,NC,28374,US,35.2189374,-79.4406407,2026-12-01T05:48:31Z
+b6f7d08c-0102-499f-958d-3e50804fc7a5,relation/6383258,Pinehurst No. 6,Pinehurst Resort,course,ea6a2137-a1e2-454d-99e2-685f385aea8f,,active,18,72,,,,https://www.pinehurst.com/golf/courses/no-6/,https://www.pinehurst.com/wp-content/uploads/2025/10/NO6_scorecard_web.jpg,,,Pinehurst,NC,28374,US,35.2189374,-79.4406407,2026-12-20T19:42:57Z
 b71db218-771f-4c29-8cb1-d48a0c48530d,relation/6889717,Wilson Country Club,,course,,,active,,,,,+1 252 291 3815,https://www.wilsoncc.org/,,,4509 Country Club Drive,Wilson,NC,27896,US,35.7854243,-77.9387493,2026-10-11T15:12:38Z
 b8064377-9aa9-4799-b0d0-39d2729cb23c,relation/5252748,Oak Valley Golf Club,,course,,,active,,,,,+1-336-940-2000,https://oakvalleygolfclub.com/,,,261 Oak Valley Boulevard,Advance,NC,27006,US,35.9838747,-80.439111,2026-10-11T13:31:32Z
 b8651dba-ea45-44f5-9474-5301e98915bc,way/1509573612,Eagle Point Golf Club,,facility,,,active,,,,,,https://eaglepointgc.clubhouseonline-e3.com/,,,,Wilmington,NC,28411,US,34.2863414,-77.760819,2026-10-31T16:10:28Z
@@ -361,6 +361,7 @@ be2b60bd-7006-48bc-8a8b-1c46b2a72346,way/998199584,Elk River Club,,course,,,acti
 be5d1bbe-c114-4542-9fa0-05a0dd7f6ece,node/12830337640,,,course,,,active,,,,,,,,,,,NC,,US,33.9094508,-78.4049676,2026-10-11T13:29:32Z
 beb8e065-d1ef-4914-85a0-c1520dd36254,way/1550646771,Mill Creek,,course,,,active,,,,,,,,,,Mebane,NC,27302,US,36.1210384,-79.2653663,2026-10-11T13:31:18Z
 bfc59914-bc08-4795-b033-bcffc1d9b347,relation/6446031,Baywood Golf Club,,course,,,active,,,,,+1 910 483 4330,https://www.baywoodgc.com/,,,904 Four Wood Drive,Fayetteville,NC,28312,US,35.0588872,-78.7595211,2026-10-11T15:12:36Z
+c0972c24-2589-4df4-8a96-6632bde43a1a,,Pinehurst No. 5,Pinehurst Resort,course,ea6a2137-a1e2-454d-99e2-685f385aea8f,,active,18,,,,,https://www.pinehurst.com/golf/courses/no-5/,,,,Pinehurst,NC,28374,US,35.1832207,-79.4755962,2026-12-20T19:46:43Z
 c0c70c5a-4036-4530-96da-6bdfcc35d22c,way/721195485,Plymouth Country Club,,course,,,active,,,,,,,,,,Plymouth,NC,27962,US,35.8553139,-76.7612348,2026-10-11T15:12:21Z
 c2ab10b8-f0f6-4851-bd3d-7a7736369837,way/911711494,Cleghorn Golf & Sports Club,,course,,,active,18,71,,,,https://www.cleghorngolf.com/,,,,Rutherfordton,NC,28139,US,35.3031048,-81.9754928,2026-10-30T17:16:38Z
 c3744c4f-d0c7-4e93-96f9-87ede8452002,relation/16031387,Heather Hills Golf Course,,course,,,active,,,,,,,,,,Winston-Salem,NC,27127,US,36.0505192,-80.2908038,2026-10-11T15:06:53Z
@@ -382,7 +383,7 @@ caaf2301-9917-4b22-aa80-be6ba1f9fe84,way/376781664,Mid Pines,,course,,,active,18
 cb979c83-d66c-4d2d-b25c-d4c52ab2441f,way/31270261,Haddock Golf Center,,course,,,active,,,,,,,,,,Winston-Salem,NC,27109,US,36.1324654,-80.2710207,2026-10-11T13:29:34Z
 cbee22d8-7e62-45a9-945b-1300f04ef912,relation/6377786,Bayonet at Puppy Creek,,course,,,active,18,72,,,+1 888 229 6638,https://www.bayonetgolf.com/,https://www.bayonetgolf.com/rates/,,349 South Parker Church Road,Raeford,NC,28376,US,35.0138211,-79.1259852,2026-11-30T08:46:36Z
 cc3ccf85-e973-42a8-b8aa-595f933bac72,way/466573527,,,course,,,active,,,,,,,,,,,NC,,US,34.5515481,-77.9025438,2026-10-11T15:12:17Z
-ccbfa3af-b10f-470b-bc0d-49d173dc8e8d,relation/13969631,Pinehurst,,course,,,active,18,68,,,,,,,,Pinehurst,NC,28374,US,35.1832207,-79.4755962,2026-10-11T15:12:41Z
+ccbfa3af-b10f-470b-bc0d-49d173dc8e8d,relation/13969631,Pinehurst No. 3,Pinehurst Resort,course,ea6a2137-a1e2-454d-99e2-685f385aea8f,,active,18,68,,,,https://www.pinehurst.com/golf/courses/no-3/,,,,Pinehurst,NC,28374,US,35.1832207,-79.4755962,2026-12-20T19:46:49Z
 cd84c987-5e12-4bac-8a4a-b96b87ef0a8d,way/1118217095,Corolla Adventure Part,,course,,,active,,,,,,,,,808 Ocean Trail,Corolla,NC,27927,US,36.3276747,-75.8187583,2026-10-11T15:12:24Z
 cd88a7be-1882-4ef0-845f-b77de839313c,relation/6385056,The River Course,,course,,,active,,,,,,,,,,Carthage,NC,28327,US,35.263552,-79.386849,2026-10-11T15:12:36Z
 ce7c616f-c7f7-473e-a0e9-e989432fdd05,relation/6406053,Raleigh Golf Association,,course,,,active,18,71,,,+1 919 772 9987,https://www.rgagolf.net/,https://www.rgagolf.net/18-hole-course/,,1527 Tryon Road,Raleigh,NC,27603,US,35.7376481,-78.6648803,2026-12-01T05:48:36Z
@@ -392,7 +393,7 @@ cf8648f3-9837-427d-a3b6-e62c2d98654b,relation/6384851,Little River Golf Course,,
 cfc84174-24e8-4ae5-ae1c-5f04c127393c,relation/8690137,Members Club at St James,,course,,,active,9,36,,,,https://www.stjamesplantation.com/lifestyle/championship-golf/members-club-golf/,,,,Southport,NC,28461,US,33.9386031,-78.1207028,2026-10-11T13:31:37Z
 cfd5a25d-65cc-4c10-b451-20933cf3d740,relation/17392712,The Palisades Country Club,,course,,,active,18,72,,,,https://thepalisadescc.com/,,,13704 Grand Palisades Parkway,Charlotte,NC,28278,US,35.0669387,-81.0384089,2026-10-11T15:12:45Z
 d0342ff5-aa6b-4938-b692-c117a2bc6ecf,way/643124259,Falls Village Golf Club,,course,,,active,18,72,,,,https://fallsvillagegolfclub.com/,,,,Durham,NC,27703,US,35.9821511,-78.7724588,2026-10-31T16:09:24Z
-d06eb812-b173-4f54-98e4-7a41e2d489b3,way/1358696570,Pinehurst No. 2,,course,,,active,,,,,,,,,,Pinehurst,NC,28374,US,35.1917072,-79.4607309,2026-10-11T15:06:40Z
+d06eb812-b173-4f54-98e4-7a41e2d489b3,way/1358696570,Pinehurst No. 2,Pinehurst Resort,course,ea6a2137-a1e2-454d-99e2-685f385aea8f,,active,18,72,,,,https://www.pinehurst.com/golf/courses/no-2/,https://www.pinehurst.com/wp-content/uploads/2025/10/Scorecard_No2_yardage26-1.pdf,,,Pinehurst,NC,28374,US,35.1917072,-79.4607309,2026-12-20T19:28:21Z
 d171c1a2-30df-44ef-9c7b-072a4fb0d85c,way/560378403,Tryon Country Club,,course,,,active,,,,,,https://www.tryoncountryclub.com/,,,,Tryon,NC,28782,US,35.2166444,-82.2555221,2026-10-30T17:17:53Z
 d1908c48-2d2b-44d4-b7c6-a6363b41a84a,way/316078191,Maccripine Country Club,,course,,,active,,,,,+1-252-827-5636,http://www.maccripine.com/,,,1332 Maccripine Road,Pinetops,NC,27864,US,35.7804819,-77.6709826,2026-10-11T13:30:33Z
 d1b7b023-5907-4ba9-a7d7-2b22f9e4900d,relation/6398380,Creek Course,,course,,,active,,,,,,,,,,Sanford,NC,27332,US,35.4247913,-79.1093171,2026-10-11T15:12:36Z
@@ -437,7 +438,7 @@ df3e38f2-c71b-4773-a099-fa50b5408ea5,relation/6483297,Skybrook Golf Course,,cour
 dfc67a58-2fe4-4ff8-bbb7-66d4f4468841,way/120522552,Charlotte Country Club,,course,,,active,18,71,,,,https://www.charlottecountryclub.org/,,,2465 Mecklenburg Avenue,Charlotte,NC,28205,US,35.2279963,-80.7892445,2026-10-11T15:11:57Z
 e0829fd7-439f-44f9-9fef-909033488d37,relation/12506161,,,course,,,active,18,70,,,,,,,,,NC,,US,35.1201265,-83.1361146,2026-10-11T15:12:41Z
 e0ff031f-2f3c-46a2-a546-198e2d751bbc,way/439392038,Hendersonville Country Club,,course,,,active,,,,,+1 828 692 2261,https://www.hendersonvillecc.com/,,,,Hendersonville,NC,28739,US,35.3038331,-82.4846941,2026-10-11T15:12:15Z
-e12efcb2-710c-43b5-acc1-650589e9d427,way/286194275,Pinehurst Course No.7,,course,,,active,,,,,,,,,,Pinehurst,NC,28374,US,35.1907396,-79.4507984,2026-10-11T15:12:07Z
+e12efcb2-710c-43b5-acc1-650589e9d427,way/286194275,Pinehurst No. 7,Pinehurst Resort,course,ea6a2137-a1e2-454d-99e2-685f385aea8f,,active,,,,,,,,,,Pinehurst,NC,28374,US,35.1907396,-79.4507984,2026-12-20T19:42:58Z
 e1442a8e-4353-481f-835c-36b86c90ad84,relation/6388539,Country Club of North Carolina - Dogwood,,course,,,active,,,,,+1-910-692-6565,https://www.ccofnc.com/public/home-597.html,,,1600 Morganton Road,Pinehurst,NC,28374,US,35.1647959,-79.4374069,2026-10-11T15:12:36Z
 e16f21a3-3ea1-4f19-8540-39bd6654ef58,relation/6423266,Henderson Country Club,,course,,,active,,,,,+1 252 438 3095,https://www.hendersoncc.org/,,,300 Country Club Drive,Henderson,NC,27536,US,36.320922,-78.4411291,2026-10-11T15:12:36Z
 e1bdf11f-50db-4d15-830b-b3d3ea68a7d2,relation/6876570,The 500 Club Golf Course,,course,,,active,18,,,,,,,,,Statesville,NC,28677,US,35.7480716,-80.8704726,2026-10-11T15:12:38Z
@@ -457,6 +458,7 @@ e81c5835-f7ca-4069-ad71-a389e9cf937e,node/5549184508,Trillium Club,,course,,,act
 e8b77bcb-eee9-431e-9df8-261b46d06e2b,relation/3972775,Oak Hollow Golf Course,,course,,,active,18,72,,,+1-336-883-3260,https://www.oakhollowgc.com/,https://www.oakhollowgc.com/scorecard/,,3400 North Centennial Street,High Point,NC,27265,US,36.0108432,-79.9964022,2026-11-30T08:46:40Z
 e8dfb5e2-b996-4f49-a3d5-0ae2b7137867,way/470446507,,,course,,,active,,,,,,,,,,,NC,,US,35.2287581,-83.401493,2026-10-11T15:12:17Z
 e8f1ceb7-7b96-4200-8210-02594a530d9e,way/307246161,Chatuga Shores Golf Course,,course,,,active,,,,,,,,,,Hayesville,NC,28904,US,34.998632,-83.8142039,2026-10-11T15:12:12Z
+ea6a2137-a1e2-454d-99e2-685f385aea8f,,Pinehurst Resort,,facility,,,active,,,,,,https://www.pinehurst.com/golf/courses/no-2/,,,,Pinehurst,NC,28374,US,35.1917072,-79.4607309,2026-12-20T19:32:16Z
 ecba5c28-f117-432d-9126-6d37b3b939bf,way/466206910,Pennrose Park Country Club,,course,,,active,9,36,,,+1 336 349 5245,https://www.pennrosepark.com/,,,1622 Country Club Road,Reidsville,NC,27323,US,36.3389439,-79.6726301,2026-10-11T15:12:17Z
 ece31bc3-2778-44ec-9bac-22cb359a0533,relation/4869863,TPC Piper Glen,,course,,,active,18,72,,,+1-704-846-1212,https://www.clubcorp.com/Clubs/TPC-Piper-Glen/,,,4300 Piper Glen Drive,Charlotte,NC,28277,US,35.0718272,-80.8127774,2026-10-11T13:31:32Z
 ed0882bd-19b6-4837-9896-e08bd6ffb879,way/441714927,,,course,,,active,,,,,,,,,,,NC,,US,35.318795,-81.0654238,2026-10-11T15:12:15Z

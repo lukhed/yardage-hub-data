@@ -28,7 +28,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 0a6e28f9-909b-4709-91ac-03f1d0e89947,way/107268266,Meadowbrook Farms Golf Club,,course,,,active,18,72,,,+1-281-693-4653,https://www.meadowbrookfarmsgolfclub.com/,,,23230 Meadowbrook Farms Club Drive,Katy,TX,77494,US,29.7109961,-95.7911288,2026-10-11T13:29:54Z
 0a982e9e-6478-47cd-baa0-4129a74ad0f4,way/1298886595,,,course,,,active,,,,,,,,,,,TX,,US,32.3664821,-97.6583596,2026-10-11T15:12:29Z
 0b41ea37-f8cb-4164-88e1-7e92d403e682,way/1298886594,,,course,,,active,,,,,,,,,,,TX,,US,32.3535013,-97.6698145,2026-10-11T15:12:29Z
-0b673ace-26b5-40f8-b0ab-da53b9ea45bf,way/79659612,TPC San Antonio AT&T Canyons Course,,course,,,active,,,,,,,,,,San Antonio,TX,78261,US,29.6737375,-98.4020498,2026-10-11T15:11:55Z
+0b673ace-26b5-40f8-b0ab-da53b9ea45bf,way/79659612,TPC San Antonio AT&T Canyons Course,,course,,,active,18,72,,,,https://tpc.com/sanantonio/canyons-course/,https://tpc.com/sanantonio/oaks-scorecard/,,,San Antonio,TX,78261,US,29.6737375,-98.4020498,2026-12-20T19:28:33Z
 0b84742f-2016-4fce-bc40-2798b0918d78,way/1505434706,Lakeside Village Golf Course,,course,,private,active,9,,,,,http://www.lakeside-village.com/,,,,Rockwall,TX,75087,US,32.8995448,-96.4753675,2026-12-03T13:17:21Z
 0b94c2b5-32b9-4ce4-b429-74cc988996a2,way/856443991,,,course,,,active,,,,,,,,,,,TX,,US,26.0422325,-97.5522076,2026-10-11T15:12:23Z
 0c0c90bc-a558-4f23-b2dd-0218a688774d,way/385356094,Crossing Creeks Country Club,,course,,,active,18,72,,,+1 903 807-0706,https://www.crossingcreekscountryclub.com/,,,2044 Oak Forest Country Club Road,Longview,TX,75605,US,32.5444959,-94.7661432,2026-12-03T13:21:42Z
@@ -102,7 +102,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 1faa3da6-b4d1-45e7-9b87-a572b9560ac0,way/523314770,Waterview Golf Club,,course,,,active,,,,,,https://www.waterviewgc.com/,,,,Rowlett,TX,75089,US,32.9510805,-96.5340226,2026-12-03T13:18:48Z
 1fcd9e86-b26a-4950-a24d-f051d7429972,way/422378198,,,course,,,active,,,,,,,,,,,TX,,US,29.3060076,-96.0679073,2026-10-11T15:12:15Z
 1fd88a92-2b8b-4862-8eca-43d8b31d54e2,relation/1528669,Willow Fork Country Club,,course,,,active,18,72,,,+1-281-579-6611,https://www.willowforkclub.com/,,,21055 Westheimer Parkway,Katy,TX,77450,US,29.7336984,-95.7452074,2026-10-11T15:12:30Z
-1ff6c9cd-c744-4081-84af-51260370f14b,,Golf Club of Houston,,course,,,active,,,,,,http://www.golfclubofhouston.com/,,,,Humble,TX,,US,29.926122,-95.257092,2026-12-14T01:44:45Z
 2034f0e4-4e87-4491-a0d6-4eb65a1b643f,way/1216594148,,,course,,,active,,,,,,,,,,,TX,,US,32.54889,-97.2911469,2026-10-11T15:12:27Z
 205a2a3f-8531-492e-a1c0-6a4599ec4043,way/1033966141,Augusta Pines Golf Course,,course,,,active,18,72,,,,https://golfaugustapines.com/,,,18 Augusta Pines Drive,Spring,TX,77389,US,30.1246548,-95.5350457,2026-12-04T19:44:51Z
 21d3fddd-0309-4a08-890f-e6e7c1c43d65,way/257073891,Jacksboro Country Club,,course,,,active,,,,,,https://www.jacksborogolfclub.com/,,,1300 State Highway 148,Jacksboro,TX,76458,US,33.2465895,-98.1613876,2026-12-04T19:42:39Z
@@ -142,7 +141,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 2bbdbf68-7041-413c-a369-2aaada3841f1,relation/17951191,Gentle Creek Country Club,,course,,,active,,,,,,https://www.gentlecreek.com/,,,,Prosper,TX,75078,US,33.2534568,-96.7558824,2026-10-11T15:06:54Z
 2bca4429-61d8-409b-9f98-31e3dcfedf71,way/546721062,Willow Brook Country Club,,course,,,active,18,71,,,,,,,,Tyler,TX,75702,US,32.3550809,-95.3357964,2026-10-11T15:12:18Z
 2d1ea251-03f0-427b-b5ce-90f7ff77655e,relation/6124798,Oakhurst Golf Club,,course,,,active,18,71,,,+1-281-354-4653,https://oakhurstgolfclub.com/,,,20700 Mills Branch Drive,Porter,TX,77365,US,30.0829468,-95.2577975,2026-10-11T15:12:36Z
-2d633bec-79d5-4824-ac68-52f921b632c7,way/1271670394,Crooked Creek Golf Course,,course,,,active,,,,,,,,,13975 State Highway 240 West,Electra,TX,76360,US,34.0879009,-98.9040476,2026-10-11T15:12:28Z
+2d633bec-79d5-4824-ac68-52f921b632c7,way/1271670394,Crooked Creek Golf Course,,course,,,active,,,,,,https://www.cityofelectra.com/golf_course/index.php,,,13975 State Highway 240 West,Electra,TX,76360,US,34.0879009,-98.9040476,2026-12-20T21:30:36Z
 2dc41def-6e32-4b3f-91a9-0e6a39dac15c,way/1226287807,,,course,,,active,,,,,,,,,,,TX,,US,33.8196916,-96.6882884,2026-10-11T15:12:27Z
 2de01791-e8d9-4c8f-9781-e82a1e37d3b9,way/680270216,Cool Crest Miniature Golf Course,,mini,,,active,,,,,,,,,1402 Fredericksburg Road,San Antonio,TX,78201,US,29.4580832,-98.5191247,2026-10-11T15:06:32Z
 2df7e7ab-4ea9-4dcf-a939-57217ca13b94,relation/4037636,Riverside Golf Course,,course,,,active,,,,,,,,,,San Antonio,TX,78210,US,29.3785655,-98.4862067,2026-10-11T13:31:27Z
@@ -178,7 +177,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 38a4f6a6-222d-44dd-bfc7-c7d1f2652580,relation/21045632,Tom Lehman Golf Course,,course,,,active,,,,,,,,,,Willis,TX,77318,US,30.4507584,-95.5086433,2026-10-11T15:12:45Z
 38cb9a35-0326-4e76-a2ec-e42666d483fe,way/402948286,Hideaway West,,course,,,active,9,,,,,,,,,Lindale,TX,75771,US,32.474598,-95.460509,2026-10-11T15:12:15Z
 3933a51a-a192-4058-9083-1263ef32a6b8,way/566176519,,,course,,,active,,,,,+1 361 275 3233,,,,,,TX,,US,29.0839815,-97.2752143,2026-10-11T15:12:18Z
-3a4b3e64-57be-499a-96da-b9c61614dcc6,way/485951553,Pebble Creek Golf Course,,course,,,active,18,,,,,,,,,College Station,TX,77845,US,30.5676542,-96.2345272,2026-10-11T15:12:17Z
+3a4b3e64-57be-499a-96da-b9c61614dcc6,way/485951553,Pebble Creek Country Club,,course,,,active,18,,,,,https://www.pebblecreekcc.com/web/pages/home,,,,College Station,TX,77845,US,30.5676542,-96.2345272,2026-12-20T21:10:42Z
 3a622e3a-7e58-4172-b2e4-79be37ddc2c8,relation/20317581,Green Tree Country Club,,course,,,active,,,,,,https://www.greentreecc.com/,,,,Midland,TX,79707,US,32.0559581,-102.1626907,2026-12-08T00:32:54Z
 3a67fe2c-b830-4f0f-a699-d76877909973,way/1481663183,Bluejack National Golf Club,,course,,,active,18,72,,,,https://www.bluejacknational.com/,,,,Montgomery,TX,77316,US,30.3137529,-95.7903055,2026-12-04T19:45:17Z
 3a6f41c6-003d-4443-bb1e-83a37fd2dc9a,way/926954797,Garden Valley Golf Club,,course,,,active,18,72,,,,,,,22049 FM 1995,Lindale,TX,75771,US,32.4811684,-95.5494997,2026-10-11T15:12:23Z
@@ -262,7 +261,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 578771a3-78e4-4f69-81ab-3ffbba1ba329,way/31820623,Barton Creek Fazio Foothills,,course,,,active,,,,,,,,,,Austin,TX,78735,US,30.2930236,-97.8600341,2026-10-11T15:06:03Z
 58098a52-acec-49d1-b310-a53156c86387,node/4217772609,Driving Range,,practice,,,active,,,,,,,,,,,TX,,US,29.4507589,-97.1804015,2026-10-11T15:05:59Z
 588b7bae-9070-462f-b864-174d807bdbd1,way/297553370,Stewart Peninsula Golf Course,,course,,,active,9,,,,,https://www.stewartpeninsulagolf.com/,,,,The Colony,TX,75056,US,33.0882551,-96.9188439,2026-12-04T19:43:54Z
-58feb2ea-2132-4aee-81fd-a586d8a6a387,way/193396475,Golf Club of Houston,,facility,,,active,,,,,,,,,,Humble,TX,77396,US,29.9186409,-95.2631061,2026-10-11T15:12:01Z
+58feb2ea-2132-4aee-81fd-a586d8a6a387,way/193396475,Golf Club of Houston,,facility,,,active,,,,,,http://www.golfclubofhouston.com/,,,,Humble,TX,77396,US,29.9186409,-95.2631061,2026-10-11T15:12:01Z
 59870a90-732f-475d-908c-0b509e891655,way/403642439,The Courses at Hogan Park,,course,,,active,,,,,,,,,3600 N Fairgrounds Rd,Midland,TX,79705,US,32.0417322,-102.0671741,2026-10-11T15:12:15Z
 598ae9b3-fcbb-4da6-9abc-f10e35568a84,way/761119943,,,course,,,active,,,,,,,,,,,TX,,US,33.0406481,-96.9102427,2026-10-11T13:30:58Z
 59917df2-5244-4c39-9075-f2f8eddbb162,way/1472122122,,,course,,,active,,,,,,,,,,,TX,,US,30.9487143,-95.2455065,2026-10-11T13:31:14Z
@@ -277,12 +276,12 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 5c32870e-c307-4569-9f51-fd8b155153a3,way/29189913,Prairie Lakes Golf Course,,course,,,active,,,,,+1-972-237-4156,https://www.prairielakesgolf.com/,,,3202 Southeast 14th Street,Grand Prairie,TX,75052,US,32.6997208,-96.9801801,2026-12-02T08:53:07Z
 5cc5dda8-8cc0-4953-8a6e-a31c0c60bbad,way/30764860,Hancock Golf Course,,course,,,active,9,35,,,,https://hancockgolfcourseconservancy.org/,,,811 East 41st Street,Austin,TX,78751,US,30.2989021,-97.7255833,2026-12-01T00:02:59Z
 5da9ec37-86e7-4296-920a-793633b5f76c,relation/2605220,Corpus Christi Country Club Golf Course,,course,,,active,9,,,,,,,,,Corpus Christi,TX,78413,US,27.6936789,-97.3895548,2026-10-11T15:12:33Z
-5dc6e779-85a1-48c2-bbdf-caa436f819db,way/193396474,Tournament Course,Golf Club of Houston,course,58feb2ea-2132-4aee-81fd-a586d8a6a387,,active,,,,,,,,,,Houston,TX,77050,US,29.9154292,-95.2620297,2026-10-11T13:30:03Z
+5dc6e779-85a1-48c2-bbdf-caa436f819db,way/193396474,Tournament Course,Golf Club of Houston,course,58feb2ea-2132-4aee-81fd-a586d8a6a387,,active,,,,,,https://www.golfclubofhouston.com/golf/tournament-course,,,,Houston,TX,77050,US,29.9154292,-95.2620297,2026-12-20T16:41:50Z
 5de7a120-89ee-4f7c-b0fc-9e6dc957ccd8,relation/8415624,Heron Lakes Golf Course,,course,,,active,,,,,,,,,,Houston,TX,77064,US,29.9347951,-95.5404553,2026-10-11T15:12:38Z
 5e01ff1b-6159-4ea4-935c-c332276d09da,node/2918112986,White Wing Golf Club,,course,,,active,,,,,+1-512-948-7570,http://golf.sctxca.org/,,,150 Dove Hollow Trail,Georgetown,TX,78633,US,30.7219799,-97.7261153,2026-10-11T13:29:32Z
 5e3e7f3c-aed2-4c1a-bba9-7572d09641ed,relation/21570028,Stonetree Golf Club,,course,,,active,18,72,,,,https://www.stonetreegc.com/,,,,Killeen,TX,76543,US,31.0837075,-97.6805898,2026-12-01T00:05:06Z
 5e763b98-0cff-47bd-93b0-08c24bf9450d,way/931601362,,,course,,,active,,,,,,,,,,,TX,,US,26.0331681,-97.5494699,2026-10-11T15:12:23Z
-5eb7e448-c90b-4eee-a589-d8559310d31b,,Whispering Pines Golf Club,,course,,,active,,,,,,https://whisperingpinesgolfclub.com/,,,,Trinity,TX,,US,30.945621,-95.248872,2026-12-14T02:29:11Z
+5eb7e448-c90b-4eee-a589-d8559310d31b,,Whispering Pines Golf Club,,course,,,active,18,72,,,,https://whisperingpinesgolfclub.com/,https://whisperingpinesgolfclub.com/web/pages/championship-course,,,Trinity,TX,,US,30.945621,-95.248872,2026-12-20T19:28:32Z
 5ebbc0ce-1936-4aff-9652-20b0f04ebaed,relation/8898461,Bentwood Country Club Golf Course,,course,,,active,,,,,,https://www.bentwoodcc.com/golf,,,2111 Club House Lane,San Angelo,TX,76904,US,31.4009075,-100.4743266,2026-10-11T15:12:38Z
 5faa6e82-37c8-4ac5-a4e4-1e9668588af5,way/179382122,Monahans Country Club,,course,,,active,,,,,,,,,,Monahans,TX,79756,US,31.6105224,-102.9089566,2026-10-11T15:06:14Z
 5ff65bd6-a0ba-4b32-baa4-6a20b33110f4,relation/3652901,Stonebriar Country Club,,course,,,active,,,,,+1-972-625-5050,https://www.clubcorp.com/Clubs/Stonebriar-Country-Club/Amenities/Golf,,,5050 Country Club Drive,Frisco,TX,75034,US,33.0966849,-96.8485601,2026-10-11T15:12:33Z
@@ -328,9 +327,9 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 6c4c6ebc-4a45-428c-9842-9d9969e58ddc,relation/18286836,Barton Creek Lakeside Country Club,,course,,,active,18,71,,,,https://www.bartoncreekmembers.com/,,,1900 Clubhouse Hill Drive,Spicewood,TX,78669,US,30.4621889,-98.0945677,2026-12-01T00:01:47Z
 6c597c78-a44e-4b36-901a-a2886ae98043,way/260768563,Canadian Golf Club,,course,,,active,,,,,,,,,,Canadian,TX,79014,US,35.9404052,-100.3759625,2026-10-11T15:12:05Z
 6c6451d5-8bf4-486b-ad82-23717a2818b5,way/216961892,Sugar Creek Country Club,,course,,,active,,,,,+1-281-494-9131,https://www.thesugarcreek.com/,,,420 Sugar Creek Boulevard,Sugar Land,TX,77478,US,29.6151784,-95.5984476,2026-10-11T15:12:03Z
-6cfcac17-b9df-42db-8f07-2ef9037191e4,way/79659611,TPC San Antonio Oaks Course,,course,,,active,18,72,,,,,,,,San Antonio,TX,78261,US,29.6571987,-98.3966021,2026-10-11T15:06:07Z
+6cfcac17-b9df-42db-8f07-2ef9037191e4,way/79659611,TPC San Antonio Oaks Course,,course,,,active,18,72,,,,https://tpc.com/sanantonio/oaks-course/,https://tpc.com/sanantonio/oaks-scorecard/,,,San Antonio,TX,78261,US,29.6571987,-98.3966021,2026-12-20T19:28:34Z
 6d4d3b9b-25d7-4125-b818-45245251a97d,way/1415801039,,,course,,,active,,,,,,,,,,,TX,,US,26.2176062,-98.3665362,2026-10-11T15:06:40Z
-6d57b967-5647-436a-83b1-adea8940402e,way/774867287,Mount Pleasant Country Club,,course,,,active,,,,,,,,,1000 Country Club Drive,Mount Pleasant,TX,75455,US,33.1921409,-94.982207,2026-10-11T15:12:21Z
+6d57b967-5647-436a-83b1-adea8940402e,way/774867287,Mount Pleasant Country Club,,course,,,active,,,,,,https://www.mpcctx.com/,,,1000 Country Club Drive,Mount Pleasant,TX,75455,US,33.1921409,-94.982207,2026-12-20T21:29:22Z
 6dbab3fc-04d3-4b88-bbc3-baab1b44c1b2,relation/3987831,Split Rail Links & Golf Club,,course,,,active,18,72,,,+1-817-441-4653,https://www.splitrailgolf.com/,,,2151 Old Annetta Road,Aledo,TX,76008,US,32.6984163,-97.6428469,2026-10-11T13:31:27Z
 6e252ec9-edff-4214-8fa5-4cd485419367,way/1121066818,,,course,,,active,18,71,,,,,,,,,TX,,US,29.52907,-95.6292379,2026-10-11T15:06:36Z
 6e323174-7bf1-4892-84a3-b7acc06fab54,way/668501023,The Cascades Driving Range,,practice,,,active,,,,,,,,,Briarwood Road,Tyler,TX,,US,32.3193407,-95.3541879,2026-10-11T15:06:32Z
@@ -390,10 +389,10 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 7e473b3c-5dff-4252-a5c0-52acf3740dec,way/1327284074,Tommy Hale Short Game Center,,practice,,,active,,,,,,,,,,,TX,,US,32.4801442,-99.7379906,2026-10-11T15:12:29Z
 7e6c47ee-d78c-44be-8ffb-e2c17826c760,relation/21019694,Lake Kiowa Golf Course,,course,,,active,18,72,,,+1-940-668-7394,,,,903 Kiowa Drive West,Lake Kiowa,TX,76240,US,33.5736018,-97.0174875,2026-10-11T15:12:45Z
 7ec0d078-9617-49fb-803f-98a873fe55f3,relation/20984088,,,course,,,active,18,72,,,,,,,,,TX,,US,31.0680715,-94.0199681,2026-10-11T15:12:45Z
-7ed62f5f-9607-4f6f-add4-654a2157228f,way/27865544,Colonial Country Club,,course,,,active,18,70,,,,,,,,Fort Worth,TX,76109,US,32.7191269,-97.3706849,2026-10-11T15:11:49Z
+7ed62f5f-9607-4f6f-add4-654a2157228f,way/27865544,Colonial Country Club,,course,,,active,18,70,,,,https://www.colonialfw.com/,,,,Fort Worth,TX,76109,US,32.7191269,-97.3706849,2026-12-20T16:41:49Z
 7ff66da1-9882-4fd8-9add-d5a7e2409b3c,relation/1703127,Palmer Course - Deacon nine,,course,,,active,9,38,,,+1-281-863-1400,https://www.invitedclubs.com/clubs/the-woodlands-country-club/golf/palmer-course/deacon-course,,,100 Grand Fairway,The Woodland,TX,77381,US,30.1982548,-95.5230007,2026-10-11T15:12:30Z
 80277bc0-7d59-42c5-b6db-8c796ebd613c,way/709072895,Lost Creek Country Club,,course,,,active,,,,,,,,,,Austin,TX,78735,US,30.2792543,-97.8505336,2026-10-11T15:12:21Z
-807e9aaf-738b-4321-81fa-8beaad31efc7,way/235790568,Howling Trails Golf Course,,course,,,active,,,,,,,,,1910 Hole in One Drive,Mission,TX,78572,US,26.2466696,-98.4139659,2026-10-11T15:12:03Z
+807e9aaf-738b-4321-81fa-8beaad31efc7,way/235790568,Howling Trails Golf Course,,course,,,active,,,,,,https://hvrpoa.com/golf,,,1910 Hole in One Drive,Mission,TX,78572,US,26.2466696,-98.4139659,2026-12-20T21:20:37Z
 809132d0-eaab-4138-9313-2ce4eec67f77,way/1164327098,Los Ebanos Golf Course,,course,,,active,9,35,,,,,,,701 North Lincoln Street,Zapata,TX,78076,US,26.8974382,-99.272616,2026-10-11T15:12:27Z
 80ba7f0b-162a-4553-b17f-de0e40e5d6f5,way/480960899,Heritage Lakes Golf Course,,course,,,active,,,,,,,,,,Frisco,TX,75034,US,33.1108311,-96.857277,2026-10-11T15:12:17Z
 80ef48f2-68ad-401d-8d39-a7a8f9941932,way/551731918,Athens Country Club,,course,,,active,,,,,,https://www.athenscountryclub.org/,,,500 Park Drive,Athens,TX,75751,US,32.1929907,-95.8656827,2026-12-03T13:21:17Z
@@ -444,7 +443,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 8ceac5da-d85d-47ba-88ef-04b77046c3be,relation/18160470,River Crossing Club,,course,,,active,18,72,,,,https://www.rivercrossingclub.com/,,,500 River Crossing Boulevard,Spring Branch,TX,78070,US,29.8411568,-98.4026747,2026-12-08T00:30:17Z
 8d133bd3-283b-47df-b42c-ca23fef7e319,relation/16099134,Ridgewood Country Club,,course,,,active,,,,,,,,,,Waco,TX,76710,US,31.533892,-97.2203267,2026-10-11T15:12:43Z
 8d24b151-4100-4b08-9ede-430506cc9ff2,relation/17047914,Pearland Golf Club,,course,,,active,,,,,+1-713-773-9603,https://www.pearlandgolfclub.com/,,,3123 Flower Field Lane,Pearland,TX,77584,US,29.5822673,-95.3731372,2026-10-11T15:12:43Z
-8dd005ec-06fc-4215-a427-b523268ee522,,Lost Pines Resort,,course,,,active,,,,,,,,,,Cedar Creek,TX,,US,30.165206,-97.447483,2026-12-14T01:45:00Z
+8dd005ec-06fc-4215-a427-b523268ee522,,Lost Pines Resort,,course,,,active,,,,,,https://www.lostpinesresortandspa.com/,,,,Cedar Creek,TX,,US,30.165206,-97.447483,2026-12-15T08:32:02Z
 8e6d7ac6-34e6-4fd6-9871-26eb2cfe3540,way/758461612,Van Zandt Country Club,,course,,,active,18,71,,,,https://vanzandtcc.com/,,,17960 I-20 Frontage Road,Canton,TX,75103,US,32.588994,-95.8669043,2026-10-11T15:12:21Z
 8eba7c86-35b3-4e30-943d-2bf52e0bc528,way/595547873,Westridge Golf Course,,course,,,active,,,,,,https://www.westridgegolfcourse.com/,,,,Mckinney,TX,75072,US,33.1962307,-96.738376,2026-12-03T13:18:54Z
 8ee66de1-9ff9-4110-8b96-5c8ce023e5bc,way/323384620,,,course,,,active,,,,,,,,,,,TX,,US,27.7722566,-98.0580682,2026-10-11T15:12:12Z
@@ -483,7 +482,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 995e7710-695e-46df-b242-bd6c67f299bd,way/105241412,Golfcrest Country Club,,course,,,active,18,73,,,+1-281-485-4323,https://www.golfcrestcountryclub.com/,,,2509 Country Club Drive,Pearland,TX,77581,US,29.5637145,-95.2418379,2026-10-11T15:06:07Z
 996961cd-0f90-4f01-a0fd-ed09f6720845,way/550711827,Wright Park Golf Course,,course,,,active,,,,,,https://www.ci.greenville.tx.us/273/Wright-Park-Municipal-Golf-Course,,,,Greenville,TX,75402,US,33.1165679,-96.0874353,2026-10-11T15:12:18Z
 9975764d-53fc-4775-9311-004d4adbb2c9,way/529269880,,,course,,,active,,,,,,,,,,,TX,,US,33.0372593,-96.8492567,2026-10-11T15:12:18Z
-99af01e2-525e-468a-a484-eca8c590286d,way/468508374,Willow Pond Golf Course,,course,,,active,,,,,,,,,,Frisco,TX,75034,US,33.1155049,-96.8138794,2026-10-11T15:06:29Z
 99d6bb8c-55f9-4c72-bcf0-6a2afc555db8,way/182836178,Max Starcke Park Golf Course,,course,,,active,18,71,,,,,,,,Seguin,TX,78155,US,29.5547266,-97.974862,2026-10-11T15:12:01Z
 99eec5e9-f6b5-4a42-8ef2-1939e8f04921,way/1409246661,Mountain Valley Country Club (Disused),,course,,,active,,,,,,,,,,Joshua,TX,76058,US,32.4878432,-97.3677677,2026-10-11T15:12:29Z
 99f224ee-e90d-4a68-9f97-00f8d9cccf22,way/405548653,Gaines County Golf Course,,course,,,active,,,,,,https://gainescountygolf.com/,,,,Seminole,TX,79360,US,32.8349982,-102.6489868,2026-12-08T00:32:53Z
@@ -543,7 +541,7 @@ a840c19a-1a1a-4341-b7d6-221926325f2f,way/1258415234,Lake Creek Golf Course,,cour
 a96193e5-3646-4fba-968b-84957e3220fb,relation/3203627,Twin Creeks Country Club,,course,,,active,18,72,,,,,,,,Cedar Park,TX,78613,US,30.4607115,-97.8565373,2026-10-11T15:12:33Z
 a98286a3-4ed3-44fe-83bd-0176c22503e5,node/14087917105,Back Nine Golf,,course,,,active,,,,,,https://thebackninegolf.com/,,,,Flower Mound,TX,75028,US,33.0387559,-97.0709934,2026-12-03T13:23:52Z
 a9d62e02-c1c4-497b-9c8d-9afddbf616aa,way/518448847,Stonebridge Ranch,,course,,,active,,,,,,,,,,Mckinney,TX,75072,US,33.195125,-96.7160134,2026-10-11T15:12:18Z
-aa8e9b31-82c3-4c6f-abbe-c3168a55e58a,way/381345053,The Golf Club at Texas A&M,,course,,,active,18,71,,,,,,,1 Bizzell Street,College Station,TX,77843,US,30.6174947,-96.3295689,2026-10-11T13:30:39Z
+aa8e9b31-82c3-4c6f-abbe-c3168a55e58a,way/381345053,The Golf Club at Texas A&M,,course,,,active,18,71,,,,https://www.thegolfclubtamu.com,,,1 Bizzell Street,College Station,TX,77843,US,30.6174947,-96.3295689,2026-12-20T21:19:57Z
 aac63955-5a68-4502-b24c-1a402bba70e6,relation/4445263,Houston National Golf Club,,course,,,active,18,72,,,+1-281-304-1400,https://www.houstonnationalgolf.com/,,,16500 Houston National Boulevard,Houston,TX,77095,US,29.9331872,-95.6662155,2026-10-11T15:12:36Z
 ab9b80b7-a81c-4d63-8b8c-c75f16f9440d,way/1362031154,,,course,,,active,18,70,,,,,,,,,TX,,US,33.709789,-95.4828763,2026-10-11T15:12:29Z
 aba962e1-b244-4a3e-a3cb-9a7ea5b5d9b0,way/471339728,Palo Duro Creek Golf Course,,course,,,active,,,,,,http://www.palodurocreekgolfcourse.com/,,,50 Country Club Drive,Canyon,TX,79015,US,34.9912291,-101.9326405,2026-12-06T19:14:21Z
@@ -653,9 +651,9 @@ ccfe1e44-1621-4c2e-a70b-8ad6b9e51aa1,way/207200995,,,course,,,active,,,,,,,,,,,T
 cd7e66ec-2486-4719-927a-5b01b0a5c271,way/473676707,Reese Golf Center,,course,,,active,,,,,,https://reesegolfclub.com/,,,1406 Research Boulevard,Lubbock,TX,79416,US,33.5830002,-102.0331346,2026-12-06T19:14:43Z
 cd7ec811-8bc5-4184-a5fe-ef2b20acf85d,relation/20391599,Lajitas Golf and Resort,,course,,,active,18,72,,,,https://www.lajitasgolfresort.com/,,,,Terlingua,TX,79852,US,29.2516168,-103.7640964,2026-12-08T00:32:58Z
 cdb2eb80-95c9-4191-9465-bebbdf0e5d07,relation/17639979,Point Venture Golf Club,,course,,,active,9,36,,,,https://www.pointventuregolf.com/,,,422 Venture Boulevard South,Leander,TX,78645,US,30.3841983,-97.997267,2026-12-01T00:04:23Z
-cde434bd-4df4-49fa-b1b9-15a58a34d79b,way/485182778,Hondo Golf Course,,course,,,active,,,,,,,,,703 Disoway Road,Hondo,TX,78861,US,29.3544074,-99.1623479,2026-10-11T13:30:48Z
+cde434bd-4df4-49fa-b1b9-15a58a34d79b,way/485182778,Hondo Golf Course,,course,,,active,,,,,,https://hondo-tx.org/175/Golf-Course,,,703 Disoway Road,Hondo,TX,78861,US,29.3544074,-99.1623479,2026-12-21T19:36:40Z
 cdf10b80-b1d0-4cb3-93fa-836e888677ff,way/518393627,,,course,,,active,,,,,,,,,,,TX,,US,33.171348,-96.6294068,2026-10-11T15:12:18Z
-ce27c0f7-381a-4965-98e4-fa0392cf3263,way/951938481,Hills of Cove Golf Course,,course,,,active,,,,,,,,,1408 Golf Course Road,Copperas Cove,TX,76522,US,31.1289285,-97.8826141,2026-10-11T15:12:23Z
+ce27c0f7-381a-4965-98e4-fa0392cf3263,way/951938481,Hills of Cove Golf Course,,course,,,active,,,,,,https://www.copperascovetx.gov/206/Golf-Course,,,1408 Golf Course Road,Copperas Cove,TX,76522,US,31.1289285,-97.8826141,2026-12-20T21:05:52Z
 cefbb101-2c1b-49c9-b86f-7a4c49cbce2e,way/98646755,,,course,,,active,,,,,,,,,,,TX,,US,29.2522945,-95.9028336,2026-10-11T15:11:55Z
 cf13847b-da39-425d-9713-7c385bc270e8,way/1270681861,Webb Hill Country Club,,course,,,active,18,72,,,+1-903-496-2221,https://www.webbhillcountryclub.com/,,,,Wolfe City,TX,75496,US,33.3145372,-96.1080941,2026-10-11T15:12:28Z
 cf15a090-0659-4393-b3d8-3cdb7618f25f,relation/17699559,,,course,,,active,,,,,,,,,,,TX,,US,30.0554631,-97.265858,2026-10-11T15:12:45Z
@@ -665,7 +663,7 @@ cfc58b8f-1337-41d3-bacc-edb58c5b2e42,relation/8837816,Frisco Lakes Golf Course,,
 cfcf9bad-1466-4115-836a-e82967fb19ed,way/155816744,,,course,,,active,,,,,,,,,,,TX,,US,26.0404199,-97.5592284,2026-10-11T13:29:58Z
 d027dba0-f7d7-4d27-91d4-9335c773dd00,way/366216053,Sonora Golf Club,,course,,,active,,,,,+1 325-387-3680,https://www.sonoratx-chamber.com/golf%20club.htm,,,1612 Golf Course Road,Sonora,TX,76950,US,30.5859638,-100.6459158,2026-10-11T15:06:26Z
 d1030fcb-664d-4e4c-9a49-6e5d576593a8,way/25921985,Las Colinas Country Club,,course,,,active,18,,,,+1-972-541-1141,https://www.clubcorp.com/Clubs/Las-Colinas-Country-Club,,,4400 North O Connor Road,Irving,TX,75062,US,32.8580565,-96.9403167,2026-10-11T13:29:34Z
-d10a68ef-a213-4c14-be33-5420b72f2663,way/448674021,TPC Craig Ranch,,course,,,active,18,72,,,,,,,,Mckinney,TX,75070,US,33.1410455,-96.7229586,2026-10-11T15:12:15Z
+d10a68ef-a213-4c14-be33-5420b72f2663,way/448674021,TPC Craig Ranch,,course,,,active,18,72,,,,https://tpc.com/craigranch/,,,,Mckinney,TX,75070,US,33.1410455,-96.7229586,2026-12-20T16:41:51Z
 d1347585-d517-467b-a923-696a1609c798,way/1011609755,,,course,,,active,,,,,,,,,,,TX,,US,32.3526207,-97.6823038,2026-10-11T13:31:06Z
 d201aedf-1a1c-4f75-ab90-96cefa3edaa6,way/79010413,Blossom Golf Center,,course,,,active,,,,,,,,,,San Antonio,TX,78247,US,29.5658194,-98.4523876,2026-10-11T15:06:07Z
 d23105c7-00ff-4e59-9f1e-6d0af983c1be,way/1254650372,Ballinger Country Club,,course,,,active,,,,,,,,,,Ballinger,TX,76821,US,31.7401889,-99.9877477,2026-10-11T13:31:12Z
@@ -739,7 +737,7 @@ e5046664-077e-4855-88ec-b7378df37207,relation/5352771,Babe Zaharias Golf Course,
 e50e415d-3161-428b-af28-01df2efb2d07,way/216999898,Quail Valley El Dorado Course,,course,,,active,,,,,+1-281-403-5900,https://www.golfquailvalley.com/el-dorado-course/,,,2880 La Quinta Drive,Missouri City,TX,77459,US,29.5730031,-95.5523529,2026-10-11T15:12:03Z
 e52b5be7-b143-4947-b3ec-9c17ca239258,way/386102155,Wood Hollow Golf Course,,course,,,active,18,70,,,,,,,,Longview,TX,75605,US,32.5635554,-94.7714988,2026-10-11T15:12:14Z
 e57fed48-7b85-4b71-bed5-4e36b30d2e18,way/603232845,Eldorado Country Club,,course,,,active,,,,,,https://www.eldoradocc.com/,,,,Mckinney,TX,75072,US,33.1775176,-96.655375,2026-12-02T08:52:31Z
-e5a61cc1-e95e-4cab-893f-92e1ee11441e,relation/5500982,Jack Nicklaus Signature Golf Course at Carlton Woods,,course,,,active,18,72,,,,,,,,Spring,TX,77382,US,30.1951428,-95.5476962,2026-10-11T15:12:36Z
+e5a61cc1-e95e-4cab-893f-92e1ee11441e,relation/5500982,Jack Nicklaus Signature Golf Course at Carlton Woods,,course,,,active,18,72,,,,https://www.carltonwoods.com/golf,,,,Spring,TX,77382,US,30.1951428,-95.5476962,2026-12-20T16:41:50Z
 e65bc5b3-3690-40ed-95dc-8dbe910b1114,way/709072894,Barton Creek Crenshaw Cliffside,,course,,,active,,,,,,https://www.bartoncreekmembers.com/,,,,Austin,TX,78735,US,30.2835986,-97.8547095,2026-12-01T00:01:44Z
 e664416f-e5a1-41c7-a376-48af50d5ba5f,way/28382130,,,course,,,active,18,72,,,,,,,,,TX,,US,32.7693278,-97.1559697,2026-10-11T13:29:34Z
 e66cde60-b26f-42f9-b7cd-33cd8be6ab96,way/676771771,Miramont Country Club,,course,,,active,,,,,,,,,,Bryan,TX,77802,US,30.673237,-96.3060651,2026-10-11T15:12:20Z
@@ -760,7 +758,7 @@ edc8b011-0e15-48fa-bbdf-ac87a89963a1,relation/1198348,The Club at Sonterra,,cour
 eddb998d-06bb-4cdf-ae41-0966a7bf4496,way/550970901,Hilltop Country Club,,course,,,active,9,36,,,,,,,815 Arp Drive,Troup,TX,75789,US,32.1562222,-95.1115377,2026-10-11T15:12:18Z
 ee031116-2fae-4255-bf8e-66fceb422dd0,way/1105309244,,,course,,,active,,,,,,,,,,,TX,,US,33.3760949,-96.590716,2026-10-11T15:12:24Z
 ee14cf39-beaf-4b60-8fd9-0ba1b21fa08c,way/177696033,Sunset Country Club Golf Course,,course,,,active,,,,,,,,,,Odessa,TX,79764,US,31.9455116,-102.4091733,2026-10-11T15:12:01Z
-ee2f1cf9-ab22-44ae-88d9-881c1f42b25c,relation/12322609,Pine Forest Golf Club,,course,,,active,18,,,,,,,,636 Riverside Drive,Bastrop,TX,78602,US,30.0720745,-97.2952652,2026-10-11T15:12:41Z
+ee2f1cf9-ab22-44ae-88d9-881c1f42b25c,relation/12322609,Bastrop River Club,,course,,,active,18,,,,,,,,636 Riverside Drive,Bastrop,TX,78602,US,30.0720745,-97.2952652,2026-12-21T19:50:23Z
 ee41f238-af34-4e6e-bf31-96bd6a7a091d,way/299872249,Abilene Country Club North Course,,course,,,active,,,,,+1-325-692-2583,https://www.abilenecountryclub.com/,,,4039 South Treadaway Boulevard,Abilene,TX,79602,US,32.4066953,-99.7380639,2026-10-11T15:12:10Z
 ef17214b-c15a-44a2-a4af-81492b4997fe,,Fields Ranch East,PGA Frisco,course,32007abd-19ba-46ac-957c-82c1f8537600,,active,,,,,,https://www.pgafrisco.com,,,,Frisco,TX,,US,33.214337,-96.857067,2026-12-14T01:48:47Z
 ef491489-166d-4744-952f-f871b49e68c6,relation/6003959,Royal Oaks Country Club,,course,,,active,,,,,,https://www.royaloakscc.com/,,,,Houston,TX,77082,US,29.7236679,-95.5811668,2026-12-05T19:17:40Z

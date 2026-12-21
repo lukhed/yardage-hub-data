@@ -1,6 +1,6 @@
 id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,year_built,phone,website,scorecard_url,scorecard_image_url,address,city,state,postcode,country,lat,lon,updated_at
 09bfc40b-f274-4d6c-b55e-e96979e0f9dc,relation/3213786,,,course,,,active,,,,,,,,,,,HI,,US,19.9251809,-155.8681504,2026-10-11T15:12:33Z
-0b882d2d-8c0f-4745-a070-b07320033749,way/448759656,Wailea Gold Course,,course,,,active,,,,,,https://www.waileagolf.com/,,,,Kihei,HI,96753,US,20.6613852,-156.4366571,2026-10-24T14:32:15Z
+0b882d2d-8c0f-4745-a070-b07320033749,way/448759656,Wailea Gold Course,,course,,,active,18,72,,,,https://www.waileagolf.com/,https://www.waileagolf.com/gold,,,Kihei,HI,96753,US,20.6613852,-156.4366571,2026-12-20T19:28:11Z
 0da48dd4-5e06-4d04-ac69-935b71f8244b,node/7754920368,Hualalai Golf Club & Pro Shop,,course,,,active,,,,,,https://www.hualalairesort.com/,,,,Kailua Kona,HI,96740,US,19.8271752,-155.9921008,2026-10-23T16:02:09Z
 0f8a1bd8-5f84-4395-b9c9-7a253b3a4834,way/240893426,,,course,,,active,,,,,,,,,,,HI,,US,20.0074803,-155.8130769,2026-10-11T15:12:05Z
 1201e912-33a5-4fe3-bf1d-81e48f8935af,relation/11124772,Ko'olau Golf Club,,course,,,active,18,72,,,,,,,45-550 Kionaole Rd,Kaneohe,HI,96744,US,21.3773131,-157.7993171,2026-10-11T15:12:38Z

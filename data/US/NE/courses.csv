@@ -104,7 +104,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 6fe03bf7-3f81-4d1b-bd93-f2ae5660ab70,way/447695203,,,course,,,active,,,,,,,,,,,NE,,US,42.261893,-96.8467399,2026-10-11T15:12:15Z
 71bc1169-dcf9-4c4e-ba7d-977294163f5e,way/686215408,,,course,,,active,,,,,,,,,,,NE,,US,40.6750674,-99.8399911,2026-10-11T15:12:21Z
 72cbf6f3-636d-4abc-9aea-026307454105,relation/14949216,Hilltop Country Club,,course,,,active,,,,,+1-402-443-3338,http://www.wahoogolf.com/,,,1740 County Road J,Wahoo,NE,68066,US,41.1934134,-96.6281619,2026-10-11T15:12:43Z
-746dc7db-14e1-4e8d-989b-c943c59f7890,way/383386145,Wild Horse Golf Club,,course,,,active,18,72,,,,,,,,Gothenburg,NE,69138,US,40.9553331,-100.1947236,2026-10-11T15:06:26Z
+746dc7db-14e1-4e8d-989b-c943c59f7890,way/383386145,Wild Horse Golf Club,,course,,,active,18,72,,,,https://playwildhorse.com/,https://playwildhorse.com/course-information/,,,Gothenburg,NE,69138,US,40.9553331,-100.1947236,2026-12-20T19:28:23Z
 752a2638-ba12-4be2-8497-e60af27346b1,relation/3417140,Wilderness Ridge Golf Course,,course,,,active,18,71,,,,https://wildernessridgegolf.com/,,,1800 Willderness Woods Place,Lincoln,NE,68512,US,40.7192438,-96.6915652,2026-10-31T16:17:09Z
 75558b5b-9539-470f-a097-c50a89d03221,way/510396215,Elkhorn Ridge Golf Course,,par3,,,active,9,27,,,,,,,20033 Elkhorn Ridge Drive,Omaha,NE,68022,US,41.2690065,-96.2274247,2026-10-11T15:12:18Z
 77367bbf-4f19-48c6-a9d1-65392b780d3c,way/186579161,Field Club of Omaha (north),,course,,,active,,,,,,https://www.fcomaha.com/,,,,Omaha,NE,68105,US,41.2469861,-95.9691031,2026-10-11T13:30:03Z

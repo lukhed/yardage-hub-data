@@ -191,6 +191,11 @@ course_id,tee_key,name,color,total_yardage
 3eae48bc-b1bb-4ea8-b734-252d31102edf,mustang,Mustang,,6159
 3eae48bc-b1bb-4ea8-b734-252d31102edf,stallion,Stallion,,6627
 3eae48bc-b1bb-4ea8-b734-252d31102edf,thoroughbred,Thoroughbred,,7001
+3f576596-776b-4f8e-91e7-635278517aba,black,Black,black,6855
+3f576596-776b-4f8e-91e7-635278517aba,blue,Blue,blue,6506
+3f576596-776b-4f8e-91e7-635278517aba,green,Green,green,5119
+3f576596-776b-4f8e-91e7-635278517aba,stone,Stone,,7279
+3f576596-776b-4f8e-91e7-635278517aba,white,White,white,5987
 3ffe8bb5-b55f-4de4-b371-8675962f87ed,blue,Blue,blue,3976
 3ffe8bb5-b55f-4de4-b371-8675962f87ed,red,Red,red,3049
 3ffe8bb5-b55f-4de4-b371-8675962f87ed,white,White,white,3445
@@ -565,6 +570,11 @@ d58673db-b9dc-4a10-9bfe-8c6be1cf28cd,gold,Gold,gold,5153
 d58673db-b9dc-4a10-9bfe-8c6be1cf28cd,orange,Orange,orange,3799
 d58673db-b9dc-4a10-9bfe-8c6be1cf28cd,red,Red,red,4814
 d58673db-b9dc-4a10-9bfe-8c6be1cf28cd,white,White,white,5791
+d62c582f-482c-4fe4-9ec3-0b15bc983a9b,black,Black,black,6537
+d62c582f-482c-4fe4-9ec3-0b15bc983a9b,black-silver,Black/Silver,,6250
+d62c582f-482c-4fe4-9ec3-0b15bc983a9b,gold,Gold,gold,4861
+d62c582f-482c-4fe4-9ec3-0b15bc983a9b,green,Green,green,7110
+d62c582f-482c-4fe4-9ec3-0b15bc983a9b,silver,Silver,silver,6008
 d856d496-7089-4b4a-adeb-49115895945d,blue,Blue,blue,6655
 d856d496-7089-4b4a-adeb-49115895945d,gold,Gold,gold,7148
 d856d496-7089-4b4a-adeb-49115895945d,green,Green,green,5707

@@ -77,6 +77,12 @@ course_id,tee_key,gender,par,rating,slope
 40ff6e2f-02d2-477d-ac48-4cbc017dfb21,white,M,71,67.4,114
 429fd88d-9605-47b3-ace5-413f4248b5d9,black,,27,27.7,
 429fd88d-9605-47b3-ace5-413f4248b5d9,red,,27,27.2,
+44eacddc-9290-4671-8fe9-8a97ededdcbc,blue,M,72,73.2,125
+44eacddc-9290-4671-8fe9-8a97ededdcbc,red,F,72,68.6,115
+44eacddc-9290-4671-8fe9-8a97ededdcbc,red,M,72,64.0,102
+44eacddc-9290-4671-8fe9-8a97ededdcbc,tiger,M,72,75.6,132
+44eacddc-9290-4671-8fe9-8a97ededdcbc,white,F,72,75.3,130
+44eacddc-9290-4671-8fe9-8a97ededdcbc,white,M,72,69.4,119
 47bfdff6-f414-4389-a071-861d3938f7be,blue,M,70,70.6,126
 47bfdff6-f414-4389-a071-861d3938f7be,gold,M,70,65.6,110
 47bfdff6-f414-4389-a071-861d3938f7be,pink,F,71,67.3,115
@@ -102,6 +108,12 @@ course_id,tee_key,gender,par,rating,slope
 55a33275-c2b9-4d31-a7e7-89ec638ad563,gold,,71,67.0,108
 55a33275-c2b9-4d31-a7e7-89ec638ad563,red,,71,68.8,106
 55a33275-c2b9-4d31-a7e7-89ec638ad563,white,,71,67.8,114
+55bcfb63-51e9-4db4-8c01-6cdd2f03a019,blue,M,71,71.7,128
+55bcfb63-51e9-4db4-8c01-6cdd2f03a019,ozarks,M,71,74.1,135
+55bcfb63-51e9-4db4-8c01-6cdd2f03a019,red,F,71,69.1,120
+55bcfb63-51e9-4db4-8c01-6cdd2f03a019,red,M,71,64.4,114
+55bcfb63-51e9-4db4-8c01-6cdd2f03a019,white,F,71,74.3,130
+55bcfb63-51e9-4db4-8c01-6cdd2f03a019,white,M,71,68.5,120
 58178965-5801-4523-af83-ab5b0195b2ee,black,,72,,
 58178965-5801-4523-af83-ab5b0195b2ee,blue,,72,,
 58178965-5801-4523-af83-ab5b0195b2ee,gold,,72,,

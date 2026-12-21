@@ -60,6 +60,16 @@ course_id,tee_key,gender,par,rating,slope
 294fbb7f-62c1-479c-afed-183321d00ece,red,F,71,66.8,113
 294fbb7f-62c1-479c-afed-183321d00ece,white,F,71,71.8,125
 294fbb7f-62c1-479c-afed-183321d00ece,white,M,71,66.6,119
+2d1d6f4b-4ed4-4e47-aa78-30e8d42ca27a,five,F,72,67.2,118
+2d1d6f4b-4ed4-4e47-aa78-30e8d42ca27a,five,M,72,62.5,110
+2d1d6f4b-4ed4-4e47-aa78-30e8d42ca27a,four,F,72,70.4,123
+2d1d6f4b-4ed4-4e47-aa78-30e8d42ca27a,four,M,72,65.9,119
+2d1d6f4b-4ed4-4e47-aa78-30e8d42ca27a,golden-bear,,72,76.1,147
+2d1d6f4b-4ed4-4e47-aa78-30e8d42ca27a,one,,72,74.1,143
+2d1d6f4b-4ed4-4e47-aa78-30e8d42ca27a,three,F,72,74.4,132
+2d1d6f4b-4ed4-4e47-aa78-30e8d42ca27a,three,M,72,69.0,129
+2d1d6f4b-4ed4-4e47-aa78-30e8d42ca27a,two,F,72,76.9,137
+2d1d6f4b-4ed4-4e47-aa78-30e8d42ca27a,two,M,72,71.3,135
 3d765451-2cfc-4839-b89a-c63052f89a7c,blue,F,72,77.4,145
 3d765451-2cfc-4839-b89a-c63052f89a7c,blue,M,72,71.5,140
 3d765451-2cfc-4839-b89a-c63052f89a7c,gold,M,72,73.6,143

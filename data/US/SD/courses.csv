@@ -32,7 +32,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 4e2ddd7d-8ca0-4b48-989b-82d3776ae6d2,relation/16911601,Prairie Winds Golf Club,,course,,,active,18,72,,,,https://golfprairiewinds.com/,,,,Watertown,SD,57201,US,44.9063857,-97.2048831,2026-10-11T15:12:43Z
 5093fb01-fcb1-45ee-a502-122e64103225,way/772957725,Meadow Creek Golf Course,,course,,,active,9,36,,,,https://www.meadowcreekvolga.com/,,,,Volga,SD,57071,US,44.3136772,-96.9195483,2026-10-11T15:12:21Z
 50ddc682-d43f-4aeb-a1f8-a4d9c345c3fc,way/141365750,Hillcrest Golf & Country Club,,course,,,active,,,,,,,,,,Yankton,SD,57078,US,42.8971005,-97.3822442,2026-10-11T15:12:00Z
-53cdf43e-a3bf-407d-aa5a-10be1592fd0e,way/461486135,Winner Country Club,,course,,,active,,,,,,,,,1220 Country Club Road,Winner,SD,57580,US,43.3663848,-99.8454103,2026-10-11T15:12:17Z
+53cdf43e-a3bf-407d-aa5a-10be1592fd0e,way/461486135,Winner Country Club,,course,,,active,,,,,,https://www.dakotainnsd.com/attractions.html,,,1220 Country Club Road,Winner,SD,57580,US,43.3663848,-99.8454103,2026-12-20T21:05:17Z
 542d8c7e-5614-4f93-952f-ad14a44c0c28,way/302180761,Country Club of Sioux Falls,,course,,,active,,,,,+1-605-336-3737,https://www.ccsf.club/Club/Scripts,,,3400 West 22nd Street,Sioux Falls,SD,57105,US,43.5316682,-96.7724905,2026-10-11T15:12:12Z
 56f3e8b6-ba9f-42e4-a22e-ce0375fa9fdd,way/247784673,,,course,,,active,9,29,,,,,,,,,SD,,US,44.3680236,-98.1961274,2026-10-11T13:30:12Z
 5a0bd5c2-c8d1-44c6-b49d-d23a7315052e,relation/17283192,Kuehn Golf Course,,course,,,active,9,30,,,,,,,2901 South Kuehn Park Road,Sioux Falls,SD,57106,US,43.5202653,-96.8078034,2026-10-11T15:06:53Z
@@ -44,7 +44,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 715b03fd-1de7-498d-a4b1-95bc6fa08367,way/1078593001,Gettysburg Golf Course,,course,,,active,9,36,,,,,,,,Gettysburg,SD,57442,US,45.0185053,-99.9477306,2026-10-11T15:12:24Z
 71bb0bd5-2206-43d5-a6da-76808ae61d01,way/758570875,The Pointe Golf & Event Center,,course,,,active,9,36,,,,https://thepointegc.com/,,,,Elk Point,SD,57025,US,42.6782041,-96.6735044,2026-11-27T19:59:24Z
 78235047-4b5d-4892-ac0a-41630c430dc3,way/1536604890,Clear Lake Public GC,,course,,,active,9,35,,,,,,,,Clear Lake,SD,57226,US,44.7485123,-96.6892899,2026-10-11T15:12:30Z
-795ec093-0f7f-48fa-838a-c9e356ae2859,relation/17676594,Valley View Golf Course,,course,,,active,9,36,,,,,,,27996 438th Avenue,Freeman,SD,57029,US,43.3321289,-97.437561,2026-10-11T15:12:45Z
+795ec093-0f7f-48fa-838a-c9e356ae2859,relation/17676594,Valley View Golf Course,,course,,,active,9,36,,,,https://www.golffreemansd.com,,,27996 438th Avenue,Freeman,SD,57029,US,43.3321289,-97.437561,2026-12-20T21:03:08Z
 79697d65-c235-4ef3-8a2d-c2babb98ae26,way/819288708,Minnehaha Country Club,,course,,private,active,,,,,+1 605-336-1085,https://www.minnehahacc.com/Home,,,3101 West 22nd Street,Sioux Falls,SD,57105,US,43.5248134,-96.7662089,2026-10-11T15:12:23Z
 7c2ba613-8ab2-45bf-b84b-dba98a953dca,relation/4116199,Tomahawk Lake Country Club,,course,,,active,9,36,,,,,,,,Deadwood,SD,57732,US,44.2889103,-103.6858047,2026-10-11T13:31:27Z
 7c8ff006-fff9-4b92-9f8b-d9adba1647a7,way/242917004,9-Hole Short/Executive Course,,course,,,active,,,,,,,,,,Brookings,SD,57006,US,44.2892056,-96.7657811,2026-10-11T15:12:05Z

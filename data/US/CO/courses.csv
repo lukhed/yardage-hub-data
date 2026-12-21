@@ -7,7 +7,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 089e206b-38d5-4717-bc43-c9664810ca91,relation/11224442,Broadlands Golf Course,,course,,,active,18,72,,,,https://thebroadlandsgc.com/,https://www.thebroadlandsgc.com/golf/course,,4380 West 144th Avenue,Broomfield,CO,80023,US,39.950862,-105.0368974,2026-11-11T10:39:35Z
 0967654f-32d2-4876-b96c-f5dd08199f5c,way/1017035513,Lakota Links Golf Course,,course,,,active,18,72,,,,https://lakotalinks.com/,,,,New Castle,CO,81647,US,39.5840079,-107.5180684,2026-10-21T11:40:49Z
 0aa03877-e27d-46d1-8694-ee00ab85fd86,relation/3947852,Legacy Ridge,,course,,,active,18,72,,,+1 303-438-8997,http://www.ci.westminster.co.us/ParksRec/GolfWestminster/LegacyRidge.aspx,,,10801 Legacy Ridge Parkway,Westminster,CO,80031,US,39.8915762,-105.0359494,2026-10-11T15:12:35Z
-0aa60ad7-b820-495a-b89e-bbb62662b0f9,way/854942104,Ballyneal Golf and Hunt Club,,course,,,active,18,71,,,,,,,1 Ballyneal Ln,Holyoke,CO,80734,US,40.4195891,-102.2728099,2026-10-11T15:06:35Z
+0aa60ad7-b820-495a-b89e-bbb62662b0f9,way/854942104,Ballyneal Golf and Hunt Club,,course,,,active,18,71,,,,https://www.ballyneal.com/,,,1 Ballyneal Ln,Holyoke,CO,80734,US,40.4195891,-102.2728099,2026-12-20T16:41:30Z
 0acc1fc1-1fb1-41e9-87b4-9db62e703ad0,relation/12760017,Colorado Golf Club,,course,,,active,,,,,+1-303-840-5400,https://www.coloradogolfclub.com,,,8000 Preservation Trail,Parker,CO,80134,US,39.4723207,-104.7382965,2026-10-11T15:12:41Z
 0b1a096e-1916-4ae3-b7ae-687db0fb33ce,way/553179379,Sunset Golf Course,,course,,,active,,,,,,,,,,Longmont,CO,80501,US,40.1695605,-105.125083,2026-10-11T13:30:51Z
 0bb9442e-9ee3-4527-8796-deedf1821b1b,way/50980854,,,course,,,active,,,,,,,,,,,CO,,US,39.5571048,-104.9241342,2026-10-11T15:11:53Z
@@ -154,7 +154,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 8e8af4ed-ceb6-47ea-b543-f0ba11711a03,way/228771822,Riverview Golf Club,,course,,,active,18,71,,,,https://www.riverviewgolfcourse.com/,,,,Sterling,CO,80751,US,40.6277803,-103.171701,2026-10-22T11:24:57Z
 9135fab5-24d8-4f50-aad6-7c97ad10246a,way/340036983,Cherry Creek Country Club,,course,,,active,,,,,,https://www.cherrycreekcountryclub.com/,,,,Denver,CO,80231,US,39.6689379,-104.8812671,2026-10-21T11:37:39Z
 91ad1f0f-ab87-49eb-b048-ab53dd6d8b0c,way/549842036,Hollydot Golf Course,,course,,,active,,,,,,https://www.hollydotgolf.com/,,,,Colorado City,CO,81019,US,37.9540114,-104.8234501,2026-10-22T11:26:39Z
-9341099c-42d7-43ad-aa17-6e5c008b1cd5,way/51955172,Cherry Hills Country Club,,course,,,active,18,72,,,,,,,4125 South University Boulevard,Cherry Hills Village,CO,80113,US,39.6434187,-104.9675561,2026-10-11T15:11:53Z
+9341099c-42d7-43ad-aa17-6e5c008b1cd5,way/51955172,Cherry Hills Country Club,,course,,,active,18,72,,,,https://www.chcc.com/,,,4125 South University Boulevard,Cherry Hills Village,CO,80113,US,39.6434187,-104.9675561,2026-12-20T16:41:31Z
 93ce9422-cfcd-4158-afce-2acdeeaf7b32,way/227236006,,,course,,,active,,,,,,,,,,,CO,,US,37.5328966,-104.7805678,2026-10-11T15:12:03Z
 955c52f7-c277-4b42-9971-5cab45e5b2e0,relation/20053491,Plum Creek Golf Club,,course,,,active,18,72,,,,,,,,Castle Rock,CO,80104,US,39.3503529,-104.8570553,2026-10-11T15:06:54Z
 96ed3fad-477c-4e0f-a747-0168a7f772e7,way/90075483,Meadows Golf Course,,course,,,active,18,72,,,+1-303-409-2250,https://www.foothillsgolf.org/golf_Meadows_Golf_Club.asp,,,6937 South Simms Street,Littleton,CO,80127,US,39.5915688,-105.129008,2026-10-11T15:06:07Z

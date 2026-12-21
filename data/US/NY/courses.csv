@@ -58,7 +58,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 13032e2f-ebca-4899-8ab5-f804487ccef8,way/134378237,Crestwood Golf Club,,course,,,active,18,72,,,+1-315-736-0478,https://crestwoodgolf.com/,,,6315 St Rt 291,Marcy,NY,13403,US,43.162233,-75.2961503,2026-11-08T17:05:46Z
 13874f64-6728-4d1a-beae-acdefa5088e7,way/90852187,Capital Hills at Albany,,course,,,active,,,,,,,,,,Albany,NY,12208,US,42.6454224,-73.8189851,2026-10-11T15:06:07Z
 149ecb1c-e550-4bac-882c-f74c993d2246,way/385782905,Laurel Links Country Club,,course,,,active,18,71,,,,https://www.laurellinkscc.com/,,,,Laurel,NY,11948,US,40.9702115,-72.5481966,2026-11-07T16:54:16Z
-14ee4f11-4551-4e88-b82d-e23c5148a1fe,,West,Winged Foot Golf Club,course,3963c765-5a7c-4246-a8b6-2629c02d60b7,,active,,,,,,,,,,Mamaroneck,NY,10543,US,40.9624586,-73.7538567,2026-12-14T01:42:32Z
+14ee4f11-4551-4e88-b82d-e23c5148a1fe,,West,Winged Foot Golf Club,course,3963c765-5a7c-4246-a8b6-2629c02d60b7,,active,,,,,,https://wfgc.org/,,,,Mamaroneck,NY,10543,US,40.9624586,-73.7538567,2026-12-20T16:41:43Z
 14f6636b-6db3-49e7-aac9-d9824735fda3,relation/19601233,Three Ponds Farm,,course,,,active,9,32,,,,,,,,Water Mill,NY,11976,US,40.9418948,-72.3298088,2026-10-11T15:12:45Z
 14ff423f-09c9-4b3d-8190-5352bc99429e,way/134221122,,,course,,,active,,,,,,,,,,,NY,,US,43.2369062,-77.9892433,2026-10-11T13:29:54Z
 1518dfc6-c412-45b4-8c7d-d1270b1d15c4,way/121854129,Van Schaick Island Country Club,,course,,,active,,,,,,,,,,Cohoes,NY,12047,US,42.7625366,-73.6909728,2026-10-11T15:11:57Z
@@ -153,7 +153,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 31242044-5d1a-490d-bd4d-e4f2202bf3d2,way/31264433,College Hill Golf Course,,course,,,active,9,34,,,+1-845-486-9112,https://www.mccanngolfcourse.com/college-hill-golf-course,,,149 North Clinton Street,Poughkeepsie,NY,12601,US,41.714428,-73.9114557,2026-10-11T15:11:49Z
 31649628-e221-485a-85f1-c9720a77df51,relation/12898242,Niagara Falls Country Club,,course,,,active,,,,,,https://www.niagarafallscc.com/,,,,Lewiston,NY,14092,US,43.1598139,-79.0335053,2026-11-05T18:46:37Z
 31b64db9-b8c2-40d5-a0d4-17a2822d5af3,way/976100973,,,course,,,active,,,,,,,,,,,NY,,US,41.2725114,-71.9821689,2026-10-11T15:12:24Z
-3290b5b5-64b8-4aca-b3a4-a9f1c7330218,way/28452574,Sebonack Golf Course,,course,,,active,,,,,,,,,,Southampton,NY,11968,US,40.908402,-72.4576518,2026-10-11T15:06:00Z
+3290b5b5-64b8-4aca-b3a4-a9f1c7330218,way/28452574,Sebonack Golf Course,,course,,,active,,,,,,https://www.sebonack.com/,,,,Southampton,NY,11968,US,40.908402,-72.4576518,2026-12-20T16:41:43Z
 32a2e4ee-be94-455a-9a46-920bd9b5e7be,way/972163679,,,course,,,active,,,,,,,,,,,NY,,US,40.8367815,-73.0004178,2026-10-11T15:12:24Z
 3308d7ef-bcd7-46a6-b6f6-b341b8bfeb23,node/2854158382,Bethpage Black,Bethpage State Park Golf Courses,course,a995350e-5cb2-4170-aae1-3390bc50b1d2,,active,,,,,,https://www.bethpagegolfcourse.com/,,,,Farmingdale,NY,11735,US,40.7486553,-73.4457528,2026-11-07T16:52:31Z
 33a9a276-7fe4-4ef4-9db9-73c8256c2800,way/136643356,Springbrook Greens State Golf Course,,course,,,active,18,72,,,+1-315-947-4000,https://www.springbrookgreensgc.com/,,,817 Old State Road,Sterling,NY,13156,US,43.3291837,-76.6840744,2026-10-11T13:29:58Z
@@ -347,7 +347,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 6a061340-c777-4067-9d5e-53394524f76b,way/1308015841,Southern Dutchess Country Club,,course,,,active,,,,,+1 845-831-1774,https://www.southerndutchesscc.com,,,1209 North Avenue,Beacon,NY,12508,US,41.5148449,-73.9769982,2026-10-11T15:12:29Z
 6a0f751b-8eb6-4543-9084-fc066cb43058,way/122888214,Hampshire Country Club,,course,,,active,,,,,,https://www.hampshireclub.com/,,,,Mamaroneck,NY,10543,US,40.9356224,-73.7395587,2026-11-09T21:28:07Z
 6a22368a-66e4-4303-a14a-af608f797fd0,way/135471871,Arrowhead Golf Course & Marina,,course,,,active,18,67,,,+1 585-684-4653,https://www.golfatarrowhead.com/,,,655 Gallup Road,Spencerport,NY,14559,US,43.2022304,-77.8832938,2026-10-11T15:11:57Z
-6a88bf30-0ef7-4b53-9910-c4be76ac2910,way/139557149,Tanner Valley Golf Course,,course,,,active,,,,,,,,,4040 Tanner Road,Syracuse,NY,13215,US,42.9395631,-76.2403034,2026-10-11T15:12:00Z
+6a88bf30-0ef7-4b53-9910-c4be76ac2910,way/139557149,Tanner Valley Golf Course,,course,,,active,,,,,,https://www.rjgrahamgolf.com/,,,4040 Tanner Road,Syracuse,NY,13215,US,42.9395631,-76.2403034,2026-12-20T19:20:44Z
 6aa0a39a-fd9f-4e41-a4d9-2d85c59e2c3b,,Yellow,Bethpage State Park Golf Courses,course,a995350e-5cb2-4170-aae1-3390bc50b1d2,,active,,,,,,https://www.bethpagegolfcourse.com/,,,,Old Bethpage,NY,11804,US,40.7463019,-73.453623,2026-12-14T01:42:46Z
 6ad261c3-84c0-4027-9ba9-4b2b827bc346,way/136015402,Town of Schroon Lake Golf Club,,course,,,active,,,,,,,,,,Schroon Lake,NY,12870,US,43.8332221,-73.776374,2026-10-11T15:11:57Z
 6ad70794-cdbf-40f6-b35d-5535996645da,way/138756629,Alapaha Golf Link & Driving Range,,course,,,active,,,,,,https://thegolfcourses.net/golfcourses/NY/185640.htm,,,,Kingston,NY,12401,US,41.9477217,-74.0162567,2026-10-11T15:12:00Z
@@ -503,7 +503,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 99a23219-c63f-4687-bcf0-02f118eca92c,way/83399984,The Rock Golf Club,,course,,,active,,,,,,,,,,Wading River,NY,11792,US,40.9556089,-72.8241007,2026-10-11T15:11:55Z
 99ae4c6f-035b-442e-83cc-9b1444ef8f92,way/136437676,Terry Hills Golf Course,,course,,,active,,,,,+1-585-343-0642,https://www.terryhills.com/,,,5122 Clinton Street Rd,Batavia,NY,14020,US,43.0005893,-78.1423253,2026-10-11T15:12:00Z
 9a86eec2-b696-4cf7-8bfd-c25d076673a2,way/308476574,Mount Kisco Country Club,,course,,,active,18,,,,+1-914-666-2116,https://www.mountkiscocc.org/,,,10 Taylor Road,Mount Kisco,NY,10549,US,41.1866923,-73.7429418,2026-10-11T15:12:12Z
-9b15e8e5-c296-4620-8397-7cc4b6d091c9,,East,Winged Foot Golf Club,course,3963c765-5a7c-4246-a8b6-2629c02d60b7,,active,,,,,,,,,,Mamaroneck,NY,10543,US,40.9624586,-73.7538567,2026-12-14T01:42:42Z
+9b15e8e5-c296-4620-8397-7cc4b6d091c9,,East,Winged Foot Golf Club,course,3963c765-5a7c-4246-a8b6-2629c02d60b7,,active,,,,,,https://wfgc.org/,,,,Mamaroneck,NY,10543,US,40.9624586,-73.7538567,2026-12-20T16:41:42Z
 9b17965d-d3ce-45d9-bcdb-e29c80755b96,way/135831175,Owasco Country Club,,course,,,active,,,,,,https://www.owascocountryclub.com/,,,,Auburn,NY,13021,US,42.9048878,-76.5311832,2026-11-10T18:43:00Z
 9b739da7-e06c-4ed9-9bfe-6ca8012f7f35,way/62789762,Burden Lake Country Club,,course,,,active,18,72,,,+1-518-674-1770,https://www.burdenlakecountryclub.com/,,,162 Totem Lodge Road,Averill Park,NY,12018,US,42.5873649,-73.5498789,2026-10-11T15:11:55Z
 9b9bc034-01b2-4862-9845-16aab6b96314,way/139453087,The Links at Hiawatha Landing,,course,,,active,18,72,,,+1-607-687-6952,https://www.hiawathalinks.com/,,,2350 Marshland Road,Apalachin,NY,13732,US,42.0936098,-76.1674165,2026-10-11T15:06:12Z
@@ -588,14 +588,14 @@ b535a9b7-399d-45b5-ba23-5942a89c2513,way/135471869,Oakwood Golf Course,,course,,
 b5c240ef-d999-4b2d-9914-4b28b70a69cc,way/136205924,Blue Heron Hills,,course,,,active,9,35,,,+1 315-986-5888,https://www.blueheronhillsgc.com/,,,1 Country Club Drive,Macedon,NY,14502,US,43.125746,-77.3245048,2026-10-11T15:06:12Z
 b5de3a20-c467-431a-be71-2db81010d818,relation/14959274,Hay Harbor Club,,course,,,active,9,34,,,+1-631-788-7323,https://www.hayharborclub.com/,,,,Fishers Island,NY,06390,US,41.2576705,-72.0140077,2026-10-11T15:12:43Z
 b5e455cc-6d4b-4fdd-a384-6a3b6a67a205,way/234192910,West Hills Country Club,,course,,,active,,,,,+1-845-341-1899,https://www.westhillscountryclub.com/,,,121 Golf Links Road,Middletown,NY,10940,US,41.4330521,-74.3722096,2026-10-11T15:12:03Z
-b5f17118-efb5-4c68-bdad-d5c60e38e3de,way/125832836,Valley View Golf Course;Valley View,,course,,,active,18,71,,,,,,,620 Memorial Parkway,Utica,NY,13501,US,43.0743966,-75.2428166,2026-10-11T15:11:57Z
+b5f17118-efb5-4c68-bdad-d5c60e38e3de,way/125832836,Valley View Golf Course,,course,,public,active,18,71,,,,,,,620 Memorial Parkway,Utica,NY,13501,US,43.0743966,-75.2428166,2026-12-20T15:17:02Z
 b5f4b091-1dcb-4052-b162-e0ad91dc7741,way/135968171,Whiteface Club & Resort Golf Course,,course,,,active,18,71,,,,https://whitefaceclubresort.com/,,,,Lake Placid,NY,12946,US,44.3070791,-74.0067797,2026-11-09T21:27:24Z
 b675275b-afad-4ff0-a583-eeecec22f5b6,way/138658788,Trump National Golf Club Hudson Valley,,course,,,active,18,72,,,+1-845-223-1600,https://www.trumpnationalhudsonvalley.com/,,,178 Stormville Road,Hopewell Junction,NY,12533,US,41.5750333,-73.7647872,2026-10-11T13:29:58Z
 b73f2da3-c382-4256-81d9-f9c31ebf8e51,way/139557147,Ironwood Golf Course,,course,,,active,18,72,,,+1-585-805-0350,https://playironwood.com/,,,1964 Folsomdale Road,Cowlesville,NY,14037,US,42.7813642,-78.4517839,2026-10-11T15:12:00Z
 b75fb2a3-aceb-4e7a-85e9-b74f0c7c5b7d,way/339272869,Cazenovia Country Club,,course,,,active,,,,,,http://www.caz-cc.com,,,3711 Number Nine Road,Cazenovia,NY,13035,US,42.9014377,-75.8427243,2026-10-11T15:12:14Z
 b7673cd2-7c42-49bd-b1a0-ba12dd09adc9,relation/19524489,Walden Oaks Country Club,,course,,,active,,,,,,,,,,Cortland,NY,13045,US,42.5722303,-76.2086904,2026-10-11T13:31:51Z
 b796e511-2d28-4f7f-9811-bc7b5aa675e3,way/135703303,En-Joie Golf Club,,course,,,active,18,72,,,+1-607-785-1661,https://enjoiegolf.com/,https://enjoiegolf.com/scorecard/,,722 West Main Street,Endicott,NY,13760,US,42.0879169,-76.0834747,2026-12-14T00:32:48Z
-b7ab2814-6c44-452b-8c6b-501e1335e620,way/134376219,Atunyote at Turning Stone,,course,,,active,18,72,,,,,,,,Vernon,NY,13476,US,43.0950949,-75.5338975,2026-10-11T13:29:54Z
+b7ab2814-6c44-452b-8c6b-501e1335e620,way/134376219,Atunyote at Turning Stone,,course,,,active,18,72,,,,https://www.turningstone.com/golf/atunyote,https://www.turningstone.com/uploads/editor_images/AtunyoteScoreCard.pdf,,,Vernon,NY,13476,US,43.0950949,-75.5338975,2026-12-20T19:28:27Z
 b7c4ba94-da8d-4921-b7fc-e81316f12a65,way/134678807,Sullivan County Golf Club,,course,,,active,9,36,,,,https://www.sullivancountygolf.com/,,,,Liberty,NY,12754,US,41.8015117,-74.7656499,2026-11-07T16:51:32Z
 b90c7247-4a59-4616-8b77-aa80ace7a957,way/556041182,Par Fore Golf Center,,course,,,active,,,,,,https://www.parforegolfcenter.com/,,,,Hopewell Junction,NY,12533,US,41.5512509,-73.7894735,2026-11-07T16:51:08Z
 b9ac85cf-4286-4953-969a-0d1c11d56fa8,way/62789897,Wolfert's Roost Country Club,,course,,,active,,,,,,https://www.wolfertsroost.com/,,,,Albany,NY,12211,US,42.6815541,-73.7469175,2026-11-06T17:58:56Z
@@ -746,7 +746,7 @@ e77fe8eb-d854-4674-9546-8696a1dc8e3e,way/1137054603,,,course,,,active,,,,,,,,,,,
 e7a87124-f721-44d2-acc3-a92b36749a69,way/122734558,Fenway Golf Club,,course,,,active,,,,,,https://www.fenwaygolfclub.com/,,,,Scarsdale,NY,10583,US,40.9988297,-73.7689114,2026-11-09T21:28:01Z
 e815adb4-1317-4814-94ba-700401cf6f9c,relation/7251351,Stonebridge Golf Links,,course,,,active,18,70,,,,,,,,Smithtown,NY,11787,US,40.8309144,-73.2162139,2026-10-11T15:12:38Z
 e81673ce-f2ff-4f24-8fd8-d67d39b64da8,way/138542265,GlenArbor Golf Club,,course,,,active,,,,,+1-914-241-0700,https://www.glenarborclub.com/,,,234 Bedford Center Road,Bedford Hills,NY,10507,US,41.2291403,-73.6770688,2026-10-11T15:12:00Z
-e88d5ba7-1dca-459d-8350-93b52acf7851,way/118135148,Saratoga National Golf Course,,course,,,active,18,72,,,,,,,,Saratoga Springs,NY,12866,US,43.0600432,-73.7441901,2026-10-11T15:11:57Z
+e88d5ba7-1dca-459d-8350-93b52acf7851,way/118135148,Saratoga National Golf Course,,course,,,active,18,72,,,,https://www.golfsaratoga.com/,https://www.golfsaratoga.com/golf-services-1,,,Saratoga Springs,NY,12866,US,43.0600432,-73.7441901,2026-12-20T19:28:27Z
 e8a63591-04dd-45a7-9b88-14c444bc927e,way/291847731,,,course,,,active,,,,,,,,,,,NY,,US,42.3026626,-74.2789185,2026-10-11T15:06:19Z
 e8ae8512-f762-4dc2-9540-c04ffa7fc45b,way/188542505,Westhampton Country Club,,course,,,active,,,,,,https://www.westhamptoncc.org/,,,,Westhampton Beach,NY,11978,US,40.811909,-72.6557284,2026-11-08T17:04:48Z
 e8d70c8c-af0a-4662-a138-b7285b3ce785,way/157332372,Fairways of Halfmoon,,course,,,active,,,,,,,,,,Mechanicville,NY,12118,US,42.9074239,-73.7104987,2026-10-11T15:12:01Z

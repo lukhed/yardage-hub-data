@@ -134,7 +134,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 5157b05a-34ee-4b36-a66f-14987c828702,way/458771188,Cross Creek Golf Club,,course,,,active,,,,,,https://crosscreekdecatur.com/,,,,Decatur,IN,46733,US,40.8407175,-84.9489851,2026-10-26T17:31:35Z
 51b5041b-0759-4541-85df-3d6a9174da22,way/1011347721,Golf Club of Indiana,,course,,,active,18,72,,,,,,,,Lebanon,IN,46052,US,39.9375505,-86.36712,2026-10-11T13:31:06Z
 544c3893-1056-460a-996e-d464607a9de4,way/306748756,,,course,,,active,,,,,,,,,,,IN,,US,40.9312357,-86.5393749,2026-10-11T15:12:12Z
-54b33404-14d9-470a-80f7-41d0075866bb,relation/12189473,Victoria National Golf Club,,course,,,active,,,,,,,,,,Newburgh,IN,47630,US,38.0011994,-87.3412601,2026-10-11T15:06:51Z
+54b33404-14d9-470a-80f7-41d0075866bb,relation/12189473,Victoria National Golf Club,,course,,,active,,,,,,https://www.dormienetwork.com/victoria-national,,,,Newburgh,IN,47630,US,38.0011994,-87.3412601,2026-12-20T16:41:36Z
 562a0f40-5b9c-4f86-a771-167403f6a00a,relation/4085222,Duck Creek Golf Course,,course,,,active,,,,,+1-219-759-5870,https://duckcreekgolfcourse.com/,,,638 North 700 West,Hobart,IN,46342,US,41.5270635,-87.206305,2026-10-11T13:31:27Z
 567fa40c-210e-4b87-be9a-f72db5536677,way/724335666,,,course,,,active,,,,,,,,,,,IN,,US,39.1033453,-87.3854561,2026-10-11T15:12:21Z
 56e964df-f407-4af5-8aa8-2d707d4537f9,way/673596639,Brookwood Golf Club,,course,,,active,18,72,,,,https://www.brookwoodgc.com/,,,,Fort Wayne,IN,46809,US,40.9947026,-85.1736868,2026-10-27T16:30:24Z

@@ -18,7 +18,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 1777e9dc-2e57-4ed4-bd22-33fd109d8d11,way/260744563,Vernonia Golf Course,,course,,,active,,,,,,https://www.vernoniagolfcourse.com/,,,,Vernonia,OR,97064,US,45.846845,-123.2401496,2026-11-18T19:26:06Z
 183a5b9e-bb13-45b0-afa4-e82af7a57f24,way/356701386,Bend Golf & Country Club,,course,,,active,,,,,,https://www.bendgolfclub.com/,,,,Bend,OR,97702,US,44.0132161,-121.3109166,2026-10-11T15:12:14Z
 19a91b24-5ebd-41da-8ad8-dd03dd57b369,way/30516571,Langdon Farms Golf Course,,course,,private,active,,,,,,https://langdonfarms.com/,,,,Aurora,OR,97002,US,45.2749003,-122.7665415,2026-11-17T19:54:41Z
-19ec133b-6e85-4da6-bfb9-db134f6a2d79,,Nicklaus,Pronghorn,course,c7283376-8db7-449d-a042-0dbb900deee9,,active,,,,,,,,,,Bend,OR,,US,44.1881,-121.181,2026-12-14T01:48:42Z
+19ec133b-6e85-4da6-bfb9-db134f6a2d79,,Nicklaus,Pronghorn,course,c7283376-8db7-449d-a042-0dbb900deee9,,active,,,,,,https://pronghorn.club/golf/jack-nicklaus-signature-course/,,,,Bend,OR,,US,44.1881,-121.181,2026-12-20T16:41:44Z
 1baf8d79-97d3-4e32-bb32-b8b9773dfc19,relation/11095178,Eastmoreland Golf Course,,course,,,active,18,72,,,,https://www.portland.gov/parks/eastmoreland-golf-course,,,,Portland,OR,97202,US,45.4728535,-122.6352346,2026-10-11T15:12:38Z
 1c513dcd-7c6a-45da-8f48-e63f4e2a1c8e,way/1056725973,,,course,,,active,,,,,,,,,,,OR,,US,44.0780327,-121.3103414,2026-10-11T15:12:24Z
 1d9790cc-8b82-4f98-a549-111d759c95af,way/216857843,Shadow HIlls Country Club,,course,,,active,18,,,,+1 541 998 2365,https://www.shadowhillscc.org/weddings.html,,,92512 Shadow Hills Country Club Drive,Junction City,OR,97448,US,44.1728973,-123.1806165,2026-10-11T15:12:03Z
@@ -35,7 +35,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 2d836062-b42e-4786-939c-896b10c792c5,way/285375235,Astoria Golf & Country Club,,course,,,active,,,,,,https://www.astoriagolf.com/,,,,Warrenton,OR,97146,US,46.1050044,-123.925436,2026-11-17T19:52:59Z
 2d8ce65a-dc8a-4a2c-8948-1534bbfdc767,way/193282296,Reames Golf and Country Club,,course,,,active,,,,,,,,,,Klamath Falls,OR,97601,US,42.1866253,-121.7954958,2026-10-11T15:12:01Z
 307605bd-f5a0-4259-8515-6da13801a377,way/492879856,Amaze Zing Golf,,course,,,active,,,,,,https://www.amazezing.com/,,,,Myrtle Point,OR,97458,US,43.0542632,-124.1311106,2026-11-18T19:26:24Z
-30f321a0-e4a0-4ece-b086-2836c4cb837c,way/362513476,Bandon Trails,Bandon Dunes Golf Resort,course,5f51dbde-fb4b-490a-be7f-4f525821eada,,active,,,,,,,,,,Bandon,OR,97411,US,43.178152,-124.3855727,2026-10-11T15:12:14Z
+30f321a0-e4a0-4ece-b086-2836c4cb837c,way/362513476,Bandon Trails,Bandon Dunes Golf Resort,course,5f51dbde-fb4b-490a-be7f-4f525821eada,,active,,,,,,https://bandondunesgolf.com/golf/golf-courses/bandon-trails-golf-course/,,,,Bandon,OR,97411,US,43.178152,-124.3855727,2026-12-20T16:41:44Z
 325f4241-6a5b-4909-a54e-84c3dbb21303,way/892462106,Sunset Bay Golf Course,,course,,,active,,,,,,https://www.sunsetbaygolf.net/,,,,Coos Bay,OR,97420,US,43.3225434,-124.3671567,2026-11-19T19:29:17Z
 353fb776-d696-4413-8656-5676b3596969,way/635013286,Elkhorn Valley Golf Course,,course,,,active,18,71,,,,https://www.elkhorngolf.com/,,,32295 North Fork Road,Lyons,OR,97358,US,44.8028614,-122.4180633,2026-11-18T19:27:13Z
 3590d262-adaa-48e5-af87-d5293a3b2ff6,way/1203860829,Ocean Dunes Golf Links,,course,,,active,,,,,,,,,,Florence,OR,97439,US,43.9916529,-124.0866285,2026-10-11T15:12:27Z
@@ -99,7 +99,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 7b3de776-724a-47eb-ae64-66e8976bc1e6,relation/21058472,Heron Lakes Great Blue,Heron Lakes Golf Club,course,cd4c13ca-a393-4c51-9313-72c378a6840c,,active,,,,,,https://portlandparksgolf.com/heron-lakes-course-info/,,,3500 North Victory Boulevard,Portland,OR,97217,US,45.6010601,-122.7026876,2026-10-11T15:06:54Z
 7c6fa5a2-7be1-40ca-95ff-478ac87f3406,way/320236405,The Greens at Redmond,,course,,,active,,,,,,,,,,Redmond,OR,97756,US,44.239634,-121.2023705,2026-10-11T15:06:24Z
 7ccfae20-7a58-458a-be5d-2b2e85daf595,way/199007238,Christmas Valley Golf Course,,course,,,active,9,,,,,,,,,Christmas Valley,OR,97641,US,43.244124,-120.6885736,2026-10-11T15:12:03Z
-7dc5d637-5a8e-4756-b669-b9d0accc4491,relation/14236725,Crosswater Golf Course,,course,,,active,18,72,,,,,,,,Bend,OR,97707,US,43.8521643,-121.4487041,2026-10-11T15:12:41Z
+7dc5d637-5a8e-4756-b669-b9d0accc4491,relation/14236725,Crosswater Golf Course,,course,,,active,18,72,,,,https://crosswater.com/,,,,Bend,OR,97707,US,43.8521643,-121.4487041,2026-12-20T16:41:44Z
 80e47e88-3ea2-4039-afbd-ba62d0d43a55,way/780645556,Tetherow Golf Club,,course,,,active,,,,,,,,,,Bend,OR,97702,US,44.0322394,-121.360172,2026-10-11T15:12:21Z
 8145b620-4b07-47bd-afcc-fc1cf005db8a,way/153474835,Meriwether National Golf Course,,course,,private,active,18,72,,,,https://meriwethergolf.com/,,,,Hillsboro,OR,97123,US,45.482577,-122.9453082,2026-11-18T19:24:01Z
 819deb27-2933-4327-99d9-2c55969217be,relation/14044578,Bayou Golf Club,,course,,,active,,,,,+1-503-472-4651,https://www.bayougolfcourse.com/,,,9301 Southwest Bayou Drive,McMinnville,OR,97128,US,45.1704023,-123.2140998,2026-10-11T15:12:41Z
@@ -139,7 +139,7 @@ adc4b37d-7523-4502-9eb2-e5a9610309e3,relation/7948882,Widgi Creek Golf Course,,c
 ae2e41b7-18f8-4b9b-93ce-2e25a796e32c,way/469780293,La Grande Country Club,,course,,,active,,,,,,https://www.lagrandecountryclub.com/,,,,La Grande,OR,97850,US,45.3338159,-118.0427572,2026-11-18T19:23:05Z
 aec868da-daf1-4fe8-84ff-9eb3f821e8f9,relation/6428385,Woodburn Golf Course,,course,,,active,,,,,,,,,,Woodburn,OR,97071,US,45.1521122,-122.87148,2026-10-11T15:12:36Z
 b1df9718-7a2d-47ef-badd-db71232a21ef,way/202624709,Meadow Lakes Golf Course,,course,,,active,18,,,,,https://www.meadowlakesgc.com/,,,,Prineville,OR,97754,US,44.2966215,-120.8551674,2026-10-11T15:12:03Z
-b2dbf96d-d976-42f5-8d58-8a4d8718cd8d,way/202037434,Hidden Valley Golf Course,,course,,,active,,,,,+1 541 942 3046,,,,765 North River Road,Cottage Grove,OR,97424,US,43.805616,-123.0632757,2026-10-11T13:30:07Z
+b2dbf96d-d976-42f5-8d58-8a4d8718cd8d,way/202037434,Hidden Valley Golf Course,,course,,,active,,,,,+1 541 942 3046,https://www.golfcottagegrove.com/,,,765 North River Road,Cottage Grove,OR,97424,US,43.805616,-123.0632757,2026-12-20T19:24:25Z
 b357c87d-2014-4294-b177-ddad2ae94357,way/296591782,Springwater Golf Course,,course,,,active,,,,,+1 503 630 4586,http://www.springwatergolfcourse.com/,,,25230 South Wallens Road,Estacada,OR,97023,US,45.2480028,-122.3489484,2026-10-11T15:12:10Z
 b4dd0109-d8e0-48ea-8e13-fda0bf016154,way/842299502,Aspen Lakes Golf Course,,course,,,active,18,72,,,,https://www.aspenlakes.com/,,,,Sisters,OR,97759,US,44.2990468,-121.483149,2026-11-17T19:48:52Z
 b55f585f-9a07-4d8a-9c64-b7a22363ae25,way/331422337,Corvallis Country Club,,course,,,active,,,,,,https://www.corvallisclub.com/,,,1850 Southwest Whiteside Drive,Corvallis,OR,97333,US,44.5429348,-123.2953705,2026-11-18T19:27:01Z
@@ -163,7 +163,7 @@ c4aac9a6-cdcd-47e4-afc2-14e86728d66f,way/1449939178,,,course,,,active,,,,,,,,,,,
 c4d83aae-dae8-4a7b-bc52-3c9dd1a13dad,way/820248052,Lewis & Clark Golf Course,,course,,,active,,,,,,,,,,Astoria,OR,97103,US,46.1490557,-123.8362081,2026-10-11T15:06:35Z
 c5bee7c4-5045-41e6-bd4b-86c3476ed1f6,way/157133759,Claremont Greens,,course,,private,active,,,,,,https://www.claremontgolfclub.com/,,,,Portland,OR,97229,US,45.5474075,-122.8334957,2026-11-18T19:23:39Z
 c5ef2bdf-b028-45b3-923c-16ebbc08d4e3,,Fazio,Pronghorn,course,c7283376-8db7-449d-a042-0dbb900deee9,,active,,,,,,,,,,Bend,OR,,US,44.1881,-121.181,2026-12-14T01:48:43Z
-c6bebceb-2543-435c-875c-24b72901392a,way/823626858,Sheep Ranch,Bandon Dunes Golf Resort,course,5f51dbde-fb4b-490a-be7f-4f525821eada,,active,18,72,,,,,,,,Bandon,OR,97411,US,43.2176472,-124.3905041,2026-12-14T00:34:38Z
+c6bebceb-2543-435c-875c-24b72901392a,way/823626858,Sheep Ranch,Bandon Dunes Golf Resort,course,5f51dbde-fb4b-490a-be7f-4f525821eada,,active,18,72,,,,https://bandondunesgolf.com/golf/golf-courses/sheep-ranch-golf-course/,,,,Bandon,OR,97411,US,43.2176472,-124.3905041,2026-12-20T16:41:45Z
 c7078592-e4e2-4813-914c-3573637f9a4f,way/463497105,Crestview Golf Club,,course,,,active,,,,,+1-541-563-3020,https://www.crestviewgolfclub.com/,,,1680 South Crestline Drive,Waldport,OR,97394,US,44.4114477,-124.0675726,2026-10-11T13:30:48Z
 c7283376-8db7-449d-a042-0dbb900deee9,,Pronghorn,,facility,,,active,,,,,,,,,,Bend,OR,,US,44.1881,-121.181,2026-12-14T01:44:52Z
 c7e499a1-ce83-4157-b037-d65f962217fb,way/428675780,Wildwood Golf Course,,course,,,active,18,72,,,,https://wildwoodgolf.com/,,,,Portland,OR,97231,US,45.6780734,-122.8789688,2026-11-18T19:26:18Z
@@ -180,11 +180,11 @@ d0ea0e12-d07d-4dc9-969c-f25e2bdc5eb9,way/270761370,The Dalles Country Club,,cour
 d469731b-301e-4919-8057-86440c942898,way/904342362,Silvies Ranch,,course,,,active,18,71,,,,,,,,Seneca,OR,97873,US,44.0590784,-118.9849473,2026-10-11T15:12:23Z
 d6a9bec3-eea6-4a24-a21b-e9c8eaf4328b,way/331173622,Tokatee Golf Club,,course,,,active,18,72,,,+1-541-822-3220;+1 800 452 6376,https://tokatee.com/,,,54947 McKenzie Highway,Blue River,OR,97413,US,44.1802802,-122.2101553,2026-10-11T13:30:33Z
 d9dd580f-d4c9-4f6a-8091-c3e171b7d5d3,way/142411196,Persimmon Country Club,,course,,private,active,18,72,,,,https://www.persimmoncountryclub.com/,,,,Gresham,OR,97080,US,45.465813,-122.4221328,2026-11-18T19:24:21Z
-de851a77-7ec6-438b-92af-869591802d5c,way/674855473,Bandon Preserve,Bandon Dunes Golf Resort,course,5f51dbde-fb4b-490a-be7f-4f525821eada,,active,,,,,,,,,57744 Round Lake Drive,Bandon,OR,97411,US,43.183966,-124.3945939,2026-10-11T15:12:20Z
+de851a77-7ec6-438b-92af-869591802d5c,way/674855473,Bandon Preserve,Bandon Dunes Golf Resort,course,5f51dbde-fb4b-490a-be7f-4f525821eada,,active,,,,,,https://bandondunesgolf.com/golf/golf-courses/bandon-preserve-golf-course/,,,57744 Round Lake Drive,Bandon,OR,97411,US,43.183966,-124.3945939,2026-12-20T16:41:55Z
 e11727d3-8115-4641-8cec-1d3d45dd4bd4,way/1049137675,Salishan Golf Links,,course,,,active,,,,,,,,,7755 N Highway 101,Gleneden Beach,OR,97388,US,44.8868631,-124.027337,2026-10-11T15:12:24Z
 e360d52e-f852-434b-ba7d-5e56e15e1491,node/13382410268,Fore Seasons Golf,,course,,,active,,,,,,https://foreseasonsgolfeugene.com/,,,1069 Valley River Way,Eugene,OR,97401,US,44.069027,-123.102109,2026-11-18T19:27:22Z
 e3beef00-f4c3-41c8-8974-ab5609266a42,way/424977162,Shield Crest Golf Course,,course,,,active,18,72,,,,https://www.shieldcrestgc.com/,,,,Klamath Falls,OR,97603,US,42.1941537,-121.6708003,2026-11-19T19:29:02Z
-e5e317bf-e842-4221-898c-fbc5dc23e971,way/96457214,Waverly Country Club,,course,,private,active,,,,,,,,,,Portland,OR,97222,US,45.4520074,-122.6528334,2026-10-11T15:11:55Z
+e5e317bf-e842-4221-898c-fbc5dc23e971,way/96457214,Waverly Country Club,,course,,private,active,,,,,,https://www.waverley.cc/golf,,,,Portland,OR,97222,US,45.4520074,-122.6528334,2026-12-20T16:41:46Z
 e6f2bc88-a488-475d-87b3-dc19c93b2305,way/431590846,The Pub Courses at Edgefield,,par3,,,active,,,,,,,,,,Troutdale,OR,97060,US,45.5349519,-122.4085052,2026-10-11T15:06:28Z
 ea142b8d-f248-4caf-85d5-3e0a9e3129da,way/415831919,Pendleton Country Club,,course,,,active,,,,,,,,,,Pendleton,OR,97801,US,45.5651331,-118.7967726,2026-10-11T15:12:15Z
 eab8d2a1-18f8-4b52-93f0-b1caef5652f1,way/670785945,Coos Golf Club,,course,,,active,18,72,,,,https://coosgolfclub.com/,,,93884 Coos-Sumner Lane,Coos Bay,OR,97420,US,43.2911971,-124.1992338,2026-11-18T19:26:58Z

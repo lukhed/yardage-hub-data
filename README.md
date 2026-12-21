@@ -40,7 +40,7 @@ If it's about your key, send only its first few characters, never the whole key.
 
 ## How complete is the data
 
-Of **16,396 golf courses** in the 2026-12-15 snapshot, **61%** have a website, **38%** have their holes and pars, and **8%** have a scorecard. Every measure, by state and region, and how it's grown: the [coverage dashboard](https://lukeheide.com/sports/yardage-hub/coverage).
+Of **16,405 golf courses** in the 2026-12-21 snapshot, **62%** have a website, **38%** have their holes and pars, and **9%** have a scorecard. Every measure, by state and region, and how it's grown: the [coverage dashboard](https://lukeheide.com/sports/yardage-hub/coverage).
 
 ## Download
 

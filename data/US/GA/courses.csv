@@ -78,7 +78,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 2c63bf67-6629-44d1-b74d-40f0ced647b0,relation/16107007,Chestatee Golf Course,,course,,,active,,,,,,,,,,Dawsonville,GA,30534,US,34.4033311,-83.9874104,2026-10-11T13:31:48Z
 2caab9cb-e2ba-456d-bb11-7e4dfb7ef082,way/469255104,,,course,,,active,,,,,,,,,,,GA,,US,34.4018102,-83.9853058,2026-10-11T15:12:17Z
 2cf3b7a1-adeb-42b7-981f-da365de2f087,way/1020409158,,,course,,,active,,,,,,,,,,,GA,,US,31.4903917,-82.8564495,2026-10-11T13:31:06Z
-2d1d6f4b-4ed4-4e47-aa78-30e8d42ca27a,way/776584699,Great Waters,,course,,,active,18,72,,,,,,,,Eatonton,GA,31024,US,33.3930212,-83.2333854,2026-10-11T13:30:58Z
+2d1d6f4b-4ed4-4e47-aa78-30e8d42ca27a,way/776584699,Great Waters,,course,,,active,18,72,,,,https://www.reynoldslakeoconee.com/life/golf/great-waters,https://s3.us-east-2.amazonaws.com/reynoldsdotcomassets/resources/golf-course/Great-Waters-At-Reynolds-Lake-Oconee_Scorecard.pdf,,,Eatonton,GA,31024,US,33.3930212,-83.2333854,2026-12-20T19:28:10Z
 2e4a2ebd-0347-414f-8d43-34fde19a7495,relation/13105358,,,course,,,active,,,,,+1-770-810-3175,https://www.clubcorp.com/clubs/the-manor-golf-country-club/golf/golf-course/,,,15951 Manor Club Drive,Alpharetta,GA,30004,US,34.1714589,-84.2628838,2026-10-11T13:31:42Z
 2e98dbbb-aac1-49cf-a50b-808508ded3a0,way/1445435039,Wymberly Community Golf Course,,course,,private,active,,,,,,,,,,Augusta,GA,30907,US,33.5065382,-82.1506939,2026-10-11T15:12:29Z
 2f48f9ef-6101-436a-9755-1cbcd49d982a,way/856409114,Town and Country Club,,course,,,active,,,,,,,,,,Blakely,GA,39823,US,31.3536592,-84.9260827,2026-10-11T15:12:23Z
@@ -277,7 +277,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 9c41f1b2-fe34-4fcc-8f6b-2c5128897505,,Plantation,Sea Island Golf Club,course,6f2a2810-91d0-46a5-b8fc-edde2ddd0f4d,,active,,,,,,https://www.seaisland.com/,,,,St. Simons Island,GA,,US,31.157,-81.400083,2026-12-14T02:27:55Z
 9c65b4d9-a02d-41ab-bc25-dee34b6b18e0,way/31468114,The Club at Savannah Harbor,,course,,,active,18,72,,,,,,,,Savannah,GA,31421,US,32.0909736,-81.0808009,2026-10-11T15:11:49Z
 9cadffbd-f9bc-448d-988d-3a0b5b24f969,way/469521523,Turkey Creek Golf Course,,course,,,active,,,,,,,,,,Fitzgerald,GA,31750,US,31.6877522,-83.2383417,2026-10-11T15:12:17Z
-9d6806aa-6e6d-4c65-8a84-d12ff27bf8ca,relation/16311883,Champion's Retreat,,course,,,active,,,,,+1-706-854-6960,https://championsretreat.net/,,,37 Champions Parkway,Evans,GA,30809,US,33.5967398,-82.1642751,2026-10-23T15:51:07Z
+9d6806aa-6e6d-4c65-8a84-d12ff27bf8ca,relation/16311883,Champions Retreat Golf Club,,course,,,active,,,,,+1-706-854-6960,https://championsretreat.net/,,,37 Champions Parkway,Evans,GA,30809,US,33.5967398,-82.1642751,2026-12-20T15:18:34Z
 9d99e108-8802-4256-a113-26fa63f030cc,way/34773064,,,course,,,active,,,,,,,,,,,GA,,US,34.1825416,-84.0351697,2026-10-11T13:29:39Z
 9dae73aa-0efc-4336-b1ef-d3099bbb9444,way/1444031357,Jennings Mill,,course,,,active,18,72,,,,https://jenningsmillclub.com/,,,,Watkinsville,GA,30677,US,33.9282046,-83.4745581,2026-10-24T14:28:19Z
 9e8ba0e9-a564-41f8-934b-b4b7915d0f1e,,Highlands,Atlanta Athletic Club,course,6397fbc4-2471-4c74-933a-631f089a4466,private,active,,,,,+1-770-448-2166,https://www.atlantaathleticclub.org/,,,1930 Bobby Jones Drive,Johns Creek,GA,30097,US,34.0015016,-84.1889109,2026-12-14T01:42:53Z
@@ -435,4 +435,4 @@ fc693300-0b48-476c-82c9-09e5bd8861b9,relation/143001,Ansley Golf Club,,course,,,
 fd5d6b4e-5ad5-45c6-9ff8-0dad8fde24df,way/1094647191,,,course,,,active,,,,,,,,,,,GA,,US,34.4820115,-84.3577792,2026-10-11T15:12:24Z
 fd7b878b-debe-486d-a2c8-e76feed52683,way/713621808,,,course,,,active,,,,,,,,,,,GA,,US,31.5877982,-83.5665518,2026-10-11T15:12:21Z
 fdb5a06f-6ed5-43ce-9b84-1e13b6b9e70b,way/1526904913,The National,,course,,,active,,,,,,,,,,Greensboro,GA,30642,US,33.4250323,-83.2096331,2026-10-11T15:06:40Z
-fdccb341-36ba-4fba-871a-a252bdfa4390,way/1526996399,Cuscowilla,,course,,,active,18,70,,,,,,,,Eatonton,GA,31024,US,33.4122392,-83.2545502,2026-10-11T15:12:29Z
+fdccb341-36ba-4fba-871a-a252bdfa4390,way/1526996399,Cuscowilla,,course,,,active,18,70,,,,https://www.cuscowilla.com/golf,,,,Eatonton,GA,31024,US,33.4122392,-83.2545502,2026-12-20T16:41:33Z

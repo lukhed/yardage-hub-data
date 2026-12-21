@@ -533,7 +533,8 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 3ec48dfc-65af-4476-989f-7ab01bf6d87e,way/1232597386,,,course,,,active,,,,,,,,,,,FL,,US,26.8597371,-82.2928398,2026-10-11T13:31:12Z
 3ec8e585-1a3c-43a6-b7e2-cb867836e17b,way/301713060,Redland Golf & Country Club,,course,,,active,18,71,,,+1 305-247-8503,https://www.redlandgolf.com/,,,24451 SW 177th Ave,Homestead,FL,33031,US,25.5413431,-80.4739282,2026-10-11T15:12:12Z
 3ee388fb-383b-40d0-80f9-9697b492e1c2,relation/396743,Hidden Lake Park,,course,,,active,,,,,,,,,,Boca Raton,FL,33487,US,26.4186775,-80.0830461,2026-10-11T15:12:30Z
-3f576596-776b-4f8e-91e7-635278517aba,way/678136658,King and Bear Golf Course,,course,,,active,18,72,,,,,,,,Saint Augustine,FL,32092,US,29.9622181,-81.5188268,2026-10-11T13:30:54Z
+3f509233-f604-40e2-8731-c237c9bcb7f0,,Streamsong Resort,,facility,,,active,,,,,,https://www.streamsongresort.com/,,,,Bowling Green,FL,33834,US,27.6800785,-81.9381554,2026-12-20T19:32:18Z
+3f576596-776b-4f8e-91e7-635278517aba,way/678136658,King and Bear Golf Course,,course,,,active,18,72,,,,https://www.golfwgv.com/golf/king-bear,https://www.golfwgv.com/golf/king-bear/king-bear-scorecard,,,Saint Augustine,FL,32092,US,29.9622181,-81.5188268,2026-12-20T19:28:09Z
 3f5e593e-7858-4a51-a095-294e7a90fdfe,way/813272550,Practice Disc Golf Course,,disc,,,active,,,,,,,,,,,FL,,US,30.4853224,-86.1592052,2026-10-11T15:12:21Z
 3f836d0c-ab88-4494-b785-7a5aa6f55aa9,relation/7390855,Hollybrook Golf and Tennis Club,,course,,,active,18,72,,,+1-954-431-0600,http://www.hollybrook.com/,,,900 Hollybrook Drive,Pembroke Pines,FL,33025,US,25.9976793,-80.2684776,2026-10-11T15:06:49Z
 3f88630b-76cf-428d-a748-98bc486ef203,relation/2537899,,,course,,,active,,,,,,,,,,,FL,,US,30.3809244,-86.3682188,2026-10-11T13:31:22Z
@@ -897,7 +898,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 6b36d727-fbcd-4818-90e6-cfd70eef09e5,way/1300652839,,,course,,,active,,,,,,,,,,,FL,,US,28.2100849,-82.4230619,2026-10-11T13:31:14Z
 6b37e95e-14ff-44d3-959a-df16d6977451,relation/16938040,,,course,,,active,,,,,,,,,,,FL,,US,27.681586,-82.4521133,2026-10-11T15:06:53Z
 6b526987-6cd0-42e2-8ed1-ff63e4db3050,relation/16903496,,,course,,,active,,,,,,,,,,,FL,,US,27.4046907,-82.4714667,2026-10-11T15:12:43Z
-6b56d8bd-7626-4c77-92fe-2b30cba88930,,Champion,PGA National Resort,course,a3ebe13a-7a1b-47ab-b853-43188d080b22,,active,,,,,,,,,,Palm Beach Gardens,FL,33418,US,26.8249066,-80.1483678,2026-12-14T01:43:08Z
+6b56d8bd-7626-4c77-92fe-2b30cba88930,,Champion,PGA National Resort,course,a3ebe13a-7a1b-47ab-b853-43188d080b22,,active,,,,,,https://www.pgaresort.com/golf/courses/champion,,,,Palm Beach Gardens,FL,33418,US,26.8249066,-80.1483678,2026-12-20T16:41:32Z
 6b771ff4-44a3-44fb-9313-3f49a2759d57,way/1234055864,,,course,,,active,,,,,,,,,,,FL,,US,26.4849463,-82.1723467,2026-10-11T15:12:28Z
 6ba11c8d-d73c-44b8-a687-779c9cc57ba1,relation/4039278,Kissimmee Oaks Golf Club,,course,,,active,,,,,,http://www.kissimmeeoaksgolf.com/,,,1500 The Oaks Boulevard,Kissimmee,FL,34746,US,28.256416,-81.4259085,2026-10-11T15:06:45Z
 6bf7e374-5cc2-40f7-9015-6eb3926485b7,way/1178683820,,,course,,,active,,,,,,,,,,,FL,,US,27.6347536,-81.5031922,2026-10-11T15:12:27Z
@@ -1528,7 +1529,7 @@ be3e35d3-9499-4c72-81d1-9516d58c6a64,way/32076818,USF The Claw Golf Course,,cour
 be4e495f-8184-4044-ad1c-99dd7ef5569d,way/975503263,,,course,,,active,,,,,,,,,,,FL,,US,28.9273327,-81.8525135,2026-10-11T15:12:24Z
 be669014-dce4-4f53-a266-d3105820e6a7,way/1189055235,,,course,,,active,,,,,,,,,,,FL,,US,29.2788545,-82.1168375,2026-10-11T15:12:27Z
 beb25ab6-d7b7-43f2-a0e2-6be7b6efadce,relation/5452030,Bonita Bay East,,course,,private,active,,,,,+1-239-949-5061,http://www.bonitabayclub.ne,,,,Naples,FL,34120,US,26.2847992,-81.6456809,2026-10-11T15:12:36Z
-bed1780f-6f1e-44de-8cae-b49ca2d8de36,way/1351613366,Streamsong Resort - Black Course,,course,,,active,18,73,,,,https://www.streamsongresort.com/,,,,Bowling Green,FL,33834,US,27.6676491,-81.9294259,2026-10-23T15:48:09Z
+bed1780f-6f1e-44de-8cae-b49ca2d8de36,way/1351613366,Streamsong Black,Streamsong Resort,course,3f509233-f604-40e2-8731-c237c9bcb7f0,,active,18,73,,,,https://www.streamsongresort.com/,,,,Bowling Green,FL,33834,US,27.6676491,-81.9294259,2026-12-20T19:43:05Z
 bf105c59-44bb-401c-baac-205da85e791a,relation/3390860,Palmer Legends Country Club (The Villages),,course,,,active,,,,,+1-352-753-5300,https://golfthevillages.com/,,,1645 Palmer Way,The Villages,FL,32162,US,28.917465,-81.9925018,2026-10-11T15:12:33Z
 bf41af86-5367-45fd-bd40-c1b125afbddc,relation/3390889,Hacienda Hills Golf & Country Club,,course,,,active,,,,,+1-352-753-5155,https://golfthevillages.com/,,,1195 Morse Boulevard,The Villages,FL,32162,US,28.9432877,-81.9629589,2026-10-11T15:12:33Z
 bf537298-c3fe-494c-bb5d-1c32623891ec,relation/2747073,,,course,,,active,,,,,,,,,,,FL,,US,28.3437995,-82.6818384,2026-10-11T15:06:43Z
@@ -1718,7 +1719,7 @@ d58673db-b9dc-4a10-9bfe-8c6be1cf28cd,relation/4013135,Cypress Head Golf Club,,co
 d587c1aa-044a-47aa-8d70-dde6649f338c,relation/4012075,Lakes of Lady Lake Golf Course,,course,,,active,,,,,+1-352-750-4414,https://www.lakesgc.com/,,,,Lady Lake,FL,32159,US,28.9497752,-81.9330324,2026-10-22T11:34:29Z
 d59e547d-077a-4c6c-bd9c-f2f8a7f22fd9,relation/4012050,Lake Diamond Golf and Country Club,,course,,,active,18,73,,,+1 352-687-1000,https://www.lakediamondgolfcountryclub.com/,,,16 Golf View Drive,Ocala,FL,34472,US,29.1294232,-82.0139785,2026-10-11T15:12:35Z
 d603d70c-3311-488e-a31d-f4fd7915d8bb,way/415390662,,,course,,,active,,,,,,,,,,,FL,,US,27.3323689,-80.4288514,2026-10-11T15:12:15Z
-d62c582f-482c-4fe4-9ec3-0b15bc983a9b,way/1351613365,Streamsong Resort - Red and Blue Courses,,course,,,active,,,,,,https://www.streamsongresort.com/,,,,Bowling Green,FL,33834,US,27.6800785,-81.9381554,2026-10-23T15:48:12Z
+d62c582f-482c-4fe4-9ec3-0b15bc983a9b,way/1351613365,Streamsong Red,Streamsong Resort,course,3f509233-f604-40e2-8731-c237c9bcb7f0,,active,18,72,,,,https://www.streamsongresort.com/,https://www.streamsongresort.com/golf/streamsong-red/,,,Bowling Green,FL,33834,US,27.6800785,-81.9381554,2026-12-20T19:40:54Z
 d66c2817-2af2-4cf2-ad6c-9e1dbdce8d44,way/1433780824,Grand Reserve Golf Course,,course,,,active,18,71,,,,,,,,Bunnell,FL,32110,US,29.4872529,-81.2560405,2026-10-11T15:12:29Z
 d6816dbc-2f64-4bdc-966e-2a71ca5fa582,way/1233381931,,,course,,,active,,,,,,,,,,,FL,,US,27.1591289,-80.2087485,2026-10-11T13:31:12Z
 d68f29ea-0a20-43d1-93ae-ee3b70e0e7bf,way/1178683804,,,course,,,active,,,,,,,,,,,FL,,US,27.541505,-81.4298195,2026-10-11T15:12:27Z

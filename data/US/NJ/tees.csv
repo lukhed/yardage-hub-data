@@ -82,6 +82,11 @@ c4e2ef30-e59e-40f4-bcd1-097cc06534b9,black,Black,black,6673
 c4e2ef30-e59e-40f4-bcd1-097cc06534b9,blue,Blue,blue,6334
 c4e2ef30-e59e-40f4-bcd1-097cc06534b9,red,Red,red,4785
 c4e2ef30-e59e-40f4-bcd1-097cc06534b9,white,White,white,5883
+d836ac7d-0a85-4aa2-a4f2-39d1a15c2124,blue,Blue,blue,6470
+d836ac7d-0a85-4aa2-a4f2-39d1a15c2124,gold,Gold,gold,6872
+d836ac7d-0a85-4aa2-a4f2-39d1a15c2124,green,Green,green,5608
+d836ac7d-0a85-4aa2-a4f2-39d1a15c2124,red,Red,red,5045
+d836ac7d-0a85-4aa2-a4f2-39d1a15c2124,white,White,white,6140
 da1d8052-25ba-43e1-a661-125571c27817,blue,Blue,blue,6765
 da1d8052-25ba-43e1-a661-125571c27817,gold,Gold,gold,6075
 da1d8052-25ba-43e1-a661-125571c27817,red,Red,red,5532
@@ -102,3 +107,8 @@ ee473e33-485d-416b-9628-bdf359239b5e,white,White,white,5045
 ef48a4f7-8857-4fe5-b8a7-49d963168454,back,Back,blue,5833
 ef48a4f7-8857-4fe5-b8a7-49d963168454,forward,Forward,gold,4839
 ef48a4f7-8857-4fe5-b8a7-49d963168454,middle,Middle,white,5721
+ef61cd0a-dc88-4fa9-b605-c58cd8f0b1b0,blue,Blue,blue,6366
+ef61cd0a-dc88-4fa9-b605-c58cd8f0b1b0,blue-white,Blue/White,,6120
+ef61cd0a-dc88-4fa9-b605-c58cd8f0b1b0,gold,Gold,gold,5017
+ef61cd0a-dc88-4fa9-b605-c58cd8f0b1b0,white,White,white,6011
+ef61cd0a-dc88-4fa9-b605-c58cd8f0b1b0,white-gold,White/Gold,,5306

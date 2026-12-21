@@ -33,7 +33,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 230d2ff9-b60a-41a3-b8e6-d22b93484fc1,relation/6713938,Stoneridge Country Club,,course,,,active,,,,,+1-620-792-4303,http://www.stoneridgegbks.com/,,,1438 24th Street,Great Bend,KS,67530,US,38.380378,-98.760064,2026-10-11T15:06:49Z
 23f1006f-aa8e-4588-b316-9c7d7a4dfa0b,way/369090877,,,course,,,active,,,,,,,,,,,KS,,US,39.1159402,-97.693983,2026-10-11T15:12:14Z
 24fafcbf-f97e-457a-ac4d-f31688e7c413,way/679924381,Berkshire Country Club,,course,,,active,,,,,,https://www.berkshirecountryclub.org/,,,,Topeka,KS,66610,US,38.9895712,-95.7257313,2026-10-28T03:28:45Z
-251ab77a-569f-4323-b4d0-946421f9a537,way/203435047,Arkansas City Country Club,,course,,,active,,,,,,,,,,Arkansas City,KS,67005,US,37.0741855,-97.0090776,2026-10-11T15:12:03Z
+251ab77a-569f-4323-b4d0-946421f9a537,way/203435047,Arkansas City Country Club,,course,,,active,,,,,,https://arkcitygolf.com/,,,,Arkansas City,KS,67005,US,37.0741855,-97.0090776,2026-12-20T16:41:37Z
 2637f4f2-53ea-4ff1-8e82-93138956f1a9,way/169742127,Salina Country Club,,course,,,active,,,,,,https://salinacountryclub.com/,,,,Salina,KS,67401,US,38.8452792,-97.5720826,2026-10-27T16:35:33Z
 27778dd1-1e48-4c4a-923d-0ca270d94277,way/315833537,Indian Hills Country Club,,course,,,active,18,,,,+1 913-362-6200,https://www.ihcckc.com/,,,6847 Tomahawk Road,Mission Hills,KS,66208,US,39.0029916,-94.6230982,2026-10-11T15:12:12Z
 2863705a-0dbf-4cb0-a37f-6187310e49bd,way/588515848,,,course,,,active,,,,,,,,,,,KS,,US,37.2729834,-98.5523308,2026-10-11T15:12:20Z

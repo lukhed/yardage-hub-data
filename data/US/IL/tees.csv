@@ -195,6 +195,13 @@ course_id,tee_key,name,color,total_yardage
 7b3fc57d-3bc6-494d-8587-322c757dd226,red-tees,Red Tees,red,5422
 7b3fc57d-3bc6-494d-8587-322c757dd226,white-tees,White Tees,white,6318
 7b3fc57d-3bc6-494d-8587-322c757dd226,yellow-tees,Yellow Tees,yellow,5719
+7cb89ccc-14d2-4b94-a710-ac42e9e89e67,blue,Blue,blue,6620
+7cb89ccc-14d2-4b94-a710-ac42e9e89e67,blue-gold,Blue/Gold,,6907
+7cb89ccc-14d2-4b94-a710-ac42e9e89e67,gold,Gold,gold,7170
+7cb89ccc-14d2-4b94-a710-ac42e9e89e67,red,Red,red,5324
+7cb89ccc-14d2-4b94-a710-ac42e9e89e67,red-silver,Red/Silver,,5670
+7cb89ccc-14d2-4b94-a710-ac42e9e89e67,silver,Silver,silver,6062
+7cb89ccc-14d2-4b94-a710-ac42e9e89e67,silver-blue,Silver/Blue,,6316
 7ce2fc66-9925-4a39-add6-84b3a33fc38b,auburn,Auburn,,5046
 7ce2fc66-9925-4a39-add6-84b3a33fc38b,black,Black,black,7031
 7ce2fc66-9925-4a39-add6-84b3a33fc38b,brass,Brass,,6631
@@ -231,6 +238,12 @@ course_id,tee_key,name,color,total_yardage
 9d230e20-0f03-4e95-9153-92fcd0c161df,gold,Gold,gold,5331
 9d230e20-0f03-4e95-9153-92fcd0c161df,red,Red,red,5108
 9d230e20-0f03-4e95-9153-92fcd0c161df,white,White,white,6072
+a1362c4a-bd22-47ae-a34b-4f6ec50fdc91,blue,Blue,blue,6344
+a1362c4a-bd22-47ae-a34b-4f6ec50fdc91,blue-white,Blue/White,,6062
+a1362c4a-bd22-47ae-a34b-4f6ec50fdc91,championship,Championship,black,6738
+a1362c4a-bd22-47ae-a34b-4f6ec50fdc91,red,Red,red,4863
+a1362c4a-bd22-47ae-a34b-4f6ec50fdc91,white,White,white,5752
+a1362c4a-bd22-47ae-a34b-4f6ec50fdc91,white-red,White/Red,,5261
 a4777114-d3d7-4807-b3fb-c82444681e98,black,Black,black,7001
 a4777114-d3d7-4807-b3fb-c82444681e98,black-blue-combo,Black/Blue Combo,,6781
 a4777114-d3d7-4807-b3fb-c82444681e98,blue,Blue,blue,6574

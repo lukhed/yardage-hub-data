@@ -13,7 +13,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 043efc08-cf1c-42db-8650-cddbc9e0ebb1,way/1204057727,Three Sticks Golf Club,,course,,,active,18,60,,,+1-740-387-6114,https://www.threesticksgolfclub.com/,,,3594 Gooding Rd,Marion,OH,43302,US,40.5183215,-83.1457872,2026-10-11T15:12:27Z
 0483a0a0-12e4-42ae-9586-f7385fecc4cf,way/358573632,Forest Hills,,course,,,active,18,70,,,,,,,,Elyria,OH,44035,US,41.3204511,-82.1296661,2026-10-11T15:12:14Z
 0538f9a7-df90-412f-8511-0427db6c34b6,way/408314002,The Golf Club of Bucyrus,,course,,,active,18,72,,,+1-419-562-0381,https://www.bucyrusgolf.com/,,,1330 E. Mansfield St,Bucyrus,OH,44820,US,40.8159688,-82.9544668,2026-10-11T13:30:44Z
-0569bf19-a525-451f-b182-ce68588f0c73,way/321885266,Ironwood Golf Course,,course,,,active,18,71,,,,,,,445 State Road,Hinckley,OH,44233,US,41.268085,-81.7026073,2026-10-11T15:12:12Z
+0569bf19-a525-451f-b182-ce68588f0c73,way/321885266,Ironwood Golf Course,,course,,,active,18,71,,,,https://www.clevelandmetroparks.com/golf/courses/ironwood-golf-course,https://www.clevelandmetroparks.com/getContentAsset/0acc9670-99a6-4317-9c42-75191d178f63/52ab9de4-fc3f-46fc-9949-bdad96564f78/7408_Ironwood_Scorecard-2026.pdf?language=en,,445 State Road,Hinckley,OH,44233,US,41.268085,-81.7026073,2026-12-20T19:40:16Z
 0594409f-ab22-48d4-806a-0f3ee7291666,way/985515246,Mud Run Golf Course,,course,,,active,,,,,,https://www.mudrungolf.com/,,,2000 South Hawkins Avenue,Akron,OH,44314,US,41.0531514,-81.5733568,2026-11-11T18:39:40Z
 063c2bad-6e87-428a-9e7a-00854f338327,way/404837798,Valley View Golf Course,,course,,,active,,,,,,,,,,Lancaster,OH,43130,US,39.7461644,-82.5285236,2026-10-11T15:12:15Z
 064abee9-9a97-47fc-8a81-24714a1abc8a,way/79471880,Woodland Golf Course,,course,,,active,9,34,,,,,,,,Cincinnati,OH,45233,US,39.1372494,-84.6395149,2026-10-11T15:11:55Z
@@ -158,7 +158,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 3b213fa3-ff71-4bf5-b221-b829a3ec3cf3,way/319582863,Green Valley,,course,,,active,,,,,,,,,,New Philadelphia,OH,44663,US,40.5196036,-81.4121796,2026-10-11T15:06:24Z
 3b66e768-0745-4870-b2fb-0d23a9066e82,way/307798166,Ridge top golf course,,course,,,active,,,,,,https://www.ridgetopgolfcourse.net/,,,,Medina,OH,44256,US,41.0715802,-81.8130179,2026-11-14T16:58:51Z
 3b6d61f6-c7d5-4f43-9d0d-731786ce7bb6,way/339474391,Dawson Ridge Golf Course,,course,,,active,9,37,,,,,,,,Mansfield,OH,44905,US,40.7738896,-82.4906032,2026-10-11T15:06:26Z
-3bdd32e3-0468-4fee-8576-fce4a08b7981,way/45009763,TPC River's Bend,,course,,,active,18,72,,,,,,,,Maineville,OH,45039,US,39.3576787,-84.2269709,2026-12-14T00:34:51Z
+3bdd32e3-0468-4fee-8576-fce4a08b7981,way/45009763,TPC River's Bend,,course,,,active,18,72,,,,https://arcisgolf.com/clubs/tpc-rivers-bend/home,,,,Maineville,OH,45039,US,39.3576787,-84.2269709,2026-12-20T16:41:43Z
 3c0dd08f-8642-4c99-b9b7-027459dc2a0e,way/1185381264,Willow Run Golf Course,,course,,,active,18,71,,,+1-740-927-1932,https://www.golfwillowrun.com/,,,1158 Hazleton Etna Rd,SW Pataskala,OH,43062,US,40.0721354,-82.6717556,2026-10-11T15:12:27Z
 3e54945d-774e-4577-986f-0361bb8b323a,way/864076328,Oxbow Golf Course,,course,,,active,,,,,,https://www.oxbowgolfcourse.com/,,,,Belpre,OH,45714,US,39.3149976,-81.6501123,2026-10-11T15:12:23Z
 3eb4bd88-941e-4630-872a-4ffc219d9f43,way/1133177570,Raccoon International,,course,,,active,18,73,,,+1-740-587-0921,https://www.raccoongolf.com/,,,3275 General Griffin Road,Alexandria,OH,43001,US,40.0645923,-82.5585198,2026-10-11T15:12:24Z
@@ -192,7 +192,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 4a805176-e2fa-4057-ac90-a8696a881574,way/231271652,,,course,,,active,,,,,,,,,,,OH,,US,41.1042826,-83.7988026,2026-10-11T15:12:03Z
 4b3a4613-4250-4212-ba0a-08262e84c613,way/358574042,Elyria Country Club,,course,,,active,18,72,,,,https://elyriacountryclub.clubhouseonline-e3.com/,,,,Elyria,OH,44035,US,41.3310197,-82.1259311,2026-11-12T18:54:27Z
 4b7e4d37-1bab-4965-9f90-78d629fd892e,way/467831146,Hidden Creek Golf Club,,course,,,active,18,72,,,,https://hiddencreekgolfclub.net/,,,,Lima,OH,45801,US,40.8146131,-83.9854203,2026-10-11T15:12:17Z
-4bd8d92f-7d05-4bad-bdbe-2ec5538b6cc5,way/313381311,Pleasant Hill Golf Course,,course,,,active,27,106,,,,,,,13461 Aquilla Road,Chardon,OH,44024,US,41.4968002,-81.1850375,2026-10-11T15:12:12Z
+4bd8d92f-7d05-4bad-bdbe-2ec5538b6cc5,way/313381311,Pleasant Hill Golf Course,,course,,,active,27,106,,,,https://playphgc.com/home,,,13461 Aquilla Road,Chardon,OH,44024,US,41.4968002,-81.1850375,2026-12-20T19:20:52Z
 4be9e508-ddd1-4636-9fe2-fd90c3616d04,way/30010803,Highland Park Golf Course,,course,,,active,,,,,,,,,,Beachwood,OH,44122,US,41.4578841,-81.5250051,2026-10-11T15:11:49Z
 4dd951fe-2da7-485d-86c4-ad28776c6c46,way/433538227,Woodland Golf Course,,course,,,active,18,72,,,+1-937-653-8875,https://www.golfwoodland.com/,,,4900 Swisher Road,Cable,OH,43009,US,40.144168,-83.6550517,2026-10-11T13:30:44Z
 4e58867d-e505-4755-9943-d75449735bda,way/236942855,Elms Country Club,,course,,,active,27,106,,,,https://elms.golf/,,,,Massillon,OH,44647,US,40.7888872,-81.594149,2026-11-11T18:39:06Z
@@ -245,7 +245,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 62e29b5a-3f2a-4744-aee5-94f93d7ee963,way/147204695,Hinckley Hills Golf Course,,course,,,active,18,71,,,,https://www.hinckleyhillsgolf.com/,,,300 State Road,Hinckley,OH,44233,US,41.2637335,-81.7162693,2026-11-12T18:55:23Z
 63929318-65dc-4238-916f-cc1fe3e394fc,way/343540932,Yankee Run Golf Course,,course,,,active,,,,,,https://yankeerungc.com/,,,,Brookfield,OH,44403,US,41.231093,-80.5390131,2026-11-15T17:44:19Z
 64146fa4-639c-4994-9b4c-4ca5bcdac9a9,way/393923140,Bluffton Golf Club,,course,,,active,18,72,,,+1 419 358 6230,https://blufftongolfclub.net/,,,8575 North Dixie Highway,Bluffton,OH,45817,US,40.8663986,-83.9331371,2026-10-11T13:30:44Z
-6458f5e6-546a-4862-97a7-de286d0187e1,way/417560715,The Virtues Golf Club,,course,,,active,18,72,,,+1-740-763-1100,https://www.thevirtuesgolfclub.com/,,,1 Long Drive,Nashport,OH,43830,US,40.0880531,-82.2314803,2026-10-11T15:12:15Z
+6458f5e6-546a-4862-97a7-de286d0187e1,way/417560715,The Virtues Golf Club,,course,,,active,18,72,,,+1-740-763-1100,https://www.thevirtuesgolfclub.com/,https://thevirtuesgolfclub.com/course-details/,,1 Long Drive,Nashport,OH,43830,US,40.0880531,-82.2314803,2026-12-20T15:17:00Z
 64c8536a-c0e9-41c3-9de8-ab1a6011ecca,way/679352501,Forest Hills Golf Course,,course,,,active,18,56,,,,,,,2235 Park Avenue East,Mansfield,OH,44903,US,40.7677881,-82.4342353,2026-10-11T15:06:32Z
 6532557a-f0e4-4350-921b-ee83e454cc0b,way/355512671,,,course,,,active,,,,,,,,,,,OH,,US,40.4075027,-82.4614729,2026-10-11T15:12:14Z
 65765bdd-b873-48f8-8ef9-2530e8c1dbea,relation/5386653,Country Club of the North,,course,,,active,18,72,,,+1 937 374 5000,https://www.countryclubofthenorth.com/,,,1 Club North Drive,Beavercreek,OH,45385,US,39.6885568,-84.0228941,2026-10-11T15:12:36Z
@@ -321,7 +321,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 7d983659-074f-47df-a8d2-97561410b485,way/134645166,Brookside Country Club,,course,,,active,18,72,,,,https://www.brooksidecc.com/,,,,Canton,OH,44708,US,40.8229061,-81.4549193,2026-11-11T18:38:46Z
 7ddb1bf3-c9d5-475a-9303-5e5844cd4490,way/147204689,Sleepy Hollow Golf Course,,course,,,active,18,71,,,,,,,,Brecksville,OH,44141,US,41.3056962,-81.6194168,2026-10-11T15:12:00Z
 7dffbf94-784e-4aab-89a9-8159b96b3682,way/383362180,Twin Lakes Golf Course,,course,,,active,,,,,,https://www.twinlakesbellevue.com,,,,Bellevue,OH,44811,US,41.2653866,-82.8520499,2026-10-11T15:12:14Z
-7e137956-c793-4db5-a1b0-e82ad10702ce,,South,Firestone Country Club,course,cbf6ad48-4208-4ea8-9825-c09a7c8d9d82,,active,,,,,+1-330-644-8441,https://www.clubcorp.com/Clubs/Firestone-Country-Club,,,452 East Warner Road,Akron,OH,44319,US,41.0078001,-81.5078118,2026-12-14T01:43:20Z
+7e137956-c793-4db5-a1b0-e82ad10702ce,,South,Firestone Country Club,course,cbf6ad48-4208-4ea8-9825-c09a7c8d9d82,,active,,,,,+1-330-644-8441,https://www.clubcorp.com/Clubs/Firestone-Country-Club,,,452 East Warner Road,Akron,OH,44319,US,41.002732,-81.508398,2026-12-20T15:17:32Z
 7e44c77b-6cda-4136-a7a9-52947e8868d0,way/69210202,Holly Hills Golf Course,,course,,,active,,,,,,,,,,Waynesville,OH,45068,US,39.5021187,-84.1161402,2026-10-11T15:11:55Z
 7e44ece4-53e3-4d14-9a57-7f68fd5a34d2,way/134647504,Meadowood Golf Course,,course,,,active,,,,,,,,,29800 Center Ridge Road,Westlake,OH,44145,US,41.4302454,-81.9521214,2026-10-11T15:06:10Z
 7e5bcecd-359a-4d42-8ddd-f1fd014c912f,way/361885248,Alliance Country Club,,course,,,active,18,70,,,+1 330 823 1010,https://www.alliancecountryclub.com/,,,725 East Milton Street,Alliance,OH,44601,US,40.8912183,-81.0949854,2026-10-11T15:12:14Z
@@ -410,7 +410,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 9e62d3fe-840b-4603-937a-58ff9daa251c,way/734203818,Indian Ridge Golf Club,,course,,,active,,,,,,https://www.indianridgegolfclub.com/,,,2600 Oxford Millville Road,Oxford,OH,45056,US,39.4590399,-84.6887385,2026-11-12T18:50:59Z
 a02f2568-9c79-4bcc-8d6a-a8e4d99b133a,relation/3927362,Eagle Creek,,course,,,active,18,71,,,+1-419-668-8535,https://www.eaglecreekgolf.com/,,,2406 New State Road,Norwalk,OH,44857,US,41.2084468,-82.6082565,2026-10-11T15:06:45Z
 a079cdec-36aa-4031-b1a8-e138733b5234,way/463293945,,,course,,,active,,,,,,,,,,,OH,,US,40.6399133,-83.5751608,2026-10-11T15:12:17Z
-a17c93d1-5e93-4308-83ac-2ae5329f5642,,The Virtues Golf Club,,course,,,active,,,,,,https://thevirtuesgolfclub.com/,,,,Nashport,OH,,US,40.088089,-82.236308,2026-12-14T02:28:42Z
 a24c22d9-bd43-4e05-ba9f-71221fd43529,way/262763116,Chippewa Golf Club,,course,,,active,18,,,,,https://www.chippewagolfclub.com/,,,,Doylestown,OH,44230,US,40.9458647,-81.6524999,2026-11-14T17:01:03Z
 a2be35ec-294f-47fe-8171-1c0e57ec0f7c,relation/7786383,New Albany Links Golf Club,,course,,,active,18,72,,,+1-614-855-8532,https://www.newalbanylinks.com/,,,7100 New Albany Links Drive,New Albany,OH,43054,US,40.1043241,-82.7919563,2026-10-11T15:12:38Z
 a329ac9c-0e3a-4ed5-bbde-cac416866fb2,way/423519730,Youngstown Country Club,,course,,,active,18,71,,,+1 330 759 1040,https://www.youngstowncountryclub.com/,,,1402 Country Club Drive,Youngstown,OH,44505,US,41.1464895,-80.6327411,2026-10-11T13:30:44Z
@@ -457,9 +456,9 @@ b1479c16-457e-4f38-ab6e-8ed3bfcfb57c,way/98284022,,,course,,,active,,,,,,,,,,,OH
 b14a89dd-80b9-47b0-9fd1-51c0b8e4a0a5,way/1565159308,,,course,,private,active,,,,,,,,,,,OH,,US,39.2049438,-84.5029719,2026-10-11T13:31:18Z
 b2a1546a-5b9f-44d0-a172-38ba71d3b575,way/164419462,Wilkshire Golf Course,,course,,,active,18,72,,,,https://www.wilkshiregolf.com/,,,,Bolivar,OH,44612,US,40.6377794,-81.4485675,2026-11-11T18:40:41Z
 b34f7795-5802-46d9-a14e-3ee966e2cfbd,way/519752931,Wilson Road Golf Course,,course,,,active,,,,,,,,,,Columbus,OH,43228,US,39.9938669,-83.1086628,2026-10-11T15:06:30Z
-b355445d-4012-452f-aa52-f833bb0e6607,way/253674925,Highland Meadows Golf Club,,course,,,active,18,71,,,,,,,,Sylvania,OH,43560,US,41.7142285,-83.7201699,2026-10-11T15:12:05Z
+b355445d-4012-452f-aa52-f833bb0e6607,way/253674925,Highland Meadows Golf Club,,course,,,active,18,71,,,,https://hmgolfclub.org/,,,,Sylvania,OH,43560,US,41.7142285,-83.7201699,2026-12-20T16:41:43Z
 b393c15e-e8a8-4c06-aa83-1626aaded24d,way/122079865,L.C. Boles Golf Course Holes 3-8,,course,,,active,,,,,,,,,,Wooster,OH,44691,US,40.8104286,-81.922378,2026-10-11T13:29:54Z
-b41db459-6cd7-4975-b394-90fb6ef00f1d,,West,Firestone Country Club,course,cbf6ad48-4208-4ea8-9825-c09a7c8d9d82,,active,,,,,+1-330-644-8441,https://www.clubcorp.com/Clubs/Firestone-Country-Club,,,452 East Warner Road,Akron,OH,44319,US,41.0078001,-81.5078118,2026-12-14T01:43:22Z
+b41db459-6cd7-4975-b394-90fb6ef00f1d,,West,Firestone Country Club,course,cbf6ad48-4208-4ea8-9825-c09a7c8d9d82,,active,,,,,+1-330-644-8441,https://www.clubcorp.com/Clubs/Firestone-Country-Club,,,452 East Warner Road,Akron,OH,44319,US,41.003681,-81.511244,2026-12-20T15:17:29Z
 b561b88c-ced7-475d-8c67-6f92fd41285d,way/1193438771,Buckeye Hills Country Club,,course,,,active,,,,,+1-937-981-4136,http://www.buckeyehillsgolf.com/,,,7261 Limes Road,Gr﻿een﻿field,OH,45123,US,39.3807105,-83.4482308,2026-10-11T13:31:09Z
 b5868cc9-23e2-49b9-93fc-d04ea1fc43ee,way/133578763,Shelby Oaks Golf Club,,course,,,active,,,,,,https://shelbyoaks.com/,,,9900 Sidney-Freyburg Road,Sidney,OH,45365,US,40.3425562,-84.1280201,2026-11-14T17:00:42Z
 b5fececf-5793-4e8c-904a-3bd035df91cb,way/129737074,Fox Den Golf Course,,course,,,active,,,,,,https://www.foxdengc.com/,,,,Stow,OH,44224,US,41.1848545,-81.4068698,2026-10-20T23:32:20Z
@@ -649,7 +648,7 @@ ef81dd5b-277a-4de6-b3e5-a129dd1aa742,way/137756529,Westwood Country Club,,course
 ef99b07f-f1cd-4606-822f-bf4575ebe667,way/258643053,Kopf Family Golf Course at Cherry Ridge,,course,,,active,,,,,,https://www.loraincountymetroparks.com/kopf-family-golf-course,,,1211 West River Road,Elyria,OH,44035,US,41.3917539,-82.0964303,2026-10-11T13:30:12Z
 f01bb086-bd8a-4439-96f8-294b9d84357c,way/361886679,Sleepy Hollow Country Club,,course,,,active,,,,,+1 330 821 8865,https://www.alliancesleepyhollow.com/,,,374 Homeworth Road,Alliance,OH,44601,US,40.8927158,-81.0730029,2026-10-11T15:06:26Z
 f09714ba-9be8-41a8-b1cc-9ab30d12264e,node/198964233,,,course,,,active,,,,,,,,,,,OH,,US,39.830126,-84.330188,2026-10-11T13:29:32Z
-f18a3149-a7d5-4f95-ae9b-95cad78f3589,,North,Firestone Country Club,course,cbf6ad48-4208-4ea8-9825-c09a7c8d9d82,,active,,,,,+1-330-644-8441,https://www.clubcorp.com/Clubs/Firestone-Country-Club,,,452 East Warner Road,Akron,OH,44319,US,41.0078001,-81.5078118,2026-12-14T01:43:21Z
+f18a3149-a7d5-4f95-ae9b-95cad78f3589,,North,Firestone Country Club,course,cbf6ad48-4208-4ea8-9825-c09a7c8d9d82,,active,,,,,+1-330-644-8441,https://www.clubcorp.com/Clubs/Firestone-Country-Club,,,452 East Warner Road,Akron,OH,44319,US,41.012005,-81.504907,2026-12-20T15:17:31Z
 f197b42f-8947-4cb7-be31-40a782d95484,way/232926557,,,course,,,active,,,,,,,,,,,OH,,US,41.0712363,-83.63509,2026-10-11T15:06:16Z
 f378898d-4d9c-47dd-8604-5e5a08ca1a28,way/325960800,,,course,,,active,18,72,,,,,,,,,OH,,US,41.481232,-83.7213871,2026-10-11T15:12:12Z
 f4a8972e-3695-44d9-8d34-77d12e26012d,way/586430322,Crystal Springs,,course,,,active,18,71,,,,https://crystalspringsgc.com/,,,,Hopewell,OH,43746,US,39.9653446,-82.1746658,2026-11-13T18:31:58Z

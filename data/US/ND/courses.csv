@@ -5,7 +5,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 07c0ec8b-7a37-425c-a7cd-657f1efcb2cb,way/692799447,Garrison Golf Club,,course,,,active,9,36,,,,,,,,Garrison,ND,58540,US,47.6428849,-101.3934738,2026-10-11T13:30:58Z
 0a6e7379-7a8c-4414-bc68-669dbf060553,way/592211137,Cando Golf Club,,course,,,active,9,35,,,+1 701 968 3813,https://www.candond.com/golf.html,,,,Cando,ND,58324,US,48.4974957,-99.1986117,2026-10-11T15:12:20Z
 0c16e639-cfa5-43e1-b244-4290ddb5d38c,way/48115781,Tom O'Leary Golf Course,,course,,,active,,,,,,,,,,Bismarck,ND,58501,US,46.8186976,-100.8005219,2026-10-11T13:29:44Z
-0ce9edf1-6ef0-4d59-896a-c4e9824de0f5,way/245874307,Bully Pulpit Golf Course,,course,,,active,18,72,,,,,,,,Medora,ND,58645,US,46.873956,-103.5341795,2026-10-11T13:30:12Z
+0ce9edf1-6ef0-4d59-896a-c4e9824de0f5,way/245874307,Bully Pulpit Golf Course,,course,,,active,18,72,,,,https://medora.com/bullypulpit/,,,,Medora,ND,58645,US,46.873956,-103.5341795,2026-12-20T16:41:40Z
 10d04e1a-953c-441f-9268-dc24228822ff,way/139757219,Valley City Golf & Country Club,,course,,,active,9,36,,,,,,,,Valley City,ND,58072,US,46.9316999,-97.9869952,2026-10-11T15:12:00Z
 15376638-145a-47b9-8664-e509c349c7c0,way/791116483,,,course,,,active,,,,,,,,,,,ND,,US,48.6406809,-99.8008507,2026-10-11T15:12:21Z
 173065df-dac1-436c-811e-cdae6bd2f415,way/710181683,,,course,,,active,,,,,,,,,,,ND,,US,46.3744904,-102.3028234,2026-10-11T15:12:21Z

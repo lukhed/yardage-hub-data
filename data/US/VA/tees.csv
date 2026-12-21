@@ -2,6 +2,12 @@ course_id,tee_key,name,color,total_yardage
 00859311-b898-4ed9-8c58-cecd4ca3899b,blue,Blue,blue,
 00859311-b898-4ed9-8c58-cecd4ca3899b,red,Red,red,
 00859311-b898-4ed9-8c58-cecd4ca3899b,white,White,white,
+77f4bb91-2f1a-4b36-b889-cc7cd4c1cf63,black,Black,black,6733
+77f4bb91-2f1a-4b36-b889-cc7cd4c1cf63,gold,Gold,gold,7159
+77f4bb91-2f1a-4b36-b889-cc7cd4c1cf63,green,Green,green,4937
+77f4bb91-2f1a-4b36-b889-cc7cd4c1cf63,invicta,Invicta,,7440
+77f4bb91-2f1a-4b36-b889-cc7cd4c1cf63,member,Member,,5492
+77f4bb91-2f1a-4b36-b889-cc7cd4c1cf63,white,White,white,6194
 b716c548-8924-4ee8-ab8b-13ebed9267a0,black,Black,black,7373
 b716c548-8924-4ee8-ab8b-13ebed9267a0,blue,Blue,blue,6454
 b716c548-8924-4ee8-ab8b-13ebed9267a0,gold,Gold,gold,6880

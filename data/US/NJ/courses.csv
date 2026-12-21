@@ -272,7 +272,7 @@ d347e9cb-af25-4a75-924a-bfec7cece345,way/40720631,Sky View Golf & Banquets,,cour
 d4dc9960-5f1d-49ee-8604-ee63c96d4378,relation/223651,Rockleigh Golf Course,,course,,,active,9,36,,,,,,,,Northvale,NJ,07647,US,40.9972592,-73.9378547,2026-10-11T15:12:30Z
 d5e0d314-c5c2-4aa6-b2bf-a4df6dc64756,way/40206530,Culver Lake Golf Course,,course,,,active,,,,,,,,,,Branchville,NJ,07826,US,41.1641293,-74.7673415,2026-10-11T15:11:51Z
 d7287ec9-0992-49e0-b9f4-1850ba4aa7af,way/273592481,Preakness Valley Golf Course,,course,,,active,18,71,,,,https://www.preaknessvalleygolf.com/,,,209 Totowa Road,Wayne,NJ,07470,US,40.9169982,-74.232341,2026-11-01T17:11:02Z
-d836ac7d-0a85-4aa2-a4f2-39d1a15c2124,,Hidden Creek Golf Club,,course,,,active,,,,,,https://www.hiddencreekgolfclub.com,,,,Egg Harbor Township,NJ,,US,39.395308,-74.686236,2026-12-14T01:44:49Z
+d836ac7d-0a85-4aa2-a4f2-39d1a15c2124,,Hidden Creek Golf Club,,course,,,active,18,72,,,,https://www.hiddencreekgolfclub.com,https://hiddencreekgolfclub.com/aboutus/scorecard/,,,Egg Harbor Township,NJ,,US,39.395308,-74.686236,2026-12-20T19:28:24Z
 d92145f5-af1d-4e04-9f5c-ad5d1fa23e34,way/40139801,,,course,,,active,18,71,,,,,,,,,NJ,,US,40.6016929,-74.6348762,2026-10-11T15:11:51Z
 d976b934-8904-4ded-b5d9-d94dd6b86b82,way/39681156,,,course,,,active,18,,,,,,,,,,NJ,,US,40.686668,-74.2565611,2026-10-11T13:29:39Z
 d99ea7ce-98c5-4f07-a63e-2153abc024d1,way/41272057,Picatinny Golf Club,,course,,,active,18,71,,,,,,,,Dover,NJ,07801,US,40.9336153,-74.5697969,2026-10-11T15:11:53Z
@@ -321,7 +321,7 @@ ee473e33-485d-416b-9628-bdf359239b5e,way/1295721420,Old Bridge Golf Course - The
 eea0c1ce-7643-4a31-a3e5-b6623643e8b9,way/41915586,Peace Pipe Country Club,,course,,,active,,,,,,https://peacepipecc.com/,,,1 Lee Road,Denville,NJ,07834,US,40.9133088,-74.4515504,2026-11-04T18:39:09Z
 eea3e41c-fa4c-4b0f-aea8-63df2c438299,relation/11900509,Pennsauken Country Club,,course,,,active,,,,,,https://www.pennsaukencc.com/,,,,Merchantville,NJ,08109,US,39.9586558,-75.0234488,2026-11-04T18:35:15Z
 ef48a4f7-8857-4fe5-b8a7-49d963168454,relation/227820,Bunker Hill Golf Course,,course,,,active,18,72,,,+1-908-359-6335,https://www.bunker.distinctgolf.com/,https://www.bunker.distinctgolf.com/scorecard/,,220 Bunkerhill Road,Princeton,NJ,08540,US,40.4371878,-74.5754032,2026-12-03T08:46:12Z
-ef61cd0a-dc88-4fa9-b605-c58cd8f0b1b0,way/1124871555,Seaview Golf Club Bay Course,,course,,,active,18,71,,,,https://www.seaviewgolf.com/,,,,Absecon,NJ,08205,US,39.4498086,-74.4681269,2026-11-03T18:28:06Z
+ef61cd0a-dc88-4fa9-b605-c58cd8f0b1b0,way/1124871555,Seaview Golf Club Bay Course,,course,,,active,18,71,,,,https://www.seaviewgolf.com/,https://www.seaviewgolf.com/scorecard/,,,Absecon,NJ,08205,US,39.4498086,-74.4681269,2026-12-20T19:28:25Z
 f1abe7f8-3ee6-47e6-917a-28b5330eb833,relation/223685,Overpeck Golf Course,,course,,,active,,,,,,,,,,Teaneck,NJ,07666,US,40.8791376,-73.9945948,2026-10-11T15:12:30Z
 f289d6d9-b56a-4440-b1e4-db9989a63f55,way/40337347,Town & Country Golf Links,,course,,,active,,,,,,,,,197 Rt 40,Woodstown,NJ,08098,US,39.6560386,-75.3087647,2026-10-11T13:29:39Z
 f29726a8-f285-473f-a806-01ed9e5b1c50,way/87080146,Lake Mohawk Golf Club,,course,,,active,,,,,,https://www.lakemohawkgolfclub.com/,,,,Sparta,NJ,07871,US,41.0172924,-74.6665626,2026-11-04T18:38:26Z

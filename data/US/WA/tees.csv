@@ -1,4 +1,10 @@
 course_id,tee_key,name,color,total_yardage
+0c0faf51-74b3-4afc-b5b3-92cfb7cb36c5,back,Back,,6664
+0c0faf51-74b3-4afc-b5b3-92cfb7cb36c5,forward,Forward,,4804
+0c0faf51-74b3-4afc-b5b3-92cfb7cb36c5,intermediate,Intermediate,,5623
+0c0faf51-74b3-4afc-b5b3-92cfb7cb36c5,medal,Medal,,7151
+0c0faf51-74b3-4afc-b5b3-92cfb7cb36c5,regular,Regular,,6113
+0c0faf51-74b3-4afc-b5b3-92cfb7cb36c5,sands,Sands,,6389
 2660e337-e36c-4f0c-a22f-8163ffaf885b,black,Black,black,7158
 2660e337-e36c-4f0c-a22f-8163ffaf885b,blue,Blue,blue,6748
 2660e337-e36c-4f0c-a22f-8163ffaf885b,sand,Sand,tan,6345
@@ -10,3 +16,13 @@ course_id,tee_key,name,color,total_yardage
 6d03134f-8d3b-4445-8146-707a5b111a17,gold,Gold,gold,5439
 6d03134f-8d3b-4445-8146-707a5b111a17,silver,Silver,silver,4045
 6d03134f-8d3b-4445-8146-707a5b111a17,white,White,white,6094
+892e1201-8164-4536-8e18-633ae562b1e8,black,Black,black,6760
+892e1201-8164-4536-8e18-633ae562b1e8,blue,Blue,blue,6335
+892e1201-8164-4536-8e18-633ae562b1e8,gold,Gold,gold,7600
+892e1201-8164-4536-8e18-633ae562b1e8,red,Red,red,5105
+892e1201-8164-4536-8e18-633ae562b1e8,white,White,white,5845
+91daf717-923a-454c-a9d4-963b078e3114,black,Black,black,6663
+91daf717-923a-454c-a9d4-963b078e3114,brown,Brown,brown,5857
+91daf717-923a-454c-a9d4-963b078e3114,camas,Camas,purple,4146
+91daf717-923a-454c-a9d4-963b078e3114,green,Green,green,5555
+91daf717-923a-454c-a9d4-963b078e3114,orange,Orange,orange,6315

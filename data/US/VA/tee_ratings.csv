@@ -1,4 +1,13 @@
 course_id,tee_key,gender,par,rating,slope
+77f4bb91-2f1a-4b36-b889-cc7cd4c1cf63,black,,72,73.6,149
+77f4bb91-2f1a-4b36-b889-cc7cd4c1cf63,gold,,72,75.5,153
+77f4bb91-2f1a-4b36-b889-cc7cd4c1cf63,green,F,72,70.6,134
+77f4bb91-2f1a-4b36-b889-cc7cd4c1cf63,green,M,72,65.3,128
+77f4bb91-2f1a-4b36-b889-cc7cd4c1cf63,invicta,,72,76.8,154
+77f4bb91-2f1a-4b36-b889-cc7cd4c1cf63,member,F,72,73.5,140
+77f4bb91-2f1a-4b36-b889-cc7cd4c1cf63,member,M,72,67.8,134
+77f4bb91-2f1a-4b36-b889-cc7cd4c1cf63,white,F,72,77.5,149
+77f4bb91-2f1a-4b36-b889-cc7cd4c1cf63,white,M,72,71.1,142
 b716c548-8924-4ee8-ab8b-13ebed9267a0,black,,72,76.1,146
 b716c548-8924-4ee8-ab8b-13ebed9267a0,blue,,72,71.9,137
 b716c548-8924-4ee8-ab8b-13ebed9267a0,gold,,72,73.9,141

@@ -50,9 +50,9 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 4f2c84af-e0f9-449d-8287-7297a4dc977d,way/51231199,University of Maryland Golf Course,,course,,,active,18,,,,,,,,,College Park,MD,20740,US,38.9947949,-76.9553097,2026-10-11T15:11:53Z
 4ff9b051-7957-4731-a5ba-3e17ff3fc271,way/1100613235,,,course,,,active,,,,,,,,,,,MD,,US,39.6970745,-78.6510102,2026-10-11T13:31:06Z
 507fbb51-54be-458d-963a-d9942a93f9e8,relation/20727246,Oak Creek Golf Club,,course,,,active,,,,,,,,,600 Bowieville Manor Lane,Upper Marlboro,MD,20774,US,38.883571,-76.755571,2026-10-11T15:12:45Z
-517009d0-0bdd-4fa7-87ee-9fd0906adccc,,Five Farms East,Baltimore Country Club,course,3c7fe6e3-5d9b-45e9-af5b-c2d290420de2,,active,,,,,,,,,,Lutherville Timonium,MD,21093,US,39.4434648,-76.6623015,2026-12-14T01:43:37Z
+517009d0-0bdd-4fa7-87ee-9fd0906adccc,,Five Farms East,Baltimore Country Club,course,3c7fe6e3-5d9b-45e9-af5b-c2d290420de2,,active,,,,,,https://www.bcc1898.com/golf,,,,Lutherville Timonium,MD,21093,US,39.4434648,-76.6623015,2026-12-20T16:41:37Z
 526f0dd5-bd88-4510-9434-fdd0c20747e3,relation/3965143,Chesapeake Bay Golf Club North East Course,,course,,,active,,,,,+1-410-287-0200,https://chesapeakegolf.com/,,,1500 Chesapeake Club Drive,North East,MD,21901,US,39.5788874,-75.933701,2026-10-11T15:12:35Z
-54ea1719-8425-4ced-8d70-df069f0e813a,way/70804218,Bulle Rock Golf Club,,course,,,active,18,71,,,,https://bullerockgc.com/,,,,Havre De Grace,MD,21078,US,39.5380215,-76.1305414,2026-10-28T17:16:11Z
+54ea1719-8425-4ced-8d70-df069f0e813a,way/70804218,Bulle Rock Golf Club,,course,,,active,18,72,,,,https://bullerockgc.com/,https://bullerockgc.com/scorecard-virtual-tour/,,,Havre De Grace,MD,21078,US,39.5380215,-76.1305414,2026-12-20T19:28:16Z
 55f0a388-f19f-4f3a-b7ec-d436d6376871,way/266490129,Anne Arundell Manor,,course,,,active,18,72,,,,,,,,Harwood,MD,20776,US,38.8551261,-76.6669452,2026-10-11T15:12:05Z
 58142dfe-d2a1-447f-8cdc-e4dce8a8bd14,way/45754331,Norbeck Country Club,,course,,,active,18,72,,,,https://norbeckgolf.greensidegolfer.com/,,,,Rockville,MD,20853,US,39.1385954,-77.0953198,2026-10-28T17:20:52Z
 585f654e-608c-4158-aeb6-6cce85659c7b,way/198666899,Trump National Golf Club,,course,,,active,18,72,,,,https://www.trumpnationaldc.com/,,,,Sterling,MD,20165,US,39.0548007,-77.3481525,2026-12-10T01:29:48Z
