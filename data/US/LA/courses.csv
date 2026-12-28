@@ -1,7 +1,7 @@
 id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,year_built,phone,website,scorecard_url,scorecard_image_url,address,city,state,postcode,country,lat,lon,updated_at
 019170c9-7b92-48be-b49b-cf51961401a0,way/480871041,,,course,,,active,,,,,,,,,,,LA,,US,30.5398281,-89.9457099,2026-10-11T15:12:17Z
 02d82f68-b3a6-48a8-b013-82c4f3741a40,relation/4004096,Oak Harbor Golf Club,,course,,,active,18,72,,,+1-985-646-0110,https://www.oakharborgolf.com/,https://www.oakharborgolf.com/scorecard/,,201 Oak Harbor Boulevard,Slidell,LA,70448,US,30.2345219,-89.7802492,2026-11-21T05:46:32Z
-03592dd6-30d8-4bc6-8e10-f0f98b8b0eae,relation/4004097,Royal Golf Course,,course,,,active,,,,,,,,,,Slidell,LA,70460,US,30.3327388,-89.832124,2026-10-11T15:12:35Z
+03592dd6-30d8-4bc6-8e10-f0f98b8b0eae,relation/4004097,Royal Golf Course,,course,,,active,,,,,,,,,,Slidell,LA,70460,US,30.3327388,-89.8321703,2026-12-24T02:42:54Z
 046eb032-b6c9-40a5-8ff7-12391e0aaa7c,way/301184095,New Orleans City Park North Course,,course,,,active,18,68,,,+1 504-483-9410,https://www.cityparkgolf.com/,https://www.cityparkgolf.com/north-course/,,1051 Filmore Avenue,New Orleans,LA,70124,US,30.0146825,-90.0910444,2026-11-21T05:46:33Z
 048fbcb8-baec-4bbf-b4a2-c01791d7f028,way/300862098,David Toms 265,,course,,,active,,,,,+1 318-798-5437,http://www.davidtoms265.com/,,,1111 Academy Drive,Shreveport,LA,71115,US,32.4144052,-93.7178597,2026-10-11T15:06:23Z
 058c0db5-f0ec-4c27-8e94-70ef8c4c8594,node/9056552195,Money Hill Golf & Country Club,,course,,,active,,,,,,https://moneyhill.com/,,,,Abita Springs,LA,70420,US,30.5498261,-89.9548316,2026-10-28T17:13:06Z
@@ -19,7 +19,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 150fcd46-f042-461f-bb10-10f27902c174,relation/3999930,Northwood Hills Golf Club,,course,,,active,,,,,,,,,,Shreveport,LA,71107,US,32.6011245,-93.8731138,2026-10-11T15:12:35Z
 166b4f72-565f-4182-a696-c027687ff83d,way/301011339,West Side Golf Course,,course,,,active,,,,,+1 225-749-8832,https://westsidegolfclub.com/,,,5351 Country Club Road,Brusly,LA,70719,US,30.3870195,-91.28209,2026-10-11T15:12:10Z
 186a2617-43a1-4837-85ae-094b0515b2d3,way/216602146,Lakewood Country Club,,course,,,active,18,72,,,+1 504-373-5926,https://www.lakewoodgolf.com/,https://www.lakewoodgolf.com/course/,,4801 General Degaulle Drive,New Orleans,LA,70131,US,29.9085641,-90.0048555,2026-11-21T05:46:34Z
-1a8e4480-12a6-42d8-be00-93356fb608d2,way/300883783,Chennault Park Golf Course,,course,,,active,,,,,+1 318-329-2454,http://www.ci.monroe.la.us/golf.php,,,8475 Millhaven Road,Monroe,LA,71203,US,32.5131313,-92.0264911,2026-10-11T15:12:10Z
+1a8e4480-12a6-42d8-be00-93356fb608d2,way/300883783,Chennault Park Golf Course,,course,,,active,,,,,+1 318-329-2454,http://www.ci.monroe.la.us/golf.php,,,8475 Millhaven Road,Monroe,LA,71203,US,32.5131526,-92.0263467,2026-12-24T02:41:58Z
 1e41835d-5701-445b-8dd9-ce6132d007d2,node/5347458590,PInewood Golf and Country Club,,course,,,active,,,,,,https://pinewoodgolfclub.com/,,,405 Country Club Boulevard,Slidell,LA,70458,US,30.3089784,-89.7664248,2026-10-28T17:13:30Z
 1fe1e9a4-dfa7-4674-957a-b8179a608305,relation/12602699,Mallard Cove Golf Course,,course,,,active,,,,,,https://www.mallardgolfclub.com/,,,,Lake Charles,LA,70607,US,30.1729116,-93.1404246,2026-10-28T17:13:03Z
 1ff84369-acb3-43c8-a816-6aa56085c118,way/475709238,,,course,,,active,,,,,,,,,,,LA,,US,30.8367469,-93.3273903,2026-10-11T15:12:17Z
@@ -72,7 +72,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 8e49fb4b-706b-45a7-ba29-545c39558aa5,relation/4002375,Pelican Point Golf and Country Club,,course,,,active,,,,,+1 225-746-9900,https://www.golfthepoint.com/,,,6300 Championship Court,Gonzales,LA,70737,US,30.1607909,-90.9308535,2026-10-11T15:12:35Z
 93cfde87-5dd4-4363-89b3-0fb8fb23d0c0,way/496143171,Webb Park Golf Course,,course,,,active,18,72,,,,,,,,Baton Rouge,LA,70808,US,30.4344522,-91.136943,2026-10-11T15:12:17Z
 945ba2b1-4c7c-456e-8520-3417212e70fa,way/73973718,Bayou Country Club,,course,,,active,,,,,,https://bayoucc.com/,,,,Thibodaux,LA,70301,US,29.7773456,-90.7945988,2026-10-27T16:45:53Z
-94f3c024-5b77-4531-a0a2-277379aaa6a1,way/796273971,,,course,,,active,18,72,,,,,,,,,LA,,US,30.4433529,-90.9326999,2026-10-11T15:12:21Z
+94f3c024-5b77-4531-a0a2-277379aaa6a1,way/796273971,Greystone Country Club,,course,,,active,18,72,,,,https://greystonecountryclub.com/,,,,,LA,,US,30.4433529,-90.9326999,2026-12-24T17:46:59Z
 954882ec-dd1d-4d88-befa-53bac1462951,relation/2869380,Timberlane Country Club,,course,,,active,,,,,+1 504-367-5010,http://www.timberlanecc.com/,,,1 Timberlane Drive,Gretna,LA,70056,US,29.8799518,-90.04084,2026-10-11T15:12:33Z
 9766fb9c-cd1d-4170-b27d-f841a0237269,node/6201932589,Fennwood Hills Country Club,,course,,,active,,,,,,https://fennwoodhillscountryclub.com/,,,6003 Fennwood Drive,Zachary,LA,70791,US,30.6668571,-91.183623,2026-10-29T17:23:51Z
 9c0e6c18-a503-41bb-8e94-90fb6f45fa55,way/552523905,City Park Golf Course,,course,,,active,9,32,,,,,,,1515 Dalrymple Drive,Baton Rouge,LA,70808,US,30.4314148,-91.1673843,2026-10-11T15:12:18Z
@@ -88,9 +88,9 @@ ae457f12-8500-4a6a-a806-cf362e902a31,way/1107183362,Woody Dumas Memorial Golf Co
 b658425d-bea2-498b-9ee8-c5083da387fb,way/1032438865,CAM2 Golf Club at Springview,,course,,,active,,,,,,https://cam2gc.com/,,,17233 Country Club Road,Roseland,LA,70456,US,30.7844708,-90.4393783,2026-10-11T15:12:24Z
 b7b009ce-3ec0-441c-90a9-110a478e0665,way/1037433301,,,course,,,active,,,,,,,,,,,LA,,US,30.4001037,-91.1840111,2026-10-11T15:06:36Z
 ba8c01dc-f088-42dc-9866-662991880458,relation/4260277,TPC Louisiana,,course,,,active,18,72,,,,https://tpc.com/louisiana/,https://tpc.com/louisiana/scorecard/,,,Westwego,LA,70094,US,29.8993981,-90.1932858,2026-12-20T19:28:15Z
-bb88aabe-8087-4e53-a129-165670feaf13,way/493745501,The Country Club at Golden Nugget,,course,,,active,,,,,+1-337-508-4653,https://www.goldennugget.com/lake-charles/amenities/golf/,,,,Lake Charles,LA,70601,US,30.2009031,-93.2668239,2026-10-11T15:12:17Z
+bb88aabe-8087-4e53-a129-165670feaf13,way/493745501,The Country Club at Golden Nugget,,course,,,active,18,72,,,+1-337-508-4653,https://www.goldennugget.com/lake-charles/amenities/golf/,,,,Lake Charles,LA,70601,US,30.2008572,-93.2667182,2026-12-24T02:42:11Z
 bc61512e-da70-41ec-8df5-ce2eb2d34417,way/972356362,,,course,,,active,9,36,,,,,,,,,LA,,US,32.3542607,-91.2039816,2026-10-11T15:06:36Z
-bcce82f2-b8cb-44cf-9adf-dbb25736d700,way/610649034,Belle Terre Country Club,,course,,,active,,,,,,https://www.belleterregolf.com/,,,111 Fairway Dr,La Place,LA,70068,US,30.0942101,-90.4946017,2026-10-11T15:12:20Z
+bcce82f2-b8cb-44cf-9adf-dbb25736d700,way/610649034,Belle Terre Country Club,,course,,,active,18,72,,,,https://www.belleterregolf.com/,https://www.belleterregolf.com/golf/,,111 Fairway Dr,La Place,LA,70068,US,30.0942101,-90.4946017,2026-12-22T22:31:26Z
 bec5fc7f-7586-4c17-9d8a-9a477da84082,way/1174457136,City Park Golf Course,,course,,,active,18,72,,,,https://www.cityparkgolf.com/,,,,New Orleans,LA,70124,US,30.0058631,-90.0922347,2026-10-28T03:29:46Z
 c25d1a31-ca3b-47a2-8cbf-377cc85df3bb,way/366029890,Oaak Knoll Country Club,,course,,,active,18,72,,,,,,,,Hammond,LA,70401,US,30.5204883,-90.4024748,2026-10-11T15:12:14Z
 c3ff10a2-d70f-4759-b356-e165a58f3705,way/1448036697,Hole In One Driving Range,,practice,,,active,,,,,,,,,,,LA,,US,32.532072,-92.6714951,2026-10-11T15:12:29Z
@@ -119,5 +119,6 @@ ea8c7fcb-e3be-4391-8f0e-bc3af109a9d1,way/300886635,Frasch Golf Course,,course,,,
 eea5a85d-0cb7-404c-b8b9-6e6bacfb9a70,way/401783484,Southern Oaks Country Club,,course,,,active,18,72,,,,https://southernoakscc.com/,,,10924 Veterans Memorial Drive,Abbeville,LA,70510,US,29.9893184,-92.1543737,2026-10-28T17:13:42Z
 ef05cd13-4a68-4657-bbbf-6e324ab2089a,way/473617111,LaSalle Golf & Country Club,,course,,,active,18,71,,,+1 318 992 4283,https://lasallegolf.com/,https://lasallegolf.com/forms,,270 Country Club Road,Jena,LA,71342,US,31.6906604,-92.1856427,2026-11-21T05:46:38Z
 f24e9c4e-e60e-4397-8d68-8f9e44a33963,way/480532555,,,course,,,active,,,,,,,,,,,LA,,US,30.1737187,-93.2714404,2026-10-11T15:12:17Z
+f5e388e4-9064-4f89-8c70-84dd5ce78403,way/1597140621,Cypress Bend Golf COurse,,course,,,active,,,,,,https://www.cypressbendgolfclub.com/,,,1719 Cypress Bend Dr,Many,LA,71449,US,31.4300448,-93.6864228,2026-12-26T16:52:28Z
 fc4a7136-4ad0-4239-807a-af8f207820a9,way/922779734,The Pines at North Park,,course,,,active,,,,,,,,,,Denham Springs,LA,70726,US,30.4991583,-90.9256233,2026-10-11T13:31:02Z
 ff95caa4-b519-4e74-bea3-733a4eb639b2,relation/4000497,Gray Plantation Golf Course,,course,,,active,,,,,+1 337-562-1663,https://grayplantationgolf.com/,,,6150 Graywood Parkway,Lake Charles,LA,70605,US,30.1442237,-93.2999932,2026-10-11T15:12:35Z

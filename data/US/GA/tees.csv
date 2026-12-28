@@ -18,6 +18,11 @@ course_id,tee_key,name,color,total_yardage
 0c407ccc-6afd-4e09-873f-448e720ee52f,gold,Gold,gold,5253
 0c407ccc-6afd-4e09-873f-448e720ee52f,red,Red,red,4324
 0c407ccc-6afd-4e09-873f-448e720ee52f,white,White,white,5820
+116115c0-1935-4330-91d4-38ef2d58f614,black,Black,black,7056
+116115c0-1935-4330-91d4-38ef2d58f614,blue,Blue,blue,6580
+116115c0-1935-4330-91d4-38ef2d58f614,gold,Gold,gold,5598
+116115c0-1935-4330-91d4-38ef2d58f614,red,Red,red,4962
+116115c0-1935-4330-91d4-38ef2d58f614,white,White,white,6202
 148af01d-0ad9-4b3b-8ee6-9e0859991875,blue,Blue,blue,951
 148af01d-0ad9-4b3b-8ee6-9e0859991875,white,White,white,704
 14ba3b73-c545-4b99-9074-280a665d8fb7,championship,Championship,,7045
@@ -27,6 +32,16 @@ course_id,tee_key,name,color,total_yardage
 14ba3b73-c545-4b99-9074-280a665d8fb7,palmetto,Palmetto,,5256
 14ba3b73-c545-4b99-9074-280a665d8fb7,skidaway,Skidaway,,3786
 14ba3b73-c545-4b99-9074-280a665d8fb7,tournament,Tournament,,6587
+17c86ee1-9b5f-437a-8d63-b155607f0455,blue,Blue,blue,6428
+17c86ee1-9b5f-437a-8d63-b155607f0455,gold,Gold,gold,5105
+17c86ee1-9b5f-437a-8d63-b155607f0455,red,Red,red,5003
+17c86ee1-9b5f-437a-8d63-b155607f0455,white,White,white,5902
+1d566ace-0e14-4ea0-82a5-9a8af4009eef,blue,Blue,blue,6802
+1d566ace-0e14-4ea0-82a5-9a8af4009eef,grey,Grey,gray,5870
+1d566ace-0e14-4ea0-82a5-9a8af4009eef,red,Red,red,5008
+1d566ace-0e14-4ea0-82a5-9a8af4009eef,ross,Ross,,6437
+1d566ace-0e14-4ea0-82a5-9a8af4009eef,white,White,white,6260
+1d566ace-0e14-4ea0-82a5-9a8af4009eef,yellow,Yellow,yellow,5573
 1f40fc1a-8cd7-4509-8eec-021237bd7c52,blue,Blue,blue,4896
 1f40fc1a-8cd7-4509-8eec-021237bd7c52,family-blue,Family Blue,blue,3044
 1f40fc1a-8cd7-4509-8eec-021237bd7c52,family-gold,Family Gold,gold,3819
@@ -36,6 +51,10 @@ course_id,tee_key,name,color,total_yardage
 2283784f-484a-45a2-b6e1-7d5ab5366c1f,black,Black,black,3842
 2283784f-484a-45a2-b6e1-7d5ab5366c1f,red,Red,red,2834
 2283784f-484a-45a2-b6e1-7d5ab5366c1f,white,White,white,3397
+25991f9c-1537-4a29-b69f-ad673cdd3e84,blue,Blue,blue,6643
+25991f9c-1537-4a29-b69f-ad673cdd3e84,gold,Gold,gold,5453
+25991f9c-1537-4a29-b69f-ad673cdd3e84,red,Red,red,4811
+25991f9c-1537-4a29-b69f-ad673cdd3e84,white,White,white,6039
 277dbbd0-4336-40f9-b965-4f9d2e2209be,championship,Championship,,6904
 277dbbd0-4336-40f9-b965-4f9d2e2209be,club,Club,,6125
 277dbbd0-4336-40f9-b965-4f9d2e2209be,island,Island,,4558
@@ -73,6 +92,11 @@ course_id,tee_key,name,color,total_yardage
 3e82d853-cb2c-47c3-93d7-f7a3ecbf8e90,green,Green,green,5502
 3e82d853-cb2c-47c3-93d7-f7a3ecbf8e90,red,Red,red,6459
 3e82d853-cb2c-47c3-93d7-f7a3ecbf8e90,white,White,white,6155
+50be150d-2a38-432f-8c1c-4a059d13e7e7,black,Black,black,6654
+50be150d-2a38-432f-8c1c-4a059d13e7e7,blue,Blue,blue,6485
+50be150d-2a38-432f-8c1c-4a059d13e7e7,green,Green,green,5427
+50be150d-2a38-432f-8c1c-4a059d13e7e7,red,Red,red,5284
+50be150d-2a38-432f-8c1c-4a059d13e7e7,white,White,white,5997
 533c41d3-471b-48d8-8bf9-a766fc91eb77,championship,Championship,,6774
 533c41d3-471b-48d8-8bf9-a766fc91eb77,green,Green,green,4869
 533c41d3-471b-48d8-8bf9-a766fc91eb77,jones,Jones,,6142
@@ -88,6 +112,8 @@ course_id,tee_key,name,color,total_yardage
 5ae0e413-4846-470c-bb2a-f2fdf2c64068,red,Red,red,5187
 5ae0e413-4846-470c-bb2a-f2fdf2c64068,silver,Silver,silver,6428
 5ae0e413-4846-470c-bb2a-f2fdf2c64068,white,White,white,6246
+6075ecaf-39e5-4e64-9125-d9836552992a,red-red,Red-Red,red,2520
+6075ecaf-39e5-4e64-9125-d9836552992a,white-blue,White-Blue,,2944
 61394d40-f58d-4ea5-88c9-daf29f250170,black,Black,black,6759
 61394d40-f58d-4ea5-88c9-daf29f250170,blue,Blue,blue,6272
 61394d40-f58d-4ea5-88c9-daf29f250170,green,Green,green,5400
@@ -128,6 +154,16 @@ course_id,tee_key,name,color,total_yardage
 83ee3678-ef0d-4073-aa3e-bb4a633b6ffc,green,Green,green,5756
 83ee3678-ef0d-4073-aa3e-bb4a633b6ffc,red,Red,red,6476
 83ee3678-ef0d-4073-aa3e-bb4a633b6ffc,white,White,white,6220
+866535f3-ba43-473d-a7cb-8b783371b2aa,back,Back,,7781
+866535f3-ba43-473d-a7cb-8b783371b2aa,black,Black,black,4713
+866535f3-ba43-473d-a7cb-8b783371b2aa,blue,Blue,blue,6461
+866535f3-ba43-473d-a7cb-8b783371b2aa,gold,Gold,gold,5221
+866535f3-ba43-473d-a7cb-8b783371b2aa,green,Green,green,7257
+866535f3-ba43-473d-a7cb-8b783371b2aa,white,White,white,5893
+8bf2ade1-ae70-440e-990d-e172e6fccebb,blue,Blue,blue,6025
+8bf2ade1-ae70-440e-990d-e172e6fccebb,red,Red,red,4760
+8bf2ade1-ae70-440e-990d-e172e6fccebb,ross,Ross,,6418
+8bf2ade1-ae70-440e-990d-e172e6fccebb,white,White,white,5471
 8c39513f-f8e6-45b1-be8d-0ce7f7714c19,blue,Blue,blue,6423
 8c39513f-f8e6-45b1-be8d-0ce7f7714c19,red,Red,red,4982
 8c39513f-f8e6-45b1-be8d-0ce7f7714c19,white,White,white,6181
@@ -136,10 +172,27 @@ course_id,tee_key,name,color,total_yardage
 8e92a428-3d95-43ff-aa3d-f00bab973ceb,gold,Gold,gold,6384
 8e92a428-3d95-43ff-aa3d-f00bab973ceb,green,Green,green,5182
 8e92a428-3d95-43ff-aa3d-f00bab973ceb,white,White,white,5662
+93016708-c483-4500-b152-70d9e0ba99c1,blue,Blue,blue,6159
+93016708-c483-4500-b152-70d9e0ba99c1,silver,Silver,silver,5161
+93016708-c483-4500-b152-70d9e0ba99c1,white,White,white,6002
+957ce77d-12be-49a9-843f-27034ea38025,forward-tee-1-black,Forward Tee 1 (Black),black,2988
+957ce77d-12be-49a9-843f-27034ea38025,forward-tee-2-gold,Forward Tee 2 (Gold),gold,4017
+99b33955-1cb8-4d41-b8aa-10556eb97d10,black,Black,black,7050
+99b33955-1cb8-4d41-b8aa-10556eb97d10,blue,Blue,blue,6598
+99b33955-1cb8-4d41-b8aa-10556eb97d10,gold,Gold,gold,5860
+99b33955-1cb8-4d41-b8aa-10556eb97d10,red,Red,red,4975
+99b33955-1cb8-4d41-b8aa-10556eb97d10,white,White,white,6235
 a32e7029-a619-4c3e-bb5e-be14472afbd9,black,Black,black,6700
 a32e7029-a619-4c3e-bb5e-be14472afbd9,blue,Blue,blue,6253
 a32e7029-a619-4c3e-bb5e-be14472afbd9,red,Red,red,5352
 a32e7029-a619-4c3e-bb5e-be14472afbd9,white,White,white,5837
+acc7076b-d522-4e8a-9973-3878644358ec,black,Black,black,7200
+acc7076b-d522-4e8a-9973-3878644358ec,blue,Blue,blue,6650
+acc7076b-d522-4e8a-9973-3878644358ec,gold,Gold,gold,5720
+acc7076b-d522-4e8a-9973-3878644358ec,red,Red,red,4931
+acc7076b-d522-4e8a-9973-3878644358ec,red-green,Red/Green,,5162
+acc7076b-d522-4e8a-9973-3878644358ec,tournament,Tournament,,7500
+acc7076b-d522-4e8a-9973-3878644358ec,white,White,white,6176
 af553a32-6562-426d-b54f-898c2d52baa4,blue,Blue,blue,6219
 af553a32-6562-426d-b54f-898c2d52baa4,gold,Gold,gold,6531
 af553a32-6562-426d-b54f-898c2d52baa4,orange,Orange,orange,2906
@@ -156,6 +209,11 @@ b73ca2f9-d8a7-4185-9602-7a25db318656,tournament,Tournament,,6500
 b8700025-af77-4e8d-8c5b-7fa6af2e1cbc,blue,Blue,blue,6539
 b8700025-af77-4e8d-8c5b-7fa6af2e1cbc,silver,Silver,silver,5545
 b8700025-af77-4e8d-8c5b-7fa6af2e1cbc,white,White,white,6260
+c22c5cfb-ec98-47b6-80b7-288152661a77,five-arrowheads,Five Arrowheads,,7394
+c22c5cfb-ec98-47b6-80b7-288152661a77,four-arrowheads,Four Arrowheads,,6994
+c22c5cfb-ec98-47b6-80b7-288152661a77,one-arrowhead,One Arrowhead,,5051
+c22c5cfb-ec98-47b6-80b7-288152661a77,three-arrowheads,Three Arrowheads,,6445
+c22c5cfb-ec98-47b6-80b7-288152661a77,two-arrowheads,Two Arrowheads,,5887
 c9bd6abb-fe1e-48f2-b9a5-67c7ca7b679f,black,Black,black,
 c9bd6abb-fe1e-48f2-b9a5-67c7ca7b679f,red,Red,red,
 d9def0ae-383c-47c9-8b78-d99d1521344e,blue,Blue,blue,6281
@@ -166,6 +224,10 @@ e50ee3c6-aff5-43bc-b03c-c5d90c766dae,black,Black,black,5163
 e50ee3c6-aff5-43bc-b03c-c5d90c766dae,blue,Blue,blue,6019
 e50ee3c6-aff5-43bc-b03c-c5d90c766dae,red,Red,red,4642
 e50ee3c6-aff5-43bc-b03c-c5d90c766dae,white,White,white,5649
+e7f3aaea-891a-48ef-9f7b-c0701b95ec5f,black,Black,black,6706
+e7f3aaea-891a-48ef-9f7b-c0701b95ec5f,blue,Blue,blue,6226
+e7f3aaea-891a-48ef-9f7b-c0701b95ec5f,green,Green,green,4905
+e7f3aaea-891a-48ef-9f7b-c0701b95ec5f,white,White,white,5545
 f5447a81-16ca-4bcb-88f7-ad8d5dc7ab64,blue,Blue,blue,6523
 f5447a81-16ca-4bcb-88f7-ad8d5dc7ab64,green,Green,green,5412
 f5447a81-16ca-4bcb-88f7-ad8d5dc7ab64,red,Red,red,5100

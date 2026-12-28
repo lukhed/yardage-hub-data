@@ -10,6 +10,13 @@ course_id,tee_key,gender,par,rating,slope
 0b673ace-26b5-40f8-b0ab-da53b9ea45bf,players-club,,72,68.6,122
 0b673ace-26b5-40f8-b0ab-da53b9ea45bf,tournament,,72,71.8,127
 0b673ace-26b5-40f8-b0ab-da53b9ea45bf,tournament-players,,72,70.8,126
+12ef747b-3dc5-46f2-a01f-32c705c27eff,blue,M,71,73.3,133
+12ef747b-3dc5-46f2-a01f-32c705c27eff,gold,F,71,74.5,134
+12ef747b-3dc5-46f2-a01f-32c705c27eff,gold,M,71,69.1,124
+12ef747b-3dc5-46f2-a01f-32c705c27eff,red,F,72,72.2,129
+12ef747b-3dc5-46f2-a01f-32c705c27eff,red,M,72,66.9,118
+12ef747b-3dc5-46f2-a01f-32c705c27eff,white,F,71,78.0,144
+12ef747b-3dc5-46f2-a01f-32c705c27eff,white,M,71,71.3,130
 295c7160-f79e-4498-80c4-41bab69e72bf,blue,,72,74.8,132
 295c7160-f79e-4498-80c4-41bab69e72bf,plates,,72,76.0,134
 295c7160-f79e-4498-80c4-41bab69e72bf,red,F,72,75.3,133
@@ -34,3 +41,10 @@ course_id,tee_key,gender,par,rating,slope
 6cfcac17-b9df-42db-8f07-2ef9037191e4,tiburon,,72,76.1,142
 6cfcac17-b9df-42db-8f07-2ef9037191e4,tournament,,72,74.3,138
 6cfcac17-b9df-42db-8f07-2ef9037191e4,tournament-players,,72,73.3,137
+748649ac-1afa-4127-b69d-bef06076a4d4,blue,M,72,74.5,140
+748649ac-1afa-4127-b69d-bef06076a4d4,gold,F,72,75.5,137
+748649ac-1afa-4127-b69d-bef06076a4d4,gold,M,72,69.8,127
+748649ac-1afa-4127-b69d-bef06076a4d4,red,F,72,73.1,126
+748649ac-1afa-4127-b69d-bef06076a4d4,red,M,72,66.6,118
+748649ac-1afa-4127-b69d-bef06076a4d4,white,F,72,78.4,141
+748649ac-1afa-4127-b69d-bef06076a4d4,white,M,72,72.0,132

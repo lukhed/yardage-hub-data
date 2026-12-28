@@ -7,9 +7,10 @@
 - [Data coverage dashboard](https://lukeheide.com/sports/yardage-hub/coverage)
 - [Get help](#get-help): stuck, or found a bug?
 
-Open golf course data for **16,000+ US courses**, free to use under the
-[Open Database License](#license). Every course has a location. Many also have contact details
-and pars for each hole. A growing number have full scorecards: tees, ratings, slopes, and
+yardage-hub is a **free golf course API** and open dataset: **16,000+ US courses**, free to use
+under the [Open Database License](#license). A [free key](https://loopdiaries.com/developers#key)
+gives 1,000 API calls a day, no card needed. Every course has a location. Many also have
+contact details and pars for each hole. A growing number have full scorecards: tees, ratings, slopes, and
 hole-by-hole yardages.
 
 This repo is a weekly snapshot of the yardage-hub database, as plain CSV files you can open in a
@@ -40,7 +41,7 @@ If it's about your key, send only its first few characters, never the whole key.
 
 ## How complete is the data
 
-Of **16,405 golf courses** in the 2026-12-21 snapshot, **62%** have a website, **38%** have their holes and pars, and **9%** have a scorecard. Every measure, by state and region, and how it's grown: the [coverage dashboard](https://lukeheide.com/sports/yardage-hub/coverage).
+Of **16,575 golf courses** in the 2026-12-28 snapshot, **63%** have a website, **43%** have their holes and pars, and **11%** have a scorecard. Every measure, by state and region, and how it's grown: the [coverage dashboard](https://lukeheide.com/sports/yardage-hub/coverage).
 
 ## Download
 

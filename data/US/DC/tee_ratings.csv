@@ -5,6 +5,9 @@ course_id,tee_key,gender,par,rating,slope
 6e386683-440b-4952-9208-ffcbf0494274,royal,,72,,
 6e386683-440b-4952-9208-ffcbf0494274,wake-robin,,72,,
 6e386683-440b-4952-9208-ffcbf0494274,white,,72,,
+737648bb-d682-4025-8779-ce9db81ffc3e,red,,50,,
+737648bb-d682-4025-8779-ce9db81ffc3e,white,,50,,
+737648bb-d682-4025-8779-ce9db81ffc3e,yellow,,50,,
 b1b8e099-6bfa-4246-9647-3e5529a596ad,blue-family,,34,,
 b1b8e099-6bfa-4246-9647-3e5529a596ad,gold-family,,34,,
 b1b8e099-6bfa-4246-9647-3e5529a596ad,red,,34,32.5,104

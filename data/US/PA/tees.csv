@@ -1,4 +1,8 @@
 course_id,tee_key,name,color,total_yardage
+2080ffc8-e7aa-42f4-b64c-1263ec7ba589,blue,Blue,blue,
+2080ffc8-e7aa-42f4-b64c-1263ec7ba589,red,Red,red,
+2080ffc8-e7aa-42f4-b64c-1263ec7ba589,white,White,white,
+2080ffc8-e7aa-42f4-b64c-1263ec7ba589,yellow,Yellow,yellow,
 208385f3-e02b-40c1-97de-6e4cce8d1143,epic,Epic,gray,7103
 208385f3-e02b-40c1-97de-6e4cce8d1143,feudal,Feudal,gold,5708
 208385f3-e02b-40c1-97de-6e4cce8d1143,medieval,Medieval,black,6681

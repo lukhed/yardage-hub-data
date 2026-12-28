@@ -2,13 +2,13 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 0015662a-5594-4651-bee4-012ef3c3910a,way/40514942,Cream Ridge Golf Course,,course,,,active,,,,,,https://www.creamridgegolfcourse.com/,,,,Cream Ridge,NJ,08514,US,40.144023,-74.5418483,2026-11-02T20:46:00Z
 004a6b72-473d-4fd0-ae0e-501478bee541,node/10100433578,InHome Golf,,course,,,active,,,,,+1 800-557-5859,https://inhomegolf.com/home-golf-simulator-new-jersey,,,1000 Wall Street West,Lyndhurst,NJ,07071,US,40.8069248,-74.1058254,2026-10-11T13:29:32Z
 0067b56c-39d4-4223-9d02-ed16955c4415,relation/222290,Montclair Golf Club,,course,,,active,,,,,+1-973-239-1800,https://montclairgolfclub.org/,,,25 Prospect Avenue,West Orange,NJ,07052,US,40.8197113,-74.244706,2026-11-01T20:38:46Z
-007053c4-0c5b-4725-8693-0bd629eeb294,relation/12833568,Valleybrook Golf Club,,course,,,active,,,,,,https://valleybrookgolf.com/,,,200 Golfview Drive,Blackwood,NJ,08012,US,39.8191052,-75.0574452,2026-11-03T18:25:13Z
+007053c4-0c5b-4725-8693-0bd629eeb294,relation/12833568,Valleybrook Golf Club,,course,,,active,18,72,,,,https://valleybrookgolf.com/,,,200 Golfview Drive,Blackwood,NJ,08012,US,39.8191052,-75.0574452,2026-12-24T02:43:08Z
 00789560-7579-4390-8fa6-2015cf5179a3,way/44108513,Orchard Hills Golf Course,,course,,,active,,,,,+1 201 447 3782,https://golfbergencounty.com/,,,404 Paramus Road,Paramus,NJ,07652,US,40.952685,-74.0874103,2026-10-11T13:29:44Z
 03193bb9-5c07-4cb0-b93f-2d4a893a68ad,way/40407371,Medford Lakes Country Club,,course,,,active,,,,,,,,,70 Oak Drive,Medford Lakes,NJ,08055,US,39.8591054,-74.7923713,2026-10-11T15:11:51Z
 037a3768-ceb5-4283-a19a-47f492e3e14b,way/39680490,Maplewood Country Club,,course,,,active,18,71,,,,https://www.maplewoodcountryclub.com/,,,,Maplewood,NJ,07040,US,40.7257138,-74.2804278,2026-11-01T17:09:58Z
 057e4dd3-258d-48ae-a645-7a8c483b6abd,way/54926589,Cape May Golf Club,,course,,,active,18,71,,,,https://www.capemaypar3.com/,,,,Cape May,NJ,08204,US,38.9832827,-74.8923825,2026-11-03T18:26:04Z
 05c35245-97bc-4150-be38-c078bab7e12c,relation/53408,The Links at Brigantine,,course,,,active,18,72,,,,https://www.brigantinegolf.com/,,,,Brigantine,NJ,08203,US,39.4165347,-74.3698978,2026-11-04T18:36:54Z
-05ebfc0f-6c54-4d74-a203-6242010b8dc8,way/40939888,Linwood Country Club,,course,,,active,,,,,,https://www.linwoodcountryclub.com/,,,,Linwood,NJ,08221,US,39.3523807,-74.5609519,2026-11-03T18:26:52Z
+05ebfc0f-6c54-4d74-a203-6242010b8dc8,way/40939888,Linwood Country Club,,course,,,active,,,,,,https://www.linwoodcountryclub.com/,,,,Linwood,NJ,08221,US,39.3523807,-74.5609519,2026-12-24T02:41:11Z
 06e7d218-b0ff-4628-8a6b-75979cdad4f3,node/5742212193,Fox Hollow Golf Club,,course,,,active,,,,,,https://www.foxhollowgc.com/,,,59 Fox Chase Run,Branchburg Township,NJ,08876,US,40.6182581,-74.704865,2026-11-02T20:46:17Z
 0819ea62-2e2b-4cc1-b07b-cb802fa097d5,way/677331775,Royce Brook Golf Club (East Course),,course,,,active,18,72,,,,https://www.roycebrook.com/,,,,Hillsborough,NJ,08844,US,40.5137761,-74.6005472,2026-11-02T20:47:43Z
 08927aa5-e543-48b4-a739-d7002c81e00f,relation/86055,Renaissance Golf Course,,course,,,active,18,63,,,,https://www.renaissancegolfcourse.com,https://www.renaissancegolfcourse.com/copy-of-pro-shop,,,Manchester Township,NJ,08759,US,40.042368,-74.2678487,2026-12-03T08:46:13Z
@@ -19,7 +19,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 0c2ec2a5-b6a9-4558-bfbf-66e4fa003ae4,way/40321107,,,course,,,active,9,38,,,,,,,,,NJ,,US,39.8234744,-75.1694062,2026-10-11T13:29:39Z
 0d8c6c98-1e25-40ea-9817-d1e554e9c179,way/29018535,B L England Golf Course,,course,,,active,,,,,,,,,,Marmora,NJ,08223,US,39.2839424,-74.634028,2026-10-11T15:11:49Z
 0db4a6b6-ecbf-4cb8-b7d4-94c010c95fb6,way/40137081,Former Green Brook Country Club,,course,,,active,,,,,,,,,,Caldwell,NJ,07006,US,40.8670778,-74.2709363,2026-10-11T15:11:51Z
-122d5f12-0475-44e8-b73d-53f39c592c4e,relation/10889403,Darlington,,course,,,active,18,,,,,https://golfbergencounty.com/our-courses,,,,Mahwah,NJ,07430,US,41.059874,-74.1747899,2026-10-11T15:06:49Z
+122d5f12-0475-44e8-b73d-53f39c592c4e,relation/10889403,Darlington,,course,,,active,18,72,,,,https://golfbergencounty.com/our-courses,https://golfbergencounty.com/images/darlington-golf-scorecard.png,,,Mahwah,NJ,07430,US,41.059874,-74.1747899,2026-12-22T22:21:48Z
 12507f8e-1d9f-40ec-b878-3f85fd101533,relation/238463,,,course,,,active,,,,,,,,,,,NJ,,US,40.0336844,-74.5680541,2026-10-11T15:12:30Z
 12ab4a47-73a6-40c7-9aaf-b33d7dbe4b1b,way/40375147,Pinchbrook Golf Course,,course,,,active,18,65,,,+1-973-377-2039,https://www.pinchbrookgc.com/,https://www.pinchbrookgc.com/the-course/,,234 Ridgedale Avenue,Florham Park,NJ,07932,US,40.7961435,-74.3874112,2026-12-03T08:46:14Z
 13738808-c974-4e84-af71-352d4b23a126,way/1155294136,Running Deer Golf Club,,course,,,active,18,72,,,,https://runningdeergolfclub.com/,,,,Elmer,NJ,08318,US,39.5269676,-75.1341728,2026-11-03T18:24:50Z
@@ -42,8 +42,8 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 1cfb6fcc-f76d-4920-9998-4faab2dec7d4,way/40162040,,,course,,,active,,,,,,,,,,,NJ,,US,40.1866283,-74.1534997,2026-10-11T15:06:03Z
 1d87ab74-14dc-4be4-9482-14461daf7f16,way/40139379,Willis Athletics Training Center at Raritan Golf Range,,practice,,,active,,,,,,,,,101 Orlando Drive,Raritan,NJ,08869,US,40.5656352,-74.6268926,2026-10-11T15:11:51Z
 1e06008f-5668-4ff3-a007-f8b8bcc8fb80,way/26697055,Greate Bay Resort and Country Club,,course,,,active,18,,,,,,,,,Somers Point,NJ,08244,US,39.3149243,-74.61184,2026-10-11T15:11:49Z
-1e21ff25-611a-42e2-a673-0b813d54598e,way/40419138,,,course,,,active,18,70,,,+1 908 526 0010,https://www.foxhollowgc.com/,,,,,NJ,,US,40.6170399,-74.7055352,2026-10-11T15:11:51Z
-1e608dbc-f12c-41a5-9ce9-130380730cf4,way/27342467,Springdale Golf Club,,course,,,active,,,,,,https://www.springdalegc.org/,,,1895 Clubhouse Drive,Princeton,NJ,08540,US,40.338003,-74.6610287,2026-11-02T20:48:27Z
+1e21ff25-611a-42e2-a673-0b813d54598e,way/40419138,Fox Hollow Golf Club,,course,,,active,18,70,,,+1 908 526 0010,https://www.foxhollowgc.com/,https://www.foxhollowgc.com/golf/course,,,,NJ,,US,40.6170399,-74.7055352,2026-12-22T22:42:24Z
+1e608dbc-f12c-41a5-9ce9-130380730cf4,way/27342467,Springdale Golf Club,,course,,,active,18,71,,,,https://www.springdalegc.org/,,,1895 Clubhouse Drive,Princeton,NJ,08540,US,40.338003,-74.6610287,2026-12-24T02:40:59Z
 1eb9a269-def7-4971-803a-4a2ee0f1f27d,way/28571097,Harbor Pines Golf Club,,course,,,active,,,,,,https://www.harborpines.com/,,,,Egg Harbor Township,NJ,08234,US,39.3486908,-74.6185804,2026-11-03T18:26:48Z
 1efc9ef5-3214-4398-9eae-efecc6fcdc66,relation/233270,,,course,,,active,18,,,,,,,,,,NJ,,US,39.5132007,-74.8867159,2026-10-11T15:12:30Z
 22a40e85-18ed-4fe8-bb86-4cfb93ba6e52,way/26697046,Seaview Golf Club Pines Course,,course,,,active,18,71,,,,https://www.seaviewgolf.com/,,,,Absecon,NJ,08205,US,39.4490167,-74.4806497,2026-11-04T18:36:49Z
@@ -80,13 +80,13 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 3be65397-23ad-4c0b-a169-f04958eaa225,way/55327296,Cascades Golf Club,,course,,,active,,,,,,,,,,Hamburg,NJ,07419,US,41.1593783,-74.5529165,2026-10-11T15:11:55Z
 3c017629-6032-476f-8cfe-d5613f4577e3,way/44108723,The Ridgewood Country Club,,course,,,active,18,71,,,+1 201-599-3900,https://www.rcc1890.com/,,,96 West Midland Avenue,Paramus,NJ,07652,US,40.942722,-74.079312,2026-10-11T15:11:53Z
 3c42164a-3989-461e-8bc4-ca620d02b35f,way/427306875,,,course,,,active,,,,,,,,,,,NJ,,US,40.7682959,-74.3813099,2026-10-11T15:06:28Z
-3ef63f1d-0b34-4e7c-b492-54901f217343,way/39680724,Cobblestone Creek Country Club,,course,,,active,18,,,,+1 609 896 0259,https://www.greenacres.club/,,,2170 Lawrence Road,Lawrence Township,NJ,08648,US,40.2803213,-74.72528,2026-10-11T15:11:51Z
+3ef63f1d-0b34-4e7c-b492-54901f217343,way/39680724,Cobblestone Creek Country Club,,course,,,active,18,,,,+1-609-896-0259,https://www.greenacres.club/,,,2170 Lawrence Road,Lawrence Township,NJ,08648,US,40.2803213,-74.72528,2026-12-24T02:41:11Z
 3eff232c-7ca2-4b11-ae49-9bae1e5342e1,way/40165253,,,course,,,active,,,,,,,,,,,NJ,,US,40.7935904,-74.3581129,2026-10-11T15:11:51Z
 3f04c990-07be-41d3-975e-ae3d7ec6ea12,way/40136694,Francis Byrne Golf Course,,course,,,active,,,,,+1 973 736 2306,https://www.essexcountyparks.org/golf/francis-byrne-golf-course,,,Pleasant Valley Way,West Orange,NJ,07052,US,40.787813,-74.2687409,2026-10-11T15:11:51Z
 418050f0-3392-4d63-aa9a-e615fb780c68,way/40369688,Navesink Country Club,,course,,,active,,,,,,https://navesinkcc.com/,,,,Red Bank,NJ,07701,US,40.3727869,-74.06224,2026-11-02T20:47:09Z
 42d9f9a8-7be8-4f59-aaec-b35b9771e7ba,way/41915398,Walkhill Golf Club Franklin,,course,,,active,,,,,,,,,34 Maple Road,Franklin,NJ,07416,US,41.1129172,-74.5951343,2026-10-11T15:11:53Z
 44f47a0f-9850-453d-8e28-c12f91b2d79b,way/40149863,,,course,,,active,18,,,,,,,,,,NJ,,US,40.2221868,-74.3766328,2026-10-11T15:11:51Z
-45c071b1-5144-4336-8aed-74a1cdc432e0,way/42062157,Architects Golf Club,,course,,,active,,,,,,https://www.thearchitectsclub.com/,,,,Phillipsburg,NJ,08865,US,40.7098436,-75.1477847,2026-11-04T18:37:47Z
+45c071b1-5144-4336-8aed-74a1cdc432e0,way/42062157,Architects Golf Club,,course,,,active,18,,,,,https://www.thearchitectsclub.com/,,,,Phillipsburg,NJ,08865,US,40.7098436,-75.1477847,2026-12-24T02:41:11Z
 463072fc-0009-4e66-8f47-74f61bf3e791,relation/12621210,Greenbriar Woodlands Golf Club,,course,,,active,,,,,,https://www.greenbriarwoodlands.com/,,,,Toms River,NJ,08755,US,40.0302051,-74.193279,2026-11-04T18:36:21Z
 464353bd-f066-48fb-8bf3-5263cba3646c,way/39681185,Canoe Brook Country Club North Course,,course,,,active,,,,,,https://www.canoebrook.org/,,,,Short Hills,NJ,07078,US,40.7382251,-74.3561175,2026-11-01T17:09:13Z
 46f1e16a-a14a-4d5e-8f9a-361695ff4c6b,way/713832729,Bel-Aire Golf Course,,course,,,active,,,,,,http://www.belairegolfcourse.com/,,,,Belmar,NJ,07719,US,40.153198,-74.0918664,2026-11-03T18:22:37Z
@@ -101,17 +101,17 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 4e6bbb9d-106d-4209-ba90-24f19e74578a,relation/223730,Ash Brook Golf Course,,course,,,active,18,72,,,+1 907 756 0414,https://www.ashbrookgolfcourse.com/,https://www.ashbrookgolfcourse.com/scorecard-layout/,,1210 Raritan Road,Scotch Plains,NJ,07076,US,40.6103911,-74.3661357,2026-12-03T08:46:06Z
 4ea0829c-5c98-43ae-bbf4-d04db5c94d1b,way/28571068,Ballamor Golf Club,,course,,,active,18,72,,,,,,,,Egg Harbor Township,NJ,08234,US,39.3775733,-74.6526987,2026-10-11T15:11:49Z
 4f1e66c6-23de-44fd-8708-ee4c1d7a1591,way/40998504,Atlantic City Golf Club,,course,,,active,18,,,,,,,,,Northfield,NJ,08225,US,39.3674028,-74.542582,2026-10-11T15:06:05Z
-4f38c9a5-9774-4f89-9b52-b0f310a814a8,relation/276870,,,course,,,active,,,,,,,,,,,NJ,,US,40.4668444,-74.8670539,2026-10-11T13:31:18Z
+4f38c9a5-9774-4f89-9b52-b0f310a814a8,relation/276870,Copper Hill Country Club,,course,,,active,,,,,,https://www.copperhillcc.com/,,,,,NJ,,US,40.4668444,-74.8670539,2026-12-25T17:42:25Z
 526493e8-ce32-4a05-adfc-1c119115641e,way/934105967,,,course,,,active,,,,,,,,,,,NJ,,US,40.351246,-74.0945022,2026-10-11T15:12:23Z
 526bf82e-c453-4b24-907e-692c03d8c75a,node/12006507319,Old Bridge Golf Club at Rose-Lambertson,,course,,,active,18,71,,,,https://www.obnjgolf.com/,https://www.obnjgolf.com/scorecard/,,157 Lambertson Road,Matawan,NJ,07747,US,40.418108,-74.2743096,2026-12-02T05:46:10Z
-538e0021-71b4-471e-9c63-11c15205eed4,way/40180579,Cranbury Golf Club,,course,,,active,,,,,,https://www.cranburygolf.com/,,,,Princeton Junction,NJ,08550,US,40.2810735,-74.593743,2026-11-02T20:45:56Z
+538e0021-71b4-471e-9c63-11c15205eed4,way/40180579,Cranbury Golf Club,,course,,,active,18,71,,,+1-609-799-0341,https://www.cranburygolf.com/,,,49 Southfield Road,West Windsor,NJ,08550,US,40.2810735,-74.593743,2026-12-24T02:41:11Z
 53f9bde7-2e0c-49c6-ad35-7eab534fa13c,way/40407200,,,course,,,active,,,,,,,,,,,NJ,,US,39.7947988,-75.0095506,2026-10-11T15:11:51Z
-551df563-b144-4bcc-b252-bb57ead642f2,way/1434075248,First Tee Course,,course,,,active,,,,,,,,,,Lakewood,NJ,08701,US,40.0906306,-74.1884287,2026-10-11T15:12:29Z
+551df563-b144-4bcc-b252-bb57ead642f2,way/1434075248,First Tee Course,,course,,,active,,,,,,,,,,Lakewood,NJ,08701,US,40.0906306,-74.1884287,2026-12-24T02:42:33Z
 57598f8f-e769-4638-98b3-d57017de6df9,relation/3956372,Farmstead Golf and Country club,,course,,,active,18,71,,,,https://www.farmsteadgolf.com/,,,88 Lawrence Road,Lafayette,NJ,07848,US,41.0518831,-74.7035606,2026-11-04T18:38:11Z
 57c93dab-79c2-4acf-ad22-be7a15128532,way/713872715,Fiddler's Elbow Country Club,,course,,,active,,,,,+1 908-439-2123,https://www.fiddlerselbowcc.com/,,,811 Rattlesnake Bridge Road,Bedminster,NJ,07921,US,40.6411721,-74.7322219,2026-10-11T15:12:21Z
 58437f9d-be84-4e53-ab24-8a9cd594352b,way/40331562,Indian Spring Country Club,,course,,,active,18,70,,,,https://www.indianspringgolf.com/,,,,Marlton,NJ,08053,US,39.8813612,-74.8905335,2026-11-03T18:23:54Z
 5a0947fc-ac1d-42b0-b458-69dbd11469d1,way/44108676,Paramus Golf Course,,course,,,active,18,71,,,+1-201-447-6079,https://www.paramusgolfcourse.com/,https://irp.cdn-website.com/ff45c381/files/uploaded/239336-scorecard-proof-31021.pdf,,314 Paramus Road,Paramus,NJ,07652,US,40.9461081,-74.088453,2026-12-03T05:39:41Z
-5a248af4-cb30-4e4d-abfe-1f0d29b57bb1,way/39854038,TPC Jasna Polana,,course,,,active,,,,,,,,,,Princeton,NJ,08540,US,40.3346243,-74.695527,2026-10-11T13:29:39Z
+5a248af4-cb30-4e4d-abfe-1f0d29b57bb1,way/39854038,TPC Jasna Polana,,course,,,active,18,72,,,,,,,,Princeton,NJ,08540,US,40.3346243,-74.695527,2026-12-24T02:41:11Z
 5a304335-156b-4dcc-96a9-c2fb1834cc23,way/39835869,Baltusrol Golf Club,,facility,,,active,18,72,,,,https://www.baltusrol.org/,,,201 Shunpike Road,Springfield,NJ,07081,US,40.6983726,-74.3334465,2026-12-14T00:33:36Z
 5b0135ce-4650-4b69-a830-4ae3d39008a9,way/42059008,,,course,,,active,,,,,,,,,,,NJ,,US,40.6045367,-75.1096731,2026-10-11T15:11:53Z
 5b9612a9-09e2-4695-878c-ad64836e5132,way/39681930,Deal Golf and Country Club,,course,,,active,,,,,,https://www.dealcountryclub.com/,,,1 Golf Lane,Deal,NJ,07723,US,40.2467193,-74.0123503,2026-11-02T20:46:01Z
@@ -121,7 +121,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 5e5cbfd3-1c4d-498d-8136-a439fcd05f2e,way/1135332962,Willow Course,,course,,private,active,,,,,,,,,,Manchester Township,NJ,08759,US,40.0164955,-74.2766979,2026-10-11T15:12:24Z
 5e79214f-557f-44c4-ac65-952183f289b8,way/40718321,Shark River Golf Course,,course,,,active,18,71,,,+1-732-922-4141,https://www.monmouthcountyparks.com/page.aspx?Id=2584,https://www.co.monmouth.nj.us/documents/129/Shark-River-Golf-Course-Scorecard-2023-Web.pdf,,320 Old Corlies Avenue,Neptune,NJ,07753,US,40.2011373,-74.0585134,2026-12-03T08:46:07Z
 5f215b07-8a8c-48ec-881e-5249e4f424d8,way/39648240,Knickerbocker Country Club,,course,,,active,,,,,+1 201-568-1460,https://www.knickerbocker.cc/,,,188 Knickerbocker Road,Tenafly,NJ,07670,US,40.9163938,-73.9837727,2026-10-11T15:06:03Z
-605a092b-c5ce-43c6-88b3-701c68fdebbd,way/39830610,Ramsey Golf and Country Club,,course,,,active,,,,,,https://www.ramseycountryclub.com/,,,,Ramsey,NJ,07446,US,41.0505173,-74.133723,2026-11-02T20:44:50Z
+605a092b-c5ce-43c6-88b3-701c68fdebbd,way/39830610,Ramsey Golf and Country Club,,course,,,active,,,,,,https://www.ramseycountryclub.com/,,,,Ramsey,NJ,07446,US,41.0502142,-74.133723,2026-12-24T02:41:11Z
 60ac552e-b820-416d-85e5-a54e76d79c64,relation/21375375,Canoe Brook Country Club,,course,,,active,,,,,,https://www.canoebrook.org/,,,1108 Morris Turnpike,Summit,NJ,07901,US,40.7357467,-74.3581944,2026-10-11T13:31:51Z
 63597867-f29a-4b5c-b86e-099f27dc4191,way/40512889,,,course,,,active,,,,,,,,,,,NJ,,US,40.1155399,-74.6921818,2026-10-11T15:11:51Z
 640de7bf-7405-44d7-bbcc-81b112fadba3,way/40136692,Essex County Country Club,,course,,,active,,,,,+1 973 731 1400,https://www.essexcountycc.com/,,,350 Mount Pleasant Avenue,West Orange,NJ,07052,US,40.784233,-74.2620303,2026-10-11T15:06:03Z
@@ -130,15 +130,15 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 6828d8ec-bf0f-4e15-b492-ec67b9c1983c,way/1144889005,Salem Country Club,,course,,,active,,,,,,,,,,Salem,NJ,08079,US,39.5589989,-75.5118214,2026-10-11T13:31:09Z
 6913e748-46f1-478d-b55c-f6cf77642520,relation/10409867,,,course,,,active,,,,,,,,,,,NJ,,US,41.0156105,-74.8282997,2026-10-11T15:12:38Z
 697d60d0-efaf-42c5-bbc8-dbe022b08b30,relation/1268988,Valley Brook Golf Course,,course,,,active,18,70,,,,,,,,Westwood,NJ,07675,US,40.9861092,-74.0005972,2026-10-11T15:12:30Z
-6b15999c-a22b-43e3-be73-435aeb2ad12b,way/40179063,Mattawang Golf Club,,course,,,active,18,72,,,+1-908-281-0778,https://www.mattawang-golf.com/,https://www.mattawang-golf.com/aboutus/scorecard/,,295-303 Township Line Road,Belle Mead,NJ,08502,US,40.4628343,-74.6425737,2026-12-03T08:46:08Z
+6b15999c-a22b-43e3-be73-435aeb2ad12b,way/40179063,Mattawang Golf Club,,course,,,active,18,72,,,+1-908-281-0778,https://www.mattawang-golf.com/,https://www.mattawang-golf.com/aboutus/scorecard/,,295-303 Township Line Road,Belle Mead,NJ,08502,US,40.4628627,-74.6425976,2026-12-24T02:41:11Z
 6c514036-d8c8-4498-8e8d-27a29e203d77,relation/12222102,Little Mill Country Club,,course,,,active,9,35,,,,https://www.littlemill.com/,,,,Marlton,NJ,08053,US,39.8278326,-74.8714213,2026-11-03T18:24:05Z
 6f0d27e0-60c6-417c-ad20-78188c476ca9,way/40540159,Gambler Ridge Golf Club,,course,,,active,18,71,,,,https://gamblerridge.com/,,,,Cream Ridge,NJ,08514,US,40.1321416,-74.5106076,2026-11-02T20:46:21Z
 6f92bf5f-f74d-486c-b0c0-e1d25a78df45,way/39648798,Old Tappan Golf Club,,course,,,active,,,,,,https://oldtappangolf.com/,,,,Westwood,NJ,07675,US,41.0239241,-73.9816857,2026-11-01T17:10:15Z
 6fd4250f-e3d4-4548-ad02-50046f5b782c,way/1553879921,Trout National,,course,,,active,,,,,,https://www.troutnational-thereserve.com/,,,,Vineland,NJ,08361,US,39.4182116,-75.0081119,2026-10-11T15:12:30Z
 704cc078-53fa-460e-8ce7-039147b206bb,way/231765336,Minerals Family Golf Center,,course,,,active,,,,,,,,,,Vernon,NJ,07462,US,41.1800926,-74.5229887,2026-10-11T15:12:03Z
 70701a2b-fe36-4a79-b36a-db992a26c692,relation/227520,Battleground Country Club,,course,,,active,18,71,,,+1 732-462-7575,https://www.battlegroundcc.com/,,,1 Covenhoven Road,Manalapan,NJ,07726,US,40.2632993,-74.3354372,2026-10-11T15:12:30Z
-71ab3840-2d70-4e42-94a2-95c90f2450fa,relation/227731,Galloping Hill Golf Course,,course,,,active,,,,,,https://www.gallopinghillgolfcourse.com/,,,,Kenilworth,NJ,07033,US,40.6851578,-74.2825631,2026-11-02T20:46:20Z
-736adccf-9e40-4591-bc3c-711951f58cff,way/40206829,Hidden Acres golf Course,,course,,,active,9,35,,,+1-973-948-2000,https://hiddenacresgolfnj.com/,,,,Montague,NJ,07827,US,41.2638348,-74.8074694,2026-10-11T15:11:51Z
+71ab3840-2d70-4e42-94a2-95c90f2450fa,relation/227731,Galloping Hill Golf Course,,course,,,active,18,,,,,https://www.gallopinghillgolfcourse.com/,,,,Kenilworth,NJ,07033,US,40.6851578,-74.2825631,2026-12-24T02:42:39Z
+736adccf-9e40-4591-bc3c-711951f58cff,way/40206829,Hidden Acres Golf Course,,course,,,active,9,35,,,+1-973-948-2000,https://hiddenacresgolfnj.com/,,,,Montague,NJ,07827,US,41.2638348,-74.8074694,2026-12-24T02:41:11Z
 73a4939b-35d2-489e-9e09-4a9a942f66b3,way/842875702,,,course,,,active,,,,,,,,,,,NJ,,US,40.0390905,-74.171849,2026-10-11T15:12:23Z
 776f25bf-5a00-435b-b27b-ebb6bfbded2b,way/220048569,Ballyowens Golf Club,,course,,,active,18,72,,,+1-855-977-6473,https://www.crystalgolfresort.com/golf/courses/ballyowen/,https://www.crystalgolfresort.com/sites/default/files/2026-05/Ballyowen-Score-Card-2026-5x5.pdf,,,Franklin,NJ,07416,US,41.1372872,-74.5845985,2026-12-03T08:46:15Z
 77a56c0d-8ce9-4dee-b2e2-70d75f33c606,way/1133908994,,,course,,,active,,,,,,,,,,,NJ,,US,39.5150606,-74.9839106,2026-10-11T13:31:06Z
@@ -158,21 +158,21 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 83d1c769-59bc-4c37-b057-dc9cb674e670,relation/19370694,Eagle Oaks Golf and Country Club,,course,,,active,,,,,,https://www.eagleoaks.com/,,,,Farmingdale,NJ,07727,US,40.2137196,-74.1561225,2026-11-02T20:46:09Z
 85607a97-338c-4b7b-889e-e405c1bf74a9,way/39680642,,,course,,,active,,,,,,,,,,,NJ,,US,40.2294708,-74.0327678,2026-10-11T15:11:51Z
 85969ebf-453d-4156-b308-1ebf5bcb6f8e,way/40161149,Metedeconk National Golf Club,,course,,,active,,,,,,,,,,Jackson,NJ,08527,US,40.1612058,-74.3365209,2026-10-11T15:11:51Z
-878c5eae-3e4f-4d7a-a1b9-306af019d0ce,relation/12184215,Eagle Ridge Golf Club,,course,,,active,9,36,,,,https://www.eagleridgegolf.com/,,,,Lakewood,NJ,08701,US,40.0630225,-74.2505163,2026-11-03T18:26:08Z
+878c5eae-3e4f-4d7a-a1b9-306af019d0ce,relation/12184215,Eagle Ridge Golf Club,,course,,,active,18,72,,,,https://www.eagleridgegolf.com/,,,,Lakewood,NJ,08701,US,40.0630225,-74.2505163,2026-12-24T02:43:08Z
 87bc9140-3204-462c-b566-6344aea73b7f,way/40220034,,,course,,,active,,,,,,,,,,,NJ,,US,40.5791429,-74.8068703,2026-10-11T13:29:39Z
 8c42ad4d-e686-48a0-bbcf-3b2d7c6028ce,way/451650105,Black Oak Golf Club,,course,,,active,,,,,,https://www.blackoakgolfclub.com/,,,,Long Valley,NJ,07853,US,40.8026654,-74.7328557,2026-11-04T18:37:49Z
 8c64eb7d-66ec-47d1-be1a-5268fe9df86e,relation/228290,Beaver Brook Country Club,,course,,,active,,,,,+1 908-735-4200,https://www.beaverbrookcc.com/,,,25 Country Club Drive,Annandale,NJ,08801,US,40.6330006,-74.8955349,2026-10-11T15:12:30Z
 8cb1668d-c8ab-4d7a-8b58-074c8030ef12,relation/233743,Deerwood Country Club,,course,,,active,,,,,,https://www.deerwoodcc.com/,,,,Mount Holly,NJ,08060,US,40.0168761,-74.7933058,2026-11-04T18:35:07Z
 8ceb55a1-4c2f-454d-a14d-c886b54029d5,way/40376254,Somerset Hills Country Club,,course,,,active,18,71,,,,https://www.somersetcc.org/,,,,Bernardsville,NJ,07924,US,40.7225826,-74.5886831,2026-11-02T20:48:08Z
-8de12df8-1465-4dcd-8730-95cee122ad79,way/34414788,Bayonne Golf Club,,course,,,active,18,71,,,,https://www.bayonnegolfclub.com/,,,,Bayonne,NJ,07002,US,40.662977,-74.0962783,2026-11-01T17:09:09Z
+8de12df8-1465-4dcd-8730-95cee122ad79,way/34414788,Bayonne Golf Club,,course,,,active,18,71,,,,https://www.bayonnegolfclub.com/,,,1 LeFante Way,Bayonne,NJ,07002,US,40.662977,-74.096278,2026-12-24T02:41:11Z
 8e39f9a6-14a7-4314-b9ff-e02182b52989,way/40144959,Hominy Hill Golf Course,,course,,,active,18,72,,,,,,,,Colts Neck,NJ,07722,US,40.2741722,-74.2001362,2026-10-11T15:11:51Z
-8eccb066-5913-4f46-9927-59f9410d38ec,way/32432163,Ocean County Golf Course at Forge Pond,,course,,,active,,,,,,,,,,Brick,NJ,08723,US,40.0700612,-74.144706,2026-10-11T15:11:51Z
+8eccb066-5913-4f46-9927-59f9410d38ec,way/32432163,Ocean County Golf Course at Forge Pond,,course,,,active,18,60,,,,,,,,Brick,NJ,08723,US,40.0700612,-74.144706,2026-12-26T14:00:22Z
 904bf715-378f-4d37-9e58-da7722605c73,relation/21145348,Manasquan River Golf Club,,course,,,active,18,72,,,,,,,,Brielle,NJ,08730,US,40.1033157,-74.066769,2026-10-11T15:06:54Z
 90a18273-4bd8-44d1-b727-dc1d996f7129,way/39680283,Shackamaxon Country Club,,course,,,active,18,,,,,https://www.shackamaxoncc.com/,,,100 Tillinghast Turn,Scotch Plains,NJ,07076,US,40.6275663,-74.3517437,2026-10-11T15:11:51Z
 918b065b-8fe5-4580-b1ce-7b49963db6cb,way/1203838132,Trump National Philly,,course,,,active,,,,,,https://www.trumpnationalphiladelphia.com/,,,,Clementon,NJ,08021,US,39.7877747,-75.0051703,2026-11-03T18:25:10Z
 91af99e9-c5fd-47ed-9136-58521d28bc16,way/40333487,Washington Township Municipal Golf Course,,course,,,active,,,,,,,,,197 Fries Mill Road,Blackwood,NJ,08012,US,39.7341517,-75.0506802,2026-10-11T15:11:51Z
-92231633-3ce9-4090-b8ff-131b650c0209,way/39829930,Ramsey Golf and Country Club,,course,,,active,,,,,,https://www.ramseycountryclub.com/,,,,Ramsey,NJ,07446,US,41.048119,-74.1373057,2026-11-02T20:44:51Z
-92295389-0c6b-41e5-9dec-4ef0c67a81e3,relation/270447,Berkshire Valley Golf Course,,course,,,active,,,,,,http://www.golfmorriscounty.com/fees/berkshire-valley-fees.html,,,28 Cozy Lake Road,Jefferson,NJ,07438,US,41.0030444,-74.5122411,2026-10-11T15:12:30Z
+92231633-3ce9-4090-b8ff-131b650c0209,way/39829930,Ramsey Golf and Country Club,,course,,,active,,,,,,https://www.ramseycountryclub.com/,,,,Ramsey,NJ,07446,US,41.048119,-74.1373674,2026-12-24T02:41:11Z
+92295389-0c6b-41e5-9dec-4ef0c67a81e3,relation/270447,Berkshire Valley Golf Course,,course,,,active,18,70,,,,http://www.golfmorriscounty.com/fees/berkshire-valley-fees.html,,,28 Cozy Lake Road,Jefferson,NJ,07438,US,41.0030444,-74.5122411,2026-12-24T02:42:39Z
 92cfefee-a7ec-4687-9a0d-eb0f75762990,way/40164392,Quail Brook Golf Course,,course,,,active,18,72,,,+1-732-560-9199,https://www.quailbrookgolf.com/,,,625 New Brunswick Road,Somerset,NJ,08873,US,40.5148523,-74.514788,2026-10-11T13:29:39Z
 9465791e-9fd0-45cb-8707-a10a63fdad3e,way/231765279,Minerals Family Golf Center,,course,,,active,,,,,,,,,,Vernon,NJ,07462,US,41.1811926,-74.5238404,2026-10-11T15:12:03Z
 94807076-1b0a-42d8-802a-4816116b312e,way/28345662,Ocean County Golf Course at Atlantis,,course,,,active,,,,,,,,,,Tuckerton,NJ,08087,US,39.5803216,-74.3574448,2026-10-11T15:11:49Z
@@ -201,11 +201,11 @@ a5c1d8cf-50f8-4692-b7dc-b4219f14c2ef,way/41775614,Mountain View Golf Course,,cou
 a747a87c-a108-4597-8dd8-3663f87773cf,way/33658436,Rancocas Golf Club,,course,,,active,,,,,,https://www.rancocasgc.com/,,,,Willingboro,NJ,08046,US,40.0164534,-74.8967554,2026-11-03T18:24:38Z
 aa16f546-1181-425a-82bd-ebdcae0929bd,relation/11922099,Bey Lea Golf Course,,course,,,active,,,,,,,,,,Toms River,NJ,08753,US,39.9898813,-74.1905865,2026-10-11T13:31:42Z
 aa2c4590-ff71-461c-bf16-8f340acc69aa,way/40386474,,,course,,,active,,,,,,,,,,,NJ,,US,39.8284626,-74.8663561,2026-10-11T15:06:03Z
-aa805281-80aa-4516-8fc6-bab619c3c262,relation/279301,Knoll Country Club,,course,,,active,,,,,,https://www.knollgolfclub.com/,,,990 Greenbank Road,Boonton,NJ,07005,US,40.8951821,-74.3825925,2026-11-04T18:38:16Z
+aa805281-80aa-4516-8fc6-bab619c3c262,relation/279301,Knoll Country Club,,course,,,active,18,,,,,https://www.knollgolfclub.com/,,,990 Greenbank Road,Boonton,NJ,07005,US,40.8951821,-74.3825925,2026-12-24T02:42:39Z
 aadd7c16-4d45-488b-ab4b-bf28e6594b72,relation/9304038,White Beeches Golf and Country Club,,course,,,active,18,,,,,,,,,Haworth,NJ,07641,US,40.9561765,-74.0070472,2026-10-11T15:12:38Z
 ab5e1b3e-4b33-47f6-97ea-3e3f7a104ad3,relation/18857099,,,practice,,,active,,,,,,,,,,,NJ,,US,40.275839,-74.174422,2026-10-11T15:06:54Z
 abe3a967-9b01-4f79-b977-1134330db187,way/820204638,Pine Valley Country Club,,course,,,active,,,,,,https://pinevalleycountryclub.com/,,,,Clementon,NJ,08021,US,39.7878968,-74.9716827,2026-10-11T15:12:23Z
-ac03a332-3551-42f9-aedb-6286b7a45541,way/41776712,,,course,,,active,,,,,,,,,,,NJ,,US,40.4718015,-74.8495378,2026-10-11T15:11:53Z
+ac03a332-3551-42f9-aedb-6286b7a45541,way/41776712,Heron Glen Golf Course,,course,,,active,18,72,,,+1 809 806 6804,heronglen.com,,,Heron Glen Dr,Ringoes,NJ,08551,US,40.4718015,-74.8495378,2026-12-24T02:41:11Z
 ad370a72-0f9d-461f-92ae-162aaafa75d9,way/40139956,Warrenbrook Golf Course,,course,,,active,,,,,,https://www.warrenbrookgolf.com/,,,,Dunellen,NJ,08812,US,40.6134931,-74.4856133,2026-11-03T18:23:26Z
 ad895031-5826-46d1-8faf-4674fe599543,way/891029292,Deer Run Golf Club,,course,,,active,9,35,,,,https://deerrungolfnj.com/,,,,Towaco,NJ,07082,US,40.9151827,-74.3242158,2026-11-04T18:38:07Z
 add6e017-441c-44e5-ab29-f172595846a4,way/714627861,,,course,,,active,,,,,,,,,,,NJ,,US,39.8484014,-74.8788016,2026-10-11T15:12:21Z
@@ -219,21 +219,22 @@ b1f61990-6fdb-4318-b457-08df30cbf2bb,way/518193862,,,course,,,active,18,71,,,,,,
 b27da343-609e-4916-8c5a-52ec74b5324f,way/39680635,,,course,,,active,,,,,,,,,,,NJ,,US,40.3346971,-74.4705133,2026-10-11T13:29:39Z
 b2939d3f-c619-4313-a645-6ff63e4e41b0,relation/11078349,The Shore Club,,course,,,active,18,72,,,,https://myshoreclub.com/,https://myshoreclub.com/course,,,Cape May Court House,NJ,08210,US,39.0531166,-74.8354174,2026-12-03T08:46:14Z
 b49ec35a-2fc9-428a-8776-077f937b3c0b,way/1102239715,,,course,,,active,,,,,,,,,,,NJ,,US,40.2451786,-74.7683406,2026-10-11T15:12:24Z
-b538aa61-2a9d-451a-82db-74bfa740845e,way/468893370,Coakley-Russo Memorial Golf Course,,course,,,active,,,,,,,,,,Lyons,NJ,07939,US,40.6654237,-74.5539258,2026-10-11T13:30:48Z
+b538aa61-2a9d-451a-82db-74bfa740845e,way/468893370,Coakley-Russo Memorial Golf Course,,course,,,active,9,36,,,+1 908 604 2582,https://bernards.org/golf,,,151 Knollcroft Road,Lyons,NJ,07939,US,40.6654237,-74.5539258,2026-12-24T02:42:11Z
 b5bd57bb-d0ec-4b89-8047-04227af818c7,way/27459421,Liberty National Golf Club,,course,,,active,18,72,,,+1-201-333-4105,http://www.libertynationalgc.com,,,100 Caven Point Road,Jersey City,NJ,07305,US,40.6939989,-74.0744617,2026-10-11T15:11:49Z
+b5bd57bb-d0ec-4b89-8047-04227af818c7,relation/22181037,Liberty National Golf Club,,course,,,active,18,72,,,+1-201-333-4105,http://www.libertynationalgc.com,,,100 Caven Point Road,Jersey City,NJ,07305,US,40.6939989,-74.0744617,2026-10-11T15:11:49Z
 b6826744-c632-4463-953d-8b1f067b4af1,way/1454502456,,,course,,,active,,,,,,,,,,,NJ,,US,40.5755808,-74.8103287,2026-10-11T15:12:29Z
 b7200b83-b932-4bb1-a3d2-30242ce87c1a,way/717310664,,,course,,,active,,,,,,,,,,,NJ,,US,39.9480859,-74.9820376,2026-10-11T15:12:21Z
 b7ccfb71-5cc9-44aa-8c9f-ebc74f1eb3f6,way/40136721,,,course,,,active,,,,,,,,,,,NJ,,US,40.7777917,-74.5635439,2026-10-11T13:29:39Z
-b7ee911b-2607-47ca-9796-1c46e7f6142c,way/32212357,Cedar Creek Golf Club,,course,,,active,,,,,,,,,,Bayville,NJ,08721,US,39.8863319,-74.2028026,2026-10-11T15:11:51Z
+b7ee911b-2607-47ca-9796-1c46e7f6142c,way/32212357,Cedar Creek Golf Club,,course,,,active,18,72,,,,,,,,Bayville,NJ,08721,US,39.8863319,-74.2028026,2026-12-24T02:40:59Z
 b81814ec-3acb-432e-8d66-00eccd358010,way/39830995,Willowbrook Golf Center,,course,,,active,,,,,,https://www.willowbrookgolfcenter.com/,,,366 US-46,Wayne,NJ,07470,US,40.892696,-74.2474879,2026-11-02T20:45:22Z
 b8da9ecd-03a1-4fcc-a52e-f49af3c72577,way/40720134,Sky View Golf & Banquets,,course,,,active,,,,,,,,,,Sparta,NJ,07871,US,41.055633,-74.6478904,2026-10-11T15:11:53Z
-b8e7df48-dc9b-4d8d-bf39-b26aafb70479,relation/3354115,,,course,,,active,,,,,,,,,,,NJ,,US,39.1809308,-74.7449544,2026-10-11T15:06:43Z
+b8e7df48-dc9b-4d8d-bf39-b26aafb70479,relation/3354115,Shore Gate,,course,,,active,18,72,,,,https://www.shoregategolf.com/,,,35 School House Lane,Ocean View,NJ,0823,US,39.1809308,-74.7449544,2026-12-25T17:42:31Z
 b9af3684-ab2f-456c-b6f7-224563e9f897,way/1454502455,,,course,,,active,,,,,,,,,,,NJ,,US,40.5767295,-74.8076559,2026-10-11T15:12:29Z
 bc7d1085-2713-4ba4-b9d6-a7acf394d477,way/39648062,,,course,,,active,,,,,,,,,,,NJ,,US,41.0126266,-74.0154708,2026-10-11T15:11:51Z
-bd03782a-a2c2-40c2-9be9-fce8acbe8d6f,way/842277636,,,course,,,active,,,,,,,,,,,NJ,,US,40.0297449,-74.1516905,2026-10-11T15:12:23Z
+bd03782a-a2c2-40c2-9be9-fce8acbe8d6f,way/842277636,Lions Head Country Club,,course,,,active,9,,,,,https://www.lionsheadsouth.com/,,,251 Lions Head Boulevard South,Brick Township,NJ,08723,US,40.0297647,-74.1516905,2026-12-25T17:42:29Z
 bdb359ec-ed30-4ebe-a048-5793fc1ebac1,way/40164768,Plainfield West Nine,,course,,,active,9,33,,,+1-908-769-3672,https://www.castnergolf.com/plainfield-west-9/,,,,Edison,NJ,08820,US,40.598916,-74.3922744,2026-10-11T15:11:51Z
 bdee1053-2fd4-40b3-913e-406b71d7b467,relation/5362327,Bowling Green Golf Club,,course,,,active,18,72,,,+1 973 697 8688,https://www.bowlinggreengolf.com/,https://www.bowlinggreengolf.com/scorecard/,,53 Schoolhouse Road,Oak Ridge,NJ,07438,US,41.0276713,-74.5316596,2026-12-03T08:46:16Z
-bf6f3ae3-4f95-4cae-92c0-0a1aee8191b9,relation/233465,Stone Harbor Golf Club,,course,,,active,,,,,,https://www.stoneharborgolf.com/,,,,Cape May Court House,NJ,08210,US,39.1095854,-74.8129218,2026-11-04T18:36:51Z
+bf6f3ae3-4f95-4cae-92c0-0a1aee8191b9,relation/233465,Stone Harbor Golf Club,,course,,,active,,,,,,https://www.stoneharborgolf.com/,,,,Cape May Court House,NJ,08210,US,39.1097233,-74.8129218,2026-12-24T02:42:39Z
 bf8d87ef-a20e-482b-905b-07cb58d69c59,node/11682355446,Panther Valley Golf & Country Club,,course,,,active,,,,,+1 908-850-0800,https://panthervalleygolf.com/,,,1 Forest Drive,Allamuchy Township,NJ,07820,US,40.9083016,-74.8306091,2026-11-04T18:39:08Z
 c05642a5-1daf-4bcc-abab-113e7c8e9667,way/695751794,Howell Park Golf Course,,course,,,active,18,72,,,,https://www.monmouthcountyparks.com/page.aspx?Id=2581,https://www.co.monmouth.nj.us/documents/129/Howell-Park-Golf-Course-Score-Card-2023.pdf,,,Howell,NJ,07731,US,40.1785509,-74.1798208,2026-12-02T05:46:11Z
 c12c2f40-5c73-4903-a78b-340970c8e513,way/39680957,Canoe Brook Country Club South Course,,course,,,active,,,,,,https://www.canoebrook.org/,,,,Summit,NJ,07901,US,40.7336016,-74.3614416,2026-11-02T20:45:35Z
@@ -258,14 +259,14 @@ caadc74e-d149-4942-aef0-01ca5a72f6fa,,Old,Trump National Golf Club Bedminster,co
 cafab1d2-c763-479b-8f4e-3f8370412b87,way/525670496,Tamarack Golf Course,,course,,,active,,,,,,,,,97 Hardenburg Lane,East Brunswick Township,NJ,08816,US,40.4198298,-74.4516298,2026-10-11T13:30:51Z
 cba5f5b5-fe09-426a-83ff-54ff918d5a92,way/40140007,,,course,,,active,,,,,,,,,,,NJ,,US,40.6303238,-74.4707157,2026-10-11T15:11:51Z
 cbaa1bd8-d06b-49e5-b488-d0991d262596,way/39831264,Mountain Ridge Country Club,,course,,,active,18,71,,,,https://www.mountainridgecc.org/,,,,Caldwell,NJ,07006,US,40.8624612,-74.295718,2026-11-01T17:10:06Z
-cc98f7d6-206e-413f-886c-43586c84d9ef,way/39648128,Crestmont Country Club,,course,,,active,,,,,,https://www.crestmontcountryclub.com/,,,,West Orange,NJ,07052,US,40.8067822,-74.2762254,2026-11-02T20:43:15Z
+cc98f7d6-206e-413f-886c-43586c84d9ef,way/39648128,Crestmont Country Club,,course,,,active,18,72,,,,https://www.crestmontcountryclub.com/,,,750 Eagle Rock Ave,West Orange,NJ,07052,US,40.8067822,-74.2762254,2026-12-24T02:41:11Z
 ccdab46b-c142-4803-869c-3eef076b8994,way/39681544,Fairway Mews Golf Club,,course,,,active,,,,,,https://fairwaymews.wordpress.com/,,,,Spring Lake,NJ,07762,US,40.1548897,-74.0427218,2026-11-02T20:46:12Z
 cdb948ee-5685-40f2-9681-17e23d2bf4c8,way/40386525,,,course,,,active,,,,,,,,,,,NJ,,US,39.8275554,-74.8627063,2026-10-11T15:11:51Z
 ce90cdf3-e78c-47b4-a35e-d1b1d60a0024,way/40407196,,,course,,,active,,,,,,,,,,,NJ,,US,39.7868102,-74.9989966,2026-10-11T15:11:51Z
 cf7a5d63-164b-45a8-bf69-16fea23c02ea,way/271579815,Packanack Golf Club,,course,,,active,,,,,,https://www.packanackgolfclub.com/,,,7 Osborne Terrace,Wayne,NJ,07470,US,40.9308156,-74.2606576,2026-11-01T17:10:34Z
 cfb1f257-8ac0-4bff-93bb-e016a48f0fa7,way/40182033,,,course,,,active,,,,,,,,,,,NJ,,US,41.3068061,-74.7545807,2026-10-11T15:11:51Z
 cfdfcfce-8c9b-4922-b94f-10ec6dcf78bd,way/40394795,,,course,,,active,,,,,,,,,,,NJ,,US,39.8628698,-74.7928912,2026-10-11T15:11:51Z
-d05135ab-e158-46f0-8757-6fd773a6ec0d,way/39835783,Shady Rest Country Club,,course,,,active,,,,,,https://www.shadyrestcountryclub.com/,,,820 Jerusalem Road,Scotch Plains,NJ,07076,US,40.6573692,-74.3754622,2026-11-02T20:47:51Z
+d05135ab-e158-46f0-8757-6fd773a6ec0d,way/39835783,Shady Rest Country Club,,course,,,active,9,33,,,,https://www.shadyrestcountryclub.com/,,,820 Jerusalem Road,Scotch Plains,NJ,07076,US,40.6573692,-74.3754622,2026-12-24T02:41:11Z
 d1024628-4a12-4542-80ca-058c224cb91c,way/40145029,Pebble Creek Golf Club,,course,,,active,18,69,,,,https://www.pebblecreekgolfclub.com/,,,,Colts Neck,NJ,07722,US,40.2839448,-74.1662056,2026-11-02T20:47:21Z
 d1ac3495-8a57-4453-bdda-c32c0138b160,way/40145517,,,course,,,active,,,,,,,,,,,NJ,,US,40.3520111,-74.0960315,2026-10-11T13:29:39Z
 d347e9cb-af25-4a75-924a-bfec7cece345,way/40720631,Sky View Golf & Banquets,,course,,,active,,,,,,,,,,Sparta,NJ,07871,US,41.0497893,-74.6513125,2026-10-11T15:11:53Z
@@ -273,7 +274,7 @@ d4dc9960-5f1d-49ee-8604-ee63c96d4378,relation/223651,Rockleigh Golf Course,,cour
 d5e0d314-c5c2-4aa6-b2bf-a4df6dc64756,way/40206530,Culver Lake Golf Course,,course,,,active,,,,,,,,,,Branchville,NJ,07826,US,41.1641293,-74.7673415,2026-10-11T15:11:51Z
 d7287ec9-0992-49e0-b9f4-1850ba4aa7af,way/273592481,Preakness Valley Golf Course,,course,,,active,18,71,,,,https://www.preaknessvalleygolf.com/,,,209 Totowa Road,Wayne,NJ,07470,US,40.9169982,-74.232341,2026-11-01T17:11:02Z
 d836ac7d-0a85-4aa2-a4f2-39d1a15c2124,,Hidden Creek Golf Club,,course,,,active,18,72,,,,https://www.hiddencreekgolfclub.com,https://hiddencreekgolfclub.com/aboutus/scorecard/,,,Egg Harbor Township,NJ,,US,39.395308,-74.686236,2026-12-20T19:28:24Z
-d92145f5-af1d-4e04-9f5c-ad5d1fa23e34,way/40139801,,,course,,,active,18,71,,,,,,,,,NJ,,US,40.6016929,-74.6348762,2026-10-11T15:11:51Z
+d92145f5-af1d-4e04-9f5c-ad5d1fa23e34,way/40139801,Green Knoll Golf Course,,course,,,active,18,71,,,,http://www.greenknollgolf.com/,,,587 Garretson Road,Bridgewater,NJ,08807,US,40.6016929,-74.6348762,2026-12-25T17:42:27Z
 d976b934-8904-4ded-b5d9-d94dd6b86b82,way/39681156,,,course,,,active,18,,,,,,,,,,NJ,,US,40.686668,-74.2565611,2026-10-11T13:29:39Z
 d99ea7ce-98c5-4f07-a63e-2153abc024d1,way/41272057,Picatinny Golf Club,,course,,,active,18,71,,,,,,,,Dover,NJ,07801,US,40.9336153,-74.5697969,2026-10-11T15:11:53Z
 d9e440e3-2a3e-4a84-bab8-19d580196138,relation/62878,Ocean Acres Country Club,,course,,,active,,,,,,https://www.oceanacrescc.com/,,,,Manahawkin,NJ,08050,US,39.738496,-74.2653186,2026-11-03T18:27:08Z
@@ -294,7 +295,7 @@ dfab4823-bce1-49ea-888f-37b0706cdb34,way/39854594,Rutgers University Golf Course
 dfb43c7f-61d4-4a62-8fc7-5b9751de2445,relation/18280915,Princeton Country Club,,course,,,active,,,,,,,,,,Princeton,NJ,08540,US,40.3133173,-74.6726027,2026-10-11T13:31:51Z
 e0efc857-c9d5-444c-92bf-732317332fca,way/863148416,Pitman Golf Course,,course,,,active,,,,,,https://www.pitmangolfcourse.com/,,,501 Pitman Road,Sewell,NJ,08080,US,39.7409184,-75.1540684,2026-11-03T18:24:31Z
 e0feb45e-db53-4468-b918-2dd5a411e8b2,way/273592487,,,course,,,active,,,,,,,,,,,NJ,,US,40.915061,-74.2477859,2026-10-11T15:12:07Z
-e12c56d6-4912-481f-b9b3-7b119205ac15,relation/13403295,Glen Ridge Country Club,,course,,,active,,,,,,https://glenridgecc.com/,,,555 Ridgewood Avenue,Glen Ridge,NJ,07028,US,40.8213362,-74.1898319,2026-10-11T15:12:41Z
+e12c56d6-4912-481f-b9b3-7b119205ac15,relation/13403295,Glen Ridge Country Club,,course,,,active,18,71,,,,https://glenridgecc.com/,,,555 Ridgewood Avenue,Glen Ridge,NJ,07028,US,40.8213362,-74.1898094,2026-12-24T02:43:08Z
 e135fbbd-f4fa-41d4-80f9-cd9705ccf1f3,way/40508489,Sakima Country Club,,course,,,active,,,,,,https://www.sakimacountryclub.com/,,,,Penns Grove,NJ,08069,US,39.6998825,-75.472119,2026-11-03T18:24:52Z
 e14012b4-4615-490c-a246-b2c6c01792ae,relation/14889342,Blair Golf Course,,course,,,active,9,,,,,,,,2 Park Street,Blairstown,NJ,07825,US,40.9879532,-74.9678122,2026-10-11T15:12:43Z
 e2435bc7-d5fc-4b82-b20b-700e8a82161c,way/40164869,Trump National Golf Club Bedminster,,facility,,,active,18,72,,,+1 908-470-4400,https://www.trumpnationalbedminster.com/,,,900 Lamington Road,Bedminster,NJ,07921,US,40.6536157,-74.6981838,2026-12-14T00:33:52Z
@@ -322,15 +323,16 @@ eea0c1ce-7643-4a31-a3e5-b6623643e8b9,way/41915586,Peace Pipe Country Club,,cours
 eea3e41c-fa4c-4b0f-aea8-63df2c438299,relation/11900509,Pennsauken Country Club,,course,,,active,,,,,,https://www.pennsaukencc.com/,,,,Merchantville,NJ,08109,US,39.9586558,-75.0234488,2026-11-04T18:35:15Z
 ef48a4f7-8857-4fe5-b8a7-49d963168454,relation/227820,Bunker Hill Golf Course,,course,,,active,18,72,,,+1-908-359-6335,https://www.bunker.distinctgolf.com/,https://www.bunker.distinctgolf.com/scorecard/,,220 Bunkerhill Road,Princeton,NJ,08540,US,40.4371878,-74.5754032,2026-12-03T08:46:12Z
 ef61cd0a-dc88-4fa9-b605-c58cd8f0b1b0,way/1124871555,Seaview Golf Club Bay Course,,course,,,active,18,71,,,,https://www.seaviewgolf.com/,https://www.seaviewgolf.com/scorecard/,,,Absecon,NJ,08205,US,39.4498086,-74.4681269,2026-12-20T19:28:25Z
-f1abe7f8-3ee6-47e6-917a-28b5330eb833,relation/223685,Overpeck Golf Course,,course,,,active,,,,,,,,,,Teaneck,NJ,07666,US,40.8791376,-73.9945948,2026-10-11T15:12:30Z
+f1abe7f8-3ee6-47e6-917a-28b5330eb833,relation/223685,Overpeck Golf Course,,course,,,active,18,72,,,,,,,,Teaneck,NJ,07666,US,40.8791376,-73.9945948,2026-12-24T02:42:39Z
 f289d6d9-b56a-4440-b1e4-db9989a63f55,way/40337347,Town & Country Golf Links,,course,,,active,,,,,,,,,197 Rt 40,Woodstown,NJ,08098,US,39.6560386,-75.3087647,2026-10-11T13:29:39Z
 f29726a8-f285-473f-a806-01ed9e5b1c50,way/87080146,Lake Mohawk Golf Club,,course,,,active,,,,,,https://www.lakemohawkgolfclub.com/,,,,Sparta,NJ,07871,US,41.0172924,-74.6665626,2026-11-04T18:38:26Z
 f2de58b0-ae21-4116-aefa-f7d1ae815a0d,way/28571071,Twisted Dune Golf Club,,course,,,active,18,72,,,,https://www.twisteddune.com/,,,2101 Ocean Heights Avenue,Egg Harbor Township,NJ,08234,US,39.3772758,-74.6335673,2026-11-04T18:37:02Z
 f39be96b-4c87-44d9-b63e-59708efce90b,way/39680702,Rumson Country Club,,course,,,active,18,71,,,+1-732-842-3333,https://www.rumsoncc.org/,,,,Rumson,NJ,07760,US,40.3482948,-74.0167824,2026-10-11T13:29:39Z
+f39ff990-0896-4f46-bf56-fab6f7c01c58,way/1588357153,Skyway Golf Course,,course,,,active,9,36,,,,https://skywaygolfcourse.com/,,,515 Duncan Avenue,Jersey City,NJ,07306,US,40.7303328,-74.0898997,2026-12-25T17:42:25Z
 f4d813f3-d050-4784-9ad1-e595a2bc441d,relation/227415,Lawrenceville School golf course,,course,,,active,,,,,,,,,,Lawrence Township,NJ,08648,US,40.29927,-74.7242246,2026-10-11T13:31:18Z
 f730a271-d571-457a-a0ef-e2ed363cd165,way/155746188,,,course,,,active,,,,,,,,,,,NJ,,US,40.7959945,-74.7396954,2026-10-11T15:12:00Z
 f74eed65-a11c-4482-8410-db8850dbe15d,way/39681388,,,course,,,active,,,,,,,,,,,NJ,,US,40.3258145,-74.4447751,2026-10-11T15:11:51Z
-f84f1fde-796f-487f-9f4b-b562db6e2491,way/30287892,Tavistock Country Club,,course,,,active,,,,,,https://www.tavistockcc.org/,,,,Haddonfield,NJ,08033,US,39.8763057,-75.0277412,2026-11-03T18:25:05Z
+f84f1fde-796f-487f-9f4b-b562db6e2491,way/30287892,Tavistock Country Club,,course,,,active,,,,,,https://www.tavistockcc.org/,,,,Haddonfield,NJ,08033,US,39.8761876,-75.0277468,2026-12-24T02:40:59Z
 fc6977f5-8218-43e9-aeb0-9edca13986dc,way/757118037,,,course,,,active,,,,,,,,,,,NJ,,US,40.0296575,-74.5803566,2026-10-11T15:12:21Z
 fe3c4480-9e5a-459b-a094-512608dfd742,way/1454502459,,,course,,,active,,,,,,,,,,,NJ,,US,40.5904138,-74.8030475,2026-10-11T15:12:29Z
 ff54bd9a-1a74-4014-96d3-411c3cea4ca7,way/40407197,,,course,,,active,,,,,,,,,,,NJ,,US,39.7909754,-75.0114389,2026-10-11T15:11:51Z

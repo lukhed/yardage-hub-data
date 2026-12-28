@@ -14,7 +14,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 18608ee7-a3bf-4eb9-88db-c3e41c3a0fa8,way/1067525665,,,course,,,active,,,,,,,,,,,MD,,US,38.9863497,-76.1726362,2026-10-11T15:06:36Z
 188ab67f-c05c-4856-b66a-ecfc024c5467,way/298243203,Night Hawk Golf Course,,course,,,active,,,,,,https://www.nighthawkgolfcenter.com/,,,,Gambrills,MD,21054,US,39.0448408,-76.6709499,2026-10-28T17:17:28Z
 19ecb5f2-2fa8-4076-8959-85216e0a4160,relation/3965940,Cross Creek Golf Club,,course,,,active,,,,,+1-301-595-8901,http://www.crosscreekgcmd.com/,,,12800 Bay Hill Drive,Beltsville,MD,20705,US,39.0670178,-76.9290298,2026-10-11T15:12:35Z
-1abb9794-6890-42fc-b8e3-b07191f624df,way/298243201,Gunpowder Golf Course,,course,,,active,18,71,,,+1 301 725 4532,http://www.gunpowdergolfcourse.com/,,,14300 Old Gunpowder Road,Laurel,MD,20707,US,39.089607,-76.9213862,2026-10-11T15:12:10Z
+1abb9794-6890-42fc-b8e3-b07191f624df,way/298243201,Gunpowder Golf Course,,course,,,active,18,70,,,+1 301 725 4532,http://www.gunpowdergolfcourse.com/,,,14300 Old Gunpowder Road,Laurel,MD,20707,US,39.089607,-76.9213862,2026-12-26T14:00:22Z
 2103d6e2-a847-4401-afd2-016d20b09076,relation/3965911,West Winds Golf Club,,course,,,active,,,,,+1-301-831-6191,https://westwindsgc.com/,,,11330 Country Club Road,New Market,MD,21774,US,39.4236727,-77.27719,2026-10-11T15:12:35Z
 2286e9b8-3baa-4e1a-9b5f-0d445fe0de98,node/10727013934,GOLFTEC,,practice,,,active,,,,,,,,,2141 York Road,Lutherville,MD,21093,US,39.4428356,-76.6245663,2026-10-11T15:05:59Z
 22d21d6b-30da-4b47-a037-d9ee7680a369,way/906949818,Links at Perry Cabin,,course,,,active,,,,,,,,,,Saint Michaels,MD,21663,US,38.809653,-76.2270107,2026-10-11T15:12:23Z
@@ -76,8 +76,8 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 6ab292f1-ac9f-4d5f-aba8-f7010e40bf30,way/100470107,McDaniel College Golf Course,,course,,,active,,,,,+1-410-386-4648,https://mcdanielathletics.com/information/facilities/golf,,,Pennsylvania Avenue,Westminster,MD,21157,US,39.5873384,-77.0038986,2026-10-11T15:11:55Z
 6ba85756-1d15-4801-804e-55ea5ea58672,way/118544980,Rocky Point Golf Course,,course,,,active,18,72,,,+1-410-887-0215,https://baltimoregolfing.com/-rocky-point,,,1935 Back River Neck Road,Essex,MD,21221,US,39.2529421,-76.4133938,2026-10-11T15:11:57Z
 6bdaaee3-69a0-4fce-b77c-0ca904253d84,node/6575348411,,,course,,,active,,,,,,,,,,,MD,,US,39.2571307,-76.5019668,2026-10-11T13:29:32Z
-6bf1c4b9-38f7-4e1e-9e1f-b457de94c3b1,relation/1979687,Hobbit's Glen Golf Club,,course,,,active,,,,,,https://www.columbiaassociation.org/facilities/golf/hobbits-glen/,,,,Columbia,MD,21044,US,39.2255572,-76.9007721,2026-10-11T15:12:30Z
-6c265d1d-8daf-4b90-91eb-41dcdf348aa0,way/764350624,Talbot Country Club,,course,,,active,,,,,,https://www.talbotcc.com/,,,,Easton,MD,21601,US,38.7230857,-76.0955842,2026-10-11T15:06:33Z
+6bf1c4b9-38f7-4e1e-9e1f-b457de94c3b1,relation/1979687,Hobbit's Glen Golf Course,,course,,,active,18,,,,,https://www.columbiaassociation.org/facilities/golf/hobbits-glen/,,,11130 Willow Bottom Dr.,Columbia,MD,21044,US,39.2255572,-76.9007721,2026-12-24T02:42:39Z
+6c265d1d-8daf-4b90-91eb-41dcdf348aa0,way/764350624,Talbot Country Club,,course,,,active,18,72,,,,https://www.talbotcc.com/,,,,Easton,MD,21601,US,38.7230857,-76.0955842,2026-12-24T02:42:19Z
 6d17c4d6-629a-466a-bcd8-14dea125347d,way/1165228777,Assateague Greens Golf Course,,par3,,,active,9,27,,,+1-410-213-2332,https://www.facebook.com/AssateagueGreens,,,,West Ocean City,MD,21811,US,38.3123367,-75.1303772,2026-10-11T15:12:27Z
 6ed10485-dd3f-44dc-9911-cdd0cc9f4f13,relation/13736098,Fountain Head Country Club,,course,,,active,18,,,,,,,,,Hagerstown,MD,21742,US,39.6719219,-77.7134925,2026-10-11T13:31:42Z
 71debad5-d293-4fd1-95c3-2c467fcd9645,way/139811799,Wicomico Shores Golf Course,,course,,,active,,,,,,https://www.wicomicoshoresgolf.com/,,,,Mechanicsville,MD,20659,US,38.3839986,-76.8484432,2026-10-28T17:21:54Z
@@ -114,10 +114,10 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 9adae376-57ae-4e0b-9b1d-7d35b207a761,,Roland Park,Baltimore Country Club,course,3c7fe6e3-5d9b-45e9-af5b-c2d290420de2,,active,,,,,,,,,,Baltimore,MD,,US,39.350267,-76.638958,2026-12-14T01:45:08Z
 9ee768ac-f3f1-4e51-bb35-c93fad14ead6,way/45759307,Kenwood Golf & Country Club,,course,,,active,18,70,,,,https://www.kenwoodcc.net/,,,,Bethesda,MD,20817,US,38.9734083,-77.1149082,2026-10-30T00:56:01Z
 9fc369f1-caf0-4d6f-88c7-9a85c5971ed4,way/102751118,Westminster National Golf Course,,course,,,active,18,71,,,,,,,,Westminster,MD,21158,US,39.6307685,-77.0101304,2026-10-11T15:11:55Z
-9fd84b38-fa16-4e74-98c8-928b514f3090,relation/5450869,Fantasy Valley Golf Course,,course,,,active,18,,,,,https://www.wispresort.com/Fantasy-Valley/,,,,Mc Henry,MD,21541,US,39.5567344,-79.3724956,2026-10-11T15:12:36Z
+9fd84b38-fa16-4e74-98c8-928b514f3090,relation/5450869,Fantasy Valley Golf Course,,course,,,active,18,71,,,,https://www.wispresort.com/Fantasy-Valley/,https://www.wispresort.com/golf/,,,Mc Henry,MD,21541,US,39.5567344,-79.3724956,2026-12-22T22:31:31Z
 a01a1cdf-57bc-414d-8b1f-cf3ccb5d69f1,way/131932665,Marlton Golf Course,,course,,,active,,,,,,,,,,Upper Marlboro,MD,20772,US,38.7552094,-76.7948023,2026-10-11T15:11:57Z
 a1c0d9bf-0367-45a2-98ec-16c50bd680f9,way/45756710,Montgomery Country Club,,course,,,active,18,72,,,,https://www.montgomerycc.com/,,,,Gaithersburg,MD,20882,US,39.2051305,-77.1249097,2026-10-28T17:20:48Z
-a217bb8a-4301-4476-bcb0-a19ff2d4cd0e,way/60846609,Musket Ridge Golf Course,,course,,,active,,,,,,https://www.musketridge.com/,,,,Myersville,MD,21773,US,39.4946456,-77.5506542,2026-10-28T17:20:50Z
+a217bb8a-4301-4476-bcb0-a19ff2d4cd0e,way/60846609,Musket Ridge Golf Course,,course,,,active,18,72,,,,https://www.musketridge.com/,,,,Myersville,MD,21773,US,39.4946456,-77.5506542,2026-12-24T02:41:19Z
 a36f9011-97f5-4f6f-b5e4-7ed1c10c0669,way/142741111,The Greens at Hamilton Run,,course,,,active,9,35,,,+1-301-733-8630,https://www.hagerstowngreens.com/,,,2 South Cleveland Ave,Hagerstown,MD,21740,US,39.6392602,-77.7057415,2026-10-11T15:12:00Z
 a3eeb514-56b3-4a33-b340-1f6706e36cf8,way/298203493,Mears Great Oak Landing Marina,,course,,,active,,,,,,https://www.mearsgreatoaklanding.com/,,,22170 Great Oak Landing Road,Chestertown,MD,21620,US,39.2653425,-76.1992334,2026-10-11T15:12:10Z
 a5e17e4d-fa44-4800-94fd-3c2d7e135486,way/995944856,,,course,,,active,,,,,,,,,,,MD,,US,39.1880933,-76.0843232,2026-10-11T13:31:06Z
@@ -140,7 +140,7 @@ b1c20eec-7e38-49db-b758-26805062769d,way/45759680,,,course,,,active,,,,,,,,,,,MD
 b4bbbf26-6b1f-4614-809e-18d60d5eedb0,way/91991667,Hayfields Country Club,,course,,,active,18,72,,,,https://www.hayfieldscc.com/,,,,Cockeysville,MD,21030,US,39.5007008,-76.6753724,2026-10-28T17:17:04Z
 b5b9efa2-6f75-4ef1-ab43-78c2e7ee038d,way/298203488,Cheasapeake Bay Golf Club Rising Sun Course,,course,,,active,,,,,+1-410-658-4343,https://chesapeakegolf.com/,,,128 Karen Drive,Rising Sun,MD,21911,US,39.6633985,-75.9891918,2026-10-11T15:12:10Z
 b7fd18d8-a01e-4c9a-8699-94d652248aff,node/3646417551,Monster Mini Golf,,mini,,,active,,,,,,,,,7351 Assateague Drive,Jessup,MD,20794,US,39.1693664,-76.7865912,2026-10-11T15:05:59Z
-b8847032-2901-47d0-bfa6-c94e5665465e,relation/3965145,Furnace Bay Golf Course,,course,,,active,18,72,,,+1 410-642-6816,https://www.furnacebaygc.com/,,,79 Chesapeake View Road,Perryville,MD,21903,US,39.5692486,-76.0427542,2026-10-11T15:12:35Z
+b8847032-2901-47d0-bfa6-c94e5665465e,relation/3965145,Furnace Bay Golf Course,,course,,,active,18,72,,,+1 410-642-6816,https://www.furnacebaygc.com/,https://www.furnacebaygc.com/the-scorecard.html,,79 Chesapeake View Road,Perryville,MD,21903,US,39.5692486,-76.0427542,2026-12-22T23:06:25Z
 baae83cc-8cc7-41f6-a524-4de18011a3cc,way/88917672,Severna Park Golf Center,,par3,,,active,9,27,,,+1-410-647-8618,https://www.severnaparkgolf.com/,,,1257 Ritchie Highway,Arnold,MD,21012,US,39.0457777,-76.5150818,2026-10-11T15:06:07Z
 babf2d4d-792e-4cbf-b054-d6886393771f,way/45756709,Laytonsville Golf Course,,course,,public,active,18,71,,,,,,,,Gaithersburg,MD,20882,US,39.1922692,-77.143457,2026-10-11T15:11:53Z
 bb075d92-b845-4d04-8c11-17fc8e462b90,relation/12664452,Forest Park Golf Course,,course,,,active,18,71,,,,,,,2900 Hillsdale Road,Baltimore,MD,21207,US,39.3237853,-76.7023215,2026-10-11T15:06:51Z
@@ -151,7 +151,7 @@ c11c52e7-2819-4159-bcf5-92ae6cfb2884,relation/13253255,Northwest Branch Golf Cou
 c16f1092-c0ac-497e-b232-7e3896fadabd,way/45755011,Woodmont Country Club,,course,,,active,,,,,+1 301 424 7200,https://www.woodmontcc.com,,,1201 Rockville Pike,Rockville,MD,20852,US,39.0625882,-77.1399392,2026-10-11T15:11:53Z
 c1c0cf88-e1ac-477a-a9c9-03d7179b0ca3,relation/3964415,River Run Golf Club,,course,,,active,18,71,,,+1-410-641-7200,https://riverrungolf.com/,,,11605 Masters Lane,Berlin,MD,21811,US,38.3982436,-75.1769896,2026-10-11T15:12:35Z
 c360c3ea-6e53-4262-a7b6-87dc54018dec,way/331903449,,,course,,,active,,,,,,,,,,,MD,,US,39.0325573,-77.1075474,2026-10-11T15:12:12Z
-c3baeac7-5457-417a-9072-37bb21d6d805,way/53187567,Woodlands Golf Course,,course,,,active,,,,,,http://www.woodlandsmdgolf.com/,,,,Windsor Mill,MD,21244,US,39.3335682,-76.7768839,2026-10-28T17:19:21Z
+c3baeac7-5457-417a-9072-37bb21d6d805,way/53187567,Woodlands Golf Course,,course,,,active,,,,,,http://www.woodlandsmdgolf.com/,,,,Windsor Mill,MD,21244,US,39.3335682,-76.7768839,2026-12-26T14:00:22Z
 c3d78bdd-5fbf-4d8a-879f-714f803b18da,way/738045694,,,course,,,active,,,,,,,,,,,MD,,US,38.9595724,-76.1365354,2026-10-11T15:12:21Z
 c4378e56-230d-40a4-9b30-4df51be0a679,way/360918307,,,course,,,active,,,,,,,,,,,MD,,US,38.8699843,-76.3371001,2026-10-11T13:30:39Z
 c6cc037a-5729-4d56-b841-b6076e4612cc,way/45405600,,,course,,private,active,,,,,,,,,,,MD,,US,39.6470746,-77.4625075,2026-10-11T15:11:53Z
@@ -168,24 +168,24 @@ d338e9e8-401a-4922-9182-53ca380163a0,relation/13248612,Bretton Woods Golf Course
 d433de3c-228a-4faa-9149-40534216aa8c,way/45757694,PB Dye Golf Club,,course,,,active,18,72,,,,https://pbdyegolf.com/,,,,Frederick,MD,21704,US,39.2917869,-77.3424036,2026-10-28T17:21:15Z
 d6452ee1-eda9-4735-b0c4-9f5aed2b9810,way/45759323,Bethesda Country Club,,course,,,active,,,,,,https://www.bethesdacountryclub.org/,,,,Bethesda,MD,20817,US,39.0158959,-77.1521748,2026-10-28T17:19:24Z
 d7a7a696-554e-4a88-b9ad-234d97ef7197,way/152627866,White Plains Golf Course,,course,,,active,18,70,,,,https://www.charlescountyparks.com/parks/white-plains-golf-course,,,1015 Saint Charles Parkway,White Plains,MD,20695,US,38.5725262,-76.9168222,2026-11-30T03:06:16Z
-d7fe606d-a2fb-48c6-a9b2-c3174c4d2559,way/298203496,Wetlands Golf Course,,course,,,active,18,71,,,+1-410-273-7488,https://www.golfwetlands.com/,,,740 Gilbert Road,Aberdeen,MD,21001,US,39.545563,-76.1855766,2026-10-11T15:12:10Z
+d7fe606d-a2fb-48c6-a9b2-c3174c4d2559,way/298203496,Closed (Wetlands Golf Course),,course,,,active,18,71,,,+1-410-273-7488,https://www.baltimoresun.com/2026/05/29/wetlands-golf-course-aberdeen-housing/,,,740 Gilbert Road,Aberdeen,MD,21001,US,39.545563,-76.1855766,2026-12-24T02:41:58Z
 d8351637-ecd8-439d-a3a5-f3ad9567f576,way/553376775,Ocean Pines Golf Course,,course,,,active,,,,,,https://www.oceanpinesgolf.org/,,,,Berlin,MD,21811,US,38.390225,-75.1498278,2026-10-28T17:17:43Z
 d88a5579-421c-4862-8041-465b17d92931,way/52835762,Woodholme Country Club,,course,,,active,18,,,,,,,,,Pikesville,MD,21208,US,39.3843038,-76.7457287,2026-10-11T15:11:55Z
 d9725579-9977-483a-b202-9594468c88db,way/298203497,Winters Run Golf Club,,course,,,active,18,72,,,+1-410-879-1200,https://www.wintersrun.com/,https://www.wintersrun.com/scorecard/,,1000 North Tollgate Road,Bel Air,MD,21014,US,39.5247368,-76.3807471,2026-11-25T08:43:43Z
-d9d8f9be-1de4-4780-b605-da48156db8eb,relation/2094137,Swan Point Yacht & Country Club,,course,,,active,18,71,,,+1-301-259-0047,https://swanpointgolf.com/,,,11550 Swan Point Boulevard,Issue,MD,20645,US,38.2982323,-76.9127554,2026-10-11T15:12:30Z
+d9d8f9be-1de4-4780-b605-da48156db8eb,relation/2094137,Swan Point Yacht & Country Club,,course,,,active,18,72,,,+1-301-259-0047,https://swanpointgolf.com/,,,11550 Swan Point Boulevard,Issue,MD,20645,US,38.2982323,-76.9127554,2026-12-24T02:42:39Z
 da93a519-d401-4e3f-aff8-355bdbfb1ace,way/171812198,Timbers at Troy Golf Course,,course,,,active,18,72,,,,https://timbersgolf.com/,,,,Elkridge,MD,21075,US,39.2051304,-76.7682172,2026-10-28T17:18:40Z
 dc73000f-0861-403b-be8d-2a2dd834d836,way/128366102,Mountain Branch Golf Course,,course,,,active,18,72,,,,http://www.mountainbranch.com/,,,,Joppa,MD,21085,US,39.4701618,-76.360281,2026-10-29T17:25:22Z
 e14dfdc6-d248-4309-b832-8bcec9514509,way/298141740,Great Hope Golf Course,,course,,,active,,,,,,https://www.greathopegolf.com/,,,8380 Crisfield Highway,Westover,MD,21871,US,38.1092826,-75.7190175,2026-10-11T15:12:10Z
 e3e85f3a-29c9-4e4a-adfa-d4a018aa064c,way/426392949,Chartwell Country Club,,course,,,active,18,,,,,,,,,Severna Park,MD,21146,US,39.0936593,-76.5987415,2026-10-11T15:12:15Z
 e475fee8-9e45-4f28-a896-b68cbf942211,relation/1285319,Andrews East Course,,course,,,active,,,,,,http://www.aafbgc.com/course_info/East_Course_Layout.asp,,,,Andrews Air Force Base,MD,20762,US,38.7903714,-76.879687,2026-10-11T15:12:30Z
-e4e34202-f824-4b5c-9da1-3e32fec0c35e,relation/1583134,Fairway Hills Golf Course,,course,,,active,,,,,,,,,,Columbia,MD,21044,US,39.2335047,-76.8510515,2026-10-11T15:12:30Z
+e4e34202-f824-4b5c-9da1-3e32fec0c35e,relation/1583134,Fairway Hills Golf Course,,course,,,active,18,,,,+1 410 730 1112,,,,5100 Columbia Rd,Columbia,MD,21044,US,39.2335047,-76.8510515,2026-12-24T02:42:39Z
 e4ffa97e-9668-48e0-bc02-eb204aabb8b3,relation/6766270,Clifton Park Golf Course,,course,,,active,18,71,,,+1-410-243-3500,http://www.bmgcgolf.com/-clifton-park,,,2701 Saint Lo Drive,Baltimore,MD,21213,US,39.3225817,-76.5818383,2026-10-11T15:12:38Z
 e68c936c-120e-4f43-ae41-9347043ab8bf,,Gold,Congressional Country Club,course,4716d1ee-295f-4b34-b22d-05f07378a5b8,,active,,,,,,https://www.ccclub.org/,,,8500 River Road,Bethesda,MD,20817,US,38.9944074,-77.1786101,2026-12-14T01:42:50Z
 e68f8df7-6229-4ef7-9f5d-eaa28440335c,relation/13168370,Oakland Golf Course,,course,,,active,18,70,,,,,,,,Oakland,MD,21550,US,39.4251534,-79.4086255,2026-10-11T15:12:41Z
 e6cd6eb7-9808-4a84-91d0-7ed90b3c6829,way/258731764,Cumberland Country Club,,course,,,active,,,,,,https://www.cumberlandcc.com/,,,,Cumberland,MD,21502,US,39.6604685,-78.7267606,2026-10-28T17:19:43Z
 e7d800a4-fa7f-4f66-a8cf-a0bbee18be9c,way/131589871,Willow Springs Golf Course,,course,,,active,,,,,,,,,,Sykesville,MD,21784,US,39.3158634,-76.9655467,2026-10-11T15:11:57Z
 e7db0e2d-139f-462a-ace4-749ee99447b5,way/298243200,Bowie Golf and Coutry Club,,course,,,active,18,69,,,+1-301-262-8141,https://www.bowiegolf.com/,,,7420 Laurel Bowie Road,Bowie,MD,20715,US,38.9947937,-76.7622589,2026-10-11T13:30:27Z
-e829fdef-9cfb-4957-83a3-5ae88893247b,relation/9363443,Caves Valley Golf Club,,course,,,active,18,71,,,,https://www.cavesvalley.net/,,,,Owings Mills,MD,21117,US,39.4463073,-76.7397286,2026-10-11T13:31:37Z
+e829fdef-9cfb-4957-83a3-5ae88893247b,relation/9363443,Caves Valley Golf Club,,course,,,active,18,72,,,,https://www.cavesvalley.net/,,,,Owings Mills,MD,21117,US,39.4463073,-76.7397286,2026-12-24T02:43:03Z
 e8689d41-3e8e-466d-82b6-45a1301bb38b,way/52722379,Rum Pointe Seaside Golf Links,,course,,,active,18,72,,,+1-410-629-1414,https://rumpointe.com/,https://rumpointe.com/wp-content/themes/d3corp/pdf/scorecard.pdf,,7000 Rum Pointe Lane,Berlin,MD,21811,US,38.2457435,-75.1636899,2026-11-24T08:40:47Z
 e9ef09c7-6cd8-441c-ab70-6413c2b943f4,way/61338740,South River Golf Course,,course,,,active,,,,,,,,,,Edgewater,MD,21037,US,38.9166531,-76.5672842,2026-10-11T13:29:49Z
 eb440649-0dbb-484e-a2e9-1dd663f90161,way/372369920,United States Naval Academy Golf Club,,course,,,active,18,71,,,,,,,Greenbury Point Road,Annapolis,MD,21402,US,38.9966398,-76.467066,2026-10-11T15:12:14Z

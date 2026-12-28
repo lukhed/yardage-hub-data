@@ -4,13 +4,22 @@ course_id,tee_key,name,color,total_yardage
 380057a6-22ca-4fb2-b878-eaf1f75812fd,red,Red,red,4669
 380057a6-22ca-4fb2-b878-eaf1f75812fd,white,White,white,6101
 380057a6-22ca-4fb2-b878-eaf1f75812fd,yellow,Yellow,yellow,5590
+419b8bef-ba10-4c82-b660-42f103a01fa4,tee-1-unnamed,Tee 1 (unnamed),,6566
+419b8bef-ba10-4c82-b660-42f103a01fa4,tee-2-unnamed,Tee 2 (unnamed),,4672
 56a1259f-9559-448c-82bb-f1a9e20e20e0,black,Black,black,6979
 56a1259f-9559-448c-82bb-f1a9e20e20e0,burgandy,Burgandy,burgundy,5413
 56a1259f-9559-448c-82bb-f1a9e20e20e0,gold,Gold,gold,5908
 56a1259f-9559-448c-82bb-f1a9e20e20e0,royal,Royal,blue,6362
+5eac5bb8-b1bc-411f-b37b-819e92c0735f,beginner,Beginner,yellow,1026
+5eac5bb8-b1bc-411f-b37b-819e92c0735f,ladies-senior,Ladies & Senior,orange,1358
+5eac5bb8-b1bc-411f-b37b-819e92c0735f,men,Men,blue,1589
 6f8e56cb-864c-420b-ba09-aba83ed6d4cf,black,Black,black,2811
 6f8e56cb-864c-420b-ba09-aba83ed6d4cf,gold,Gold,gold,2294
 6f8e56cb-864c-420b-ba09-aba83ed6d4cf,white,White,white,2593
+861e9ff1-fae3-4e8a-ad12-1a6e2d677a49,black,Black,black,7130
+861e9ff1-fae3-4e8a-ad12-1a6e2d677a49,blue,Blue,blue,6508
+861e9ff1-fae3-4e8a-ad12-1a6e2d677a49,gold,Gold,gold,4694
+861e9ff1-fae3-4e8a-ad12-1a6e2d677a49,white,White,white,6002
 8b38e975-c827-4f6a-84de-5a0d4f2f723e,gold,Gold,gold,5815
 8b38e975-c827-4f6a-84de-5a0d4f2f723e,grey,Grey,grey,4275
 8b38e975-c827-4f6a-84de-5a0d4f2f723e,maroon,Maroon,maroon,6575

@@ -12,6 +12,9 @@ course_id,tee_key,gender,par,rating,slope
 34f8b8b1-25c5-4815-aa28-35cddc1ba76d,blue,,70,,
 34f8b8b1-25c5-4815-aa28-35cddc1ba76d,red,,70,,
 34f8b8b1-25c5-4815-aa28-35cddc1ba76d,white,,70,,
+3528e632-698b-46cc-8a17-9757e48820a0,blue-tees,,34,,
+3528e632-698b-46cc-8a17-9757e48820a0,red-tees,,34,,
+3528e632-698b-46cc-8a17-9757e48820a0,white-tees,,34,,
 38c5711c-655f-4b34-8d88-8e21b7f5a558,arnie-s-tee,F,72,76.6,137
 38c5711c-655f-4b34-8d88-8e21b7f5a558,arnie-s-tee,M,72,70.3,126
 38c5711c-655f-4b34-8d88-8e21b7f5a558,black-blue,M,72,72.0,129

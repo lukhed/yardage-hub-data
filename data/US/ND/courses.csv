@@ -2,11 +2,11 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 00503679-b4fe-41c6-bcfa-36bdcd762ba0,way/501079637,,,course,,,active,9,36,,,,,,,,,ND,,US,48.7725839,-97.7560378,2026-10-11T15:12:18Z
 05ba88f5-dbc0-411f-bbc3-10e0339ce677,way/48057195,Apple Creek Country Club,,course,,,active,,,,,,https://applecreekcountryclub.com/,,,,Bismarck,ND,58501,US,46.8052133,-100.6484332,2026-10-31T16:11:22Z
 076566b1-390a-4bf5-b0e9-e82dce7ceb40,way/277458559,,,course,,private,active,,,,,,,,,,,ND,,US,46.7590557,-96.8181857,2026-10-11T15:12:07Z
-07c0ec8b-7a37-425c-a7cd-657f1efcb2cb,way/692799447,Garrison Golf Club,,course,,,active,9,36,,,,,,,,Garrison,ND,58540,US,47.6428849,-101.3934738,2026-10-11T13:30:58Z
+07c0ec8b-7a37-425c-a7cd-657f1efcb2cb,way/692799447,Garrison Golf Club,,course,,,active,9,36,,,,,,,,Garrison,ND,58540,US,47.6428849,-101.3934738,2026-12-24T02:42:17Z
 0a6e7379-7a8c-4414-bc68-669dbf060553,way/592211137,Cando Golf Club,,course,,,active,9,35,,,+1 701 968 3813,https://www.candond.com/golf.html,,,,Cando,ND,58324,US,48.4974957,-99.1986117,2026-10-11T15:12:20Z
 0c16e639-cfa5-43e1-b244-4290ddb5d38c,way/48115781,Tom O'Leary Golf Course,,course,,,active,,,,,,,,,,Bismarck,ND,58501,US,46.8186976,-100.8005219,2026-10-11T13:29:44Z
 0ce9edf1-6ef0-4d59-896a-c4e9824de0f5,way/245874307,Bully Pulpit Golf Course,,course,,,active,18,72,,,,https://medora.com/bullypulpit/,,,,Medora,ND,58645,US,46.873956,-103.5341795,2026-12-20T16:41:40Z
-10d04e1a-953c-441f-9268-dc24228822ff,way/139757219,Valley City Golf & Country Club,,course,,,active,9,36,,,,,,,,Valley City,ND,58072,US,46.9316999,-97.9869952,2026-10-11T15:12:00Z
+10d04e1a-953c-441f-9268-dc24228822ff,way/139757219,Valley City Golf & Country Club,,course,,,active,9,36,,,,,,,,Valley City,ND,58072,US,46.9316999,-97.9869952,2026-12-24T02:41:33Z
 15376638-145a-47b9-8664-e509c349c7c0,way/791116483,,,course,,,active,,,,,,,,,,,ND,,US,48.6406809,-99.8008507,2026-10-11T15:12:21Z
 173065df-dac1-436c-811e-cdae6bd2f415,way/710181683,,,course,,,active,,,,,,,,,,,ND,,US,46.3744904,-102.3028234,2026-10-11T15:12:21Z
 175f2ffe-22cf-4d4d-b15e-3c476270507a,way/940595812,,,course,,,active,,,,,,,,,,,ND,,US,48.2868375,-99.4541807,2026-10-11T15:12:23Z
@@ -15,7 +15,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 1f300565-899d-42e3-976a-12770e5c3587,way/682338045,New Rockford Golf Course,,course,,,active,9,36,,,,,,,,New Rockford,ND,58356,US,47.7058368,-99.1325064,2026-10-11T15:12:20Z
 250e6c75-d892-4b32-a4a7-5f983850ee53,way/1374275707,Oakes Golf Club,,course,,,active,,,,,,,,,,Oakes,ND,58474,US,46.1697365,-98.0959172,2026-10-11T15:12:29Z
 258bdf25-8fed-4cb2-9449-30b2ac79881c,way/310874101,The Links of North Dakota at Red Mike Resort,,course,,,active,18,72,,,,,,,,Ray,ND,58849,US,48.1584896,-103.0494265,2026-10-11T15:12:12Z
-2b88da5a-ebbb-456d-b64f-5f8524892573,relation/13839740,Dakota Winds Golf Course,,course,,,active,18,72,,,,http://dakotamagic.com/golf,,,,Hankinson,ND,58041,US,45.9396245,-96.8250255,2026-10-11T15:06:51Z
+2b88da5a-ebbb-456d-b64f-5f8524892573,relation/13839740,Dakota Winds Golf Course,,facility,,,active,18,72,,,,http://dakotamagic.com/golf,https://dakotamagic.com/wp-content/uploads/2025/08/Dakota-Winds-Golf-Course-Score-Card-SMALL.pdf,,,Hankinson,ND,58041,US,45.9396245,-96.8250255,2026-12-22T22:38:26Z
 2e5f01cc-9034-48fa-8e13-d4e8f7839d98,way/798975029,,,course,,,active,,,,,,,,,,,ND,,US,47.5140459,-101.3605231,2026-10-11T15:12:21Z
 2f2ca5df-76b0-4b27-9f19-a15e57c02620,relation/13012097,Forman Golf Course,,course,,,active,9,36,,,,,,,,Forman,ND,58032,US,46.0989591,-97.6413361,2026-10-11T15:06:51Z
 312d1e06-7bea-499f-98d4-16f71c994b04,way/494039209,Lisbon Bissell Golf Course,,course,,,active,9,36,,,+1 701-683-4510,http://www.lisbonbissellgc.com/,,,Highway 32 North,Lisbon,ND,58054,US,46.4499843,-97.6863238,2026-10-11T13:30:48Z
@@ -31,16 +31,16 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 403f5a89-22c0-4d13-92b1-465fac5dc7aa,way/444687808,,,course,,,active,,,,,,,,,,,ND,,US,46.2551402,-99.58403,2026-10-11T15:12:15Z
 442177d4-a8f4-48b6-9f4e-a18df0e93241,way/913246488,,,course,,,active,,,,,,,,,,,ND,,US,48.053325,-97.1866533,2026-10-11T15:12:23Z
 45ec5255-51e9-4f87-a770-91fc6f0cb02b,way/68996146,Hillcrest Municiple Golf Course,,course,,,active,18,72,,,,,,,,Jamestown,ND,58401,US,46.9040342,-98.6766609,2026-10-11T15:11:55Z
-46b496b6-0aab-4e1f-aafb-0ec67e928d31,way/48017282,Mandan Municipal Golf Course,,course,,,active,9,35,,,,https://mandanparks.com/golfmandan/mandan-municipal/,,,,Mandan,ND,58554,US,46.8182404,-100.9053459,2026-10-11T15:11:53Z
+46b496b6-0aab-4e1f-aafb-0ec67e928d31,way/48017282,Mandan Municipal Golf Course,,course,,,active,9,35,,,,https://mandanparks.com/golfmandan/mandan-municipal/,,,,Mandan,ND,58554,US,46.8182404,-100.9053459,2026-12-24T02:41:19Z
 46db1f66-302b-4868-a6ca-0f50b2dee0ce,way/904754459,,,course,,,active,,,,,,,,,,,ND,,US,48.5574431,-102.6294655,2026-10-11T15:06:35Z
 47fd58b2-2c2c-496e-bf5a-0e161ba55eef,way/502938628,,,course,,,active,9,36,,,,,,,,,ND,,US,46.2644801,-100.2486388,2026-10-11T15:06:30Z
 48dcb61f-6aeb-43a2-be55-afff6e808260,way/1018563397,Tioga Golf Course,,course,,,active,9,36,,,,,,,,Tioga,ND,58852,US,48.4111848,-102.9580461,2026-10-11T15:12:24Z
-4993fb17-805b-43bc-b579-743d9c434c17,way/47969659,Prairie West Golf Course,,course,,,active,18,72,,,,,,,,Mandan,ND,58554,US,46.8082573,-100.8512152,2026-10-11T15:11:53Z
+4993fb17-805b-43bc-b579-743d9c434c17,way/47969659,Prairie West Golf Course,,course,,,active,18,72,,,,,,,,Mandan,ND,58554,US,46.8082573,-100.8512152,2026-12-24T02:41:19Z
 4c46b967-5c9d-4fdd-814d-e15065f42d35,way/58631312,,,course,,,active,9,35,,,,,,,,,ND,,US,47.6573204,-99.6211832,2026-10-11T15:11:55Z
-4d7aaec6-5137-492c-96d9-cb032f19f021,way/125177342,Fargo Country Club,,course,,,active,,,,,,https://fargocc.com,,,,Moorhead,ND,56560,US,46.8384478,-96.785088,2026-10-11T15:11:57Z
+4d7aaec6-5137-492c-96d9-cb032f19f021,way/125177342,Fargo Country Club,,course,,,active,,,,,,https://www.fargocc.com,,,,Moorhead,ND,56560,US,46.8384478,-96.785088,2026-12-24T02:41:29Z
 5474f6a8-712a-4bfa-a6ba-284b84abaf8d,way/592506825,,,course,,,active,,,,,,,,,,,ND,,US,46.4048715,-101.8332349,2026-10-11T15:12:20Z
 55da5a1c-2546-4fb6-b0df-510ae8202c68,way/58732569,,,course,,,active,,,,,,,,,,,ND,,US,47.4516474,-101.1489773,2026-10-11T15:11:55Z
-561b83de-5853-40ef-a2e1-7617fcc33053,way/692423732,Medicine Hole Golf Course,,course,,,active,9,36,,,,https://medicineholegolfcourse.com/,,,,Killdeer,ND,58640,US,47.3842241,-102.742057,2026-10-31T16:12:20Z
+561b83de-5853-40ef-a2e1-7617fcc33053,way/692423732,Medicine Hole Golf Course,,course,,,active,9,36,,,,https://medicineholegolfcourse.com/,,,,Killdeer,ND,58640,US,47.3842241,-102.742057,2026-12-24T02:42:17Z
 574fed75-ec0e-482a-bd34-b842c235072f,way/933387431,,,course,,,active,18,71,,,,,,,,,ND,,US,47.2491601,-100.9523272,2026-10-11T15:12:23Z
 5752956b-3c56-4e8d-b7fd-74edcd61df60,way/1067013701,Pebble Creek Golf Course,,course,,,active,9,35,,,,,,,,Bismarck,ND,58503,US,46.8396149,-100.7562386,2026-10-11T15:12:24Z
 5ae8ea2e-edb1-40c6-84e0-252090c39af9,way/695956658,,,course,,,active,18,70,,,,,,,,,ND,,US,46.8716599,-102.9878364,2026-10-11T15:12:21Z
@@ -48,6 +48,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 6822f001-6f9d-4074-85cb-faac9d8aa448,way/425703241,,,course,,,active,,,,,,,,,,,ND,,US,48.4037843,-97.7475716,2026-10-11T15:12:15Z
 69ac8e56-b5e6-497a-b0fb-8a60c95671c5,way/724142569,,,course,,,active,9,36,,,,,,,,,ND,,US,47.9441317,-102.1339512,2026-10-11T15:06:33Z
 69fdab37-c6f8-402b-a737-aa5be486d3b1,way/495775352,Lidgerwood Golf Course,,course,,,active,9,35,,,+1-701-538-4312,https://lidgerwoodgolfcourse.weebly.com/,,,1st Street Southeast,Lidgerwood,ND,58053,US,46.0738018,-97.1386912,2026-10-31T16:12:18Z
+6a80b406-9b37-4829-9330-66ea75d3a9aa,,Wahpeton,Dakota Winds Golf Course,course,2b88da5a-ebbb-456d-b64f-5f8524892573,,active,18,72,,,,http://dakotamagic.com/golf,https://dakotamagic.com/wp-content/uploads/2025/08/Dakota-Winds-Golf-Course-Score-Card-SMALL.pdf,,,Hankinson,ND,58041,US,45.9396245,-96.8250255,2026-12-22T22:38:47Z
 6db7ea36-1585-480b-a0ec-bd9353916f6a,way/828570493,,,course,,,active,9,36,,,,,,,,,ND,,US,46.5847265,-99.1464613,2026-10-11T15:12:23Z
 6fc9968d-1217-427d-b530-348f60075c5a,way/566802789,,,course,,,active,,,,,,,,,,,ND,,US,48.9822762,-101.6335667,2026-10-11T15:12:18Z
 764ddb3b-be82-47dc-9e0d-2b1a4fa3179d,way/127359007,,,course,,,active,,,,,,,,,,,ND,,US,46.8639004,-102.8263037,2026-10-11T15:11:57Z
@@ -73,6 +74,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 95c21c98-449f-4e1a-bc45-b5ba23f81a1a,way/852532291,Hawktree Golf Club,,course,,,active,,,,,,https://hawktree.com/,,,3400 Burnt Creek Loop,Bismarck,ND,58503,US,46.8983201,-100.8457065,2026-10-11T15:06:35Z
 95fca10e-39f3-4b02-9f28-b084dd1bd767,way/367133306,,,course,,,active,9,36,,,,,,,,,ND,,US,46.6541199,-97.2581789,2026-10-11T15:12:14Z
 9996fb91-a712-4b25-a1d0-c90b0f405e57,way/700016443,Louse Creek Country Club,,course,,,active,9,36,,,,,,,,Flasher,ND,58535,US,46.4480503,-101.2346108,2026-10-11T15:12:21Z
+9ab5fab5-12ea-4ee4-abed-c4d8cbbe3871,,Sisseton,Dakota Winds Golf Course,course,2b88da5a-ebbb-456d-b64f-5f8524892573,,active,18,72,,,,http://dakotamagic.com/golf,https://dakotamagic.com/wp-content/uploads/2025/08/Dakota-Winds-Golf-Course-Score-Card-SMALL.pdf,,,Hankinson,ND,58041,US,45.9396245,-96.8250255,2026-12-22T22:38:46Z
 9d1b90f2-58ac-4912-b5cc-5e69e19eaf94,way/504453215,Garden Gate Golf Course,,course,,,active,9,,,,,,,,,Dunseith,ND,58329,US,48.8379424,-100.0456343,2026-10-11T15:12:18Z
 9e02d7a4-ad28-4888-b679-1139d3d1d3a7,way/503259814,,,course,,,active,,,,,,,,,,,ND,,US,46.1452653,-103.3944261,2026-10-11T13:30:51Z
 9f245f0f-07b9-4b73-a96e-363a2ccf9c2c,way/406705865,Rugby Country Club,,course,,,active,9,36,,,,,,,,Rugby,ND,58368,US,48.3579148,-99.968826,2026-10-11T13:30:44Z
@@ -95,7 +97,7 @@ c99a631a-b0a3-4fea-8fa4-bbcdfb9fb3dd,way/909686316,,,course,,,active,,,,,,,,,,,N
 cc45ac55-3f90-4b55-bef9-a1496cfc2675,way/803899225,,,course,,,active,9,36,,,,,,,,,ND,,US,48.8966617,-99.6835829,2026-10-11T15:12:21Z
 cca7ea03-6d97-4e85-93e9-dd50ecd4859b,way/124450236,Edgewood Golf Course,,course,,,active,18,71,,,,,,,,Fargo,ND,58102,US,46.9292943,-96.7668794,2026-10-11T15:06:10Z
 ce09c1d7-13eb-45ad-a3c7-99b134daec7c,way/894992404,,,course,,,active,,,,,,,,,,,ND,,US,48.4355503,-103.7459832,2026-10-11T15:12:23Z
-ce89fc54-a015-453e-930c-8f858de38f4e,relation/1711846,Maple River Golf Club,,course,,,active,18,72,,,,https://maplerivergolfclub.com/,,,,Mapleton,ND,58059,US,46.8816598,-97.0669384,2026-10-31T16:12:19Z
+ce89fc54-a015-453e-930c-8f858de38f4e,relation/1711846,Maple River Golf Club,,course,,,active,18,72,,,,https://maplerivergolfclub.com/,,,,Mapleton,ND,58059,US,46.8816598,-97.0669384,2026-12-24T02:42:39Z
 cf7b1de9-951c-428c-bd52-ba848e469168,way/736395732,,,course,,,active,,,,,,,,,,,ND,,US,47.9361644,-97.394028,2026-10-11T15:06:33Z
 d7f4fe4f-52b4-486b-a4b8-009b8339cd78,way/503644834,,,course,,,active,,,,,,,,,,,ND,,US,47.7275973,-97.6210222,2026-10-11T13:30:51Z
 db41c181-af1f-42cf-ade9-8c32b7b24afd,way/511317457,,,course,,,active,,,,,,,,,,,ND,,US,46.5198778,-99.7622753,2026-10-11T15:12:18Z
