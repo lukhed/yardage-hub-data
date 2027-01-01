@@ -113,7 +113,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 0d3ed484-80a0-4a47-9ccf-e1d3f60c3bef,way/56720367,Village Green,,course,,,active,,,,,,https://www.villagegreengolfclub.com/,,,,Sarasota,FL,34239,US,27.3022292,-82.5002351,2026-10-23T15:48:16Z
 0d6d5362-e962-4325-a848-a73a17ea089c,relation/4016652,Club Renaissance,,course,,,active,18,72,,,+1-813-633-1015,https://clubrenaissance.clublink.com/,https://s3.amazonaws.com/ps3.cdn-club.link/assets/Scorecards/2017/US%20clubs/ClubRenaissance_scorecard_18hole.pdf,,2121 South Pebble Beach Boulevard,Sun City Center,FL,33573,US,27.6951092,-82.3527418,2026-11-14T10:41:17Z
 0d769fcf-3bd7-4d84-a69f-6f7b1f502ff5,way/1111533765,Weston Hills Country Club Golf Course,,course,,,active,,,,,,https://www.theclubatwestonhills.com/,,,2600 Country Club Way,Weston,FL,33332,US,26.1065394,-80.4039142,2026-10-11T15:12:24Z
-0d80e2f9-d9e2-4d13-939d-609409444db1,way/1195424725,,,course,,,active,,,,,,,,,,,FL,,US,28.2466793,-82.2032032,2026-10-11T15:06:38Z
 0dbe6069-c00d-40ed-9998-e675297eab5e,way/1234411119,,,course,,,active,,,,,,,,,,,FL,,US,27.0812038,-82.3641651,2026-10-11T15:12:28Z
 0dc39ed5-6163-4845-9b61-2d07273f5982,relation/5464162,Avila Golf & Country Club,,course,,,active,18,71,,,+1 813-961-1770,https://www.avilagolf.com/,,,943 Guisando De Avila,Tampa,FL,33613,US,28.1101895,-82.4720374,2026-10-11T15:12:36Z
 0dfb4e4b-0c0f-41c9-ad81-524cae5f9610,,Copperhead,Innisbrook Golf Resort,course,3e5ea95a-9276-4fd8-8d19-97b592767317,,active,,71,,,+1 727-942-2000,https://www.innisbrookgolfresort.com/,,,36750 US Hwy 19 N,Palm Harbor,FL,34684,US,28.1119418,-82.7596516,2026-12-22T22:52:52Z
@@ -125,7 +124,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 0ea9182c-a4d6-40fe-a011-e2f09424dc38,relation/11285860,Golf Club of the Everglades,,course,,,active,,,,,+1-239-354-4727,http://www.golfcluboftheeverglades.com/,,,8835 Vanderbilt Beach Road,Naples,FL,34120,US,26.2514169,-81.6565043,2026-12-24T02:43:03Z
 0eb9d0cd-cd0f-4592-92a1-eb43d30e132a,way/1237004360,,,course,,,active,,,,,,,,,,,FL,,US,28.1644332,-82.5115469,2026-10-11T15:12:28Z
 0eba5507-c507-4467-be03-c7a42a2b1375,way/1112187558,,,course,,,active,,,,,,,,,,,FL,,US,28.5408719,-82.570016,2026-10-11T15:12:24Z
-0ec1f852-10e4-41c1-bbb2-bab8bc43d68f,node/7773621676,The Club at Renaissance,,course,,,active,,,,,+1-239-561-4170,https://www.theclubatrenaissance.com/,,,12801 Renaissance Way,Fort Myers,FL,33912,US,26.5564469,-81.8002859,2026-10-11T13:29:32Z
 0ef3ae4d-cbdf-4823-bd03-cc88338947c3,relation/4055120,Aquarina Country Club,,course,,,active,,,,,+1 321-676-8923,http://www.aquarinagolf.com/,,,7500 South Highway A1A,Melbourne Beach,FL,32951,US,27.9229057,-80.4871251,2026-12-24T02:42:54Z
 0efc53ec-0f2c-444e-884d-5e14652bbb5d,relation/4022912,Imperial West Course,,course,,,active,,,,,+1-239-597-8165,http://www.imperialgolfclub.org/,,,1808 Imperial Golf Course Boulevard,Naples,FL,34110,US,26.2903465,-81.7859495,2026-12-24T02:43:16Z
 0efc53ec-0f2c-444e-884d-5e14652bbb5d,relation/21812423,Imperial West Course,,course,,,active,,,,,+1-239-597-8165,http://www.imperialgolfclub.org/,,,1808 Imperial Golf Course Boulevard,Naples,FL,34110,US,26.2903465,-81.7859495,2026-12-24T02:43:16Z
@@ -480,7 +478,8 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 36ce8be0-87c1-4907-ac6c-13c9332be2d1,relation/15720178,,,course,,,active,,,,,,,,,,,FL,,US,30.258555,-82.9117217,2026-10-11T15:12:43Z
 36d052bb-8557-4686-9ad7-9ae196b7e311,relation/16933277,,,course,,,active,,,,,,,,,,,FL,,US,28.0902169,-81.6858877,2026-10-11T15:12:43Z
 36dab496-c3f3-4845-90c2-f56cc64c67eb,way/302072954,Caloosa Golf & Country Club,,course,,,active,18,72,,,+1 813 634 2870,https://golfcaloosa.com/,https://golfcaloosa.com/scorecard-map/,,2115 Caloosa Boulevard,Sun City Center,FL,33573,US,27.7319638,-82.3449192,2026-11-14T10:41:23Z
-36e9e192-cb37-4566-a9a8-354fcd1e16e3,way/415389230,Tesero Golf Club,,course,,,active,,,,,,https://tesoroclub.com/,,,125 SE VIA TESORO BLVD,PORT ST. LUCIE,FL,34984,US,27.2244234,-80.3270866,2026-10-11T13:30:44Z
+36e9e192-cb37-4566-a9a8-354fcd1e16e3,way/415389230,Watson Course,Tesoro Club,course,ba520053-6431-4ff8-aa41-ed4062fd4e73,,active,18,,,,,https://tesoroclub.com/,,,125 SE VIA TESORO BLVD,PORT ST. LUCIE,FL,34984,US,27.2244234,-80.3270866,2026-12-30T19:53:10Z
+36e9e192-cb37-4566-a9a8-354fcd1e16e3,way/415389232,Watson Course,Tesoro Club,course,ba520053-6431-4ff8-aa41-ed4062fd4e73,,active,18,,,,,https://tesoroclub.com/,,,125 SE VIA TESORO BLVD,PORT ST. LUCIE,FL,34984,US,27.2244234,-80.3270866,2026-12-30T19:53:10Z
 36f6f40d-6baf-4041-980d-009cd34d03e6,way/493358897,,,course,,,active,,,,,,,,,,,FL,,US,27.4013403,-82.5455067,2026-10-11T15:12:17Z
 36fe6195-17fb-4b57-bc38-b32a2a078dc0,relation/7340952,,,course,,,active,,,,,,,,,,,FL,,US,30.4928454,-86.4372457,2026-10-11T15:12:38Z
 37466db6-39f2-4cd3-bd28-e8bc28ff459e,relation/16853521,,,course,,,active,,,,,,,,,,,FL,,US,28.9368538,-81.2682357,2026-10-11T15:12:43Z
@@ -558,6 +557,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 3fbad7a5-fa03-4d5a-bb2e-713ed626d079,relation/4029388,Lexington Country Club,,course,,,active,18,72,,,+1-239-437-0404,https://lexingtoncountryclub.com/,,,16257 Willowcrest Way,Fort Myers,FL,33908,US,26.4948864,-81.9068341,2026-12-24T02:42:54Z
 3fec1a31-921f-48db-b28c-d577a796e53c,node/13635056129,Honeysuckle Executive Golf Course,,course,,,active,9,28,,,,,,,7600 Busche Boulevard,Sumterville,FL,33585,US,28.7524267,-81.975734,2026-12-24T02:42:39Z
 3fec1a31-921f-48db-b28c-d577a796e53c,way/1594282886,Honeysuckle Executive Golf Course,,course,,,active,9,28,,,,,,,7600 Busche Boulevard,Sumterville,FL,33585,US,28.7524267,-81.975734,2026-12-24T02:42:39Z
+3fec1a31-921f-48db-b28c-d577a796e53c,relation/21179617,Honeysuckle Executive Golf Course,,course,,,active,9,28,,,,,,,7600 Busche Boulevard,Sumterville,FL,33585,US,28.7524267,-81.975734,2026-12-24T02:42:39Z
 3ffe8bb5-b55f-4de4-b371-8675962f87ed,relation/4020317,Oyster Creek Golf Club,,course,,,active,18,60,,,+1-941-475-0334,https://www.oystercreekgolfclub.com/,https://www.oystercreekgolfclub.com/about-us/,,6651 Oriole Boulevard,Englewood,FL,34224,US,26.9253403,-82.3088788,2026-11-13T05:41:17Z
 4014c3e1-e1f6-4534-8f09-dbf53a25c699,way/1178343401,,,course,,,active,,,,,,,,,,,FL,,US,29.7845968,-82.0556577,2026-10-11T15:12:27Z
 401c637c-3f4e-489c-b0ac-058af91e0693,way/1232366642,,,course,,,active,,,,,,,,,,,FL,,US,28.503364,-81.714901,2026-10-11T15:12:28Z
@@ -655,8 +655,10 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 4bdd4852-c016-40bb-9f37-1adb9ff9e4fb,relation/4066864,Colony West Golf Club - Glades Course,,course,,,active,18,64,,,+1 954-721-7710,https://www.colonywestgolfclub.com/,https://www.colonywestgolfclub.com/the-course/,,6800 Northwest 88th Avenue,Tamarac,FL,33321,US,26.2038161,-80.2763964,2026-11-13T11:44:54Z
 4bedd693-879c-48b4-a349-a67834769a76,relation/16933275,,,course,,,active,,,,,,,,,,,FL,,US,28.0955487,-81.6860886,2026-10-11T15:06:53Z
 4c053d12-8e46-4e15-be16-51ce23fb5f51,relation/2746442,Dunedin Stirling Links,,course,,,active,,,,,+1-727-733-6728,https://www.dunedingolf.com/,,,,Dunedin,FL,34698,US,28.0439247,-82.7812854,2026-10-11T15:12:33Z
-4c0b6fbe-ba9a-408e-89ae-87fa06a2ad39,relation/16169731,Silverado Golf and Country Club,,course,,,active,,,,,,https://silveradogolfcourse.com/,,,,Zephyrhills,FL,,US,28.2521244,-82.2048903,2026-12-25T17:39:59Z
-4c0b6fbe-ba9a-408e-89ae-87fa06a2ad39,way/1576256794,Silverado Golf and Country Club,,course,,,active,,,,,,https://silveradogolfcourse.com/,,,,Zephyrhills,FL,,US,28.2521244,-82.2048903,2026-12-25T17:39:59Z
+4c0b6fbe-ba9a-408e-89ae-87fa06a2ad39,relation/16169731,Silverado Golf and Country Club,,course,,,active,18,72,,,,https://silveradogolfcourse.com/,,,,Zephyrhills,FL,,US,28.2521244,-82.2048903,2026-12-30T19:53:10Z
+4c0b6fbe-ba9a-408e-89ae-87fa06a2ad39,way/1576256794,Silverado Golf and Country Club,,course,,,active,18,72,,,,https://silveradogolfcourse.com/,,,,Zephyrhills,FL,,US,28.2521244,-82.2048903,2026-12-30T19:53:10Z
+4c0b6fbe-ba9a-408e-89ae-87fa06a2ad39,way/1195424725,Silverado Golf and Country Club,,course,,,active,18,72,,,,https://silveradogolfcourse.com/,,,,Zephyrhills,FL,,US,28.2521244,-82.2048903,2026-12-30T19:53:10Z
+4c0b6fbe-ba9a-408e-89ae-87fa06a2ad39,way/1195426568,Silverado Golf and Country Club,,course,,,active,18,72,,,,https://silveradogolfcourse.com/,,,,Zephyrhills,FL,,US,28.2521244,-82.2048903,2026-12-30T19:53:10Z
 4c195969-3b59-420b-9778-8cbea9085a85,relation/4036724,The Country Club of Sebring,,course,,,active,,,,,+1-863-382-3500,https://www.countryclubofsebring.net/,,,4800 Haw Branch Road,Sebring,FL,33875,US,27.4507107,-81.523069,2026-10-11T15:12:35Z
 4c2aef9c-2afd-43fb-b4f0-7996aad71478,relation/4065694,Kings Point Executive Golf Course,,course,,,active,,,,,+1-561-499-7840,https://www.kingspointdelray.com/golf.html,,,,Delray Beach,FL,33484,US,26.4424652,-80.1391036,2026-10-11T15:12:35Z
 4c396bec-af92-4d6c-be1b-b1cd97019a06,way/697248497,Fernandina Beach Municipal Golf Course,,course,,,active,,,,,,,,,,Fernandina Beach,FL,32034,US,30.6034667,-81.4537395,2026-10-11T15:12:21Z
@@ -762,7 +764,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 5745bfae-3f1c-4759-8918-f2cf43a171fd,relation/1767706,MetroWest Golf Club,,course,,,active,18,72,,,,https://www.metrowestgolf.com/,https://www.metrowestgolf.com/scorecard/,,,Orlando,FL,32835,US,28.5164842,-81.4843589,2026-12-27T05:44:00Z
 577a038a-bea0-4b7b-80e5-6daae5a4aded,way/1178343399,,,course,,,active,,,,,,,,,,,FL,,US,29.9445142,-82.0650712,2026-10-11T13:31:09Z
 579db82c-872b-442e-9099-7786aa4a47e9,relation/2512100,Tanglewood Golf Club,,course,,,active,18,72,,,,https://www.tanglewood-golf.com/,https://www.tanglewood-golf.com/golf/course-detail,,5916 Tanglewood Drive,Milton,FL,32570,US,30.6500439,-87.0782911,2026-12-27T08:43:46Z
-57b44edf-2c95-49af-b931-3dba4bc5b1f8,way/405199506,Belle Glade Municipal Golf Club,,course,,,active,9,,,,,,,,,,FL,,US,26.7027816,-80.7114845,2026-12-24T02:42:04Z
 57b48c9e-7f8c-403f-ae44-833a8045ecc5,relation/4029570,Wildcat Crossing Golf Club,,course,,,active,18,71,,,+1-239-369-8216,https://wildcat-crossing.com/,,,350 Homestead Road South,Lehigh Acres,FL,33936,US,26.5739429,-81.629374,2026-10-22T13:05:16Z
 57fd4cd8-2016-40a1-8a14-fcb57813d601,relation/7394788,Boca Woods Country Club,,facility,,,active,,,,,+1-561-487-2800,https://www.bocawoodscc.com/,https://www.bocawoodscc.com/documents/20124/47501/Boca_Woods_FL_Woods_2_26.pdf/51788fac-94cc-8811-9390-13b450821af5?t=1778841497693,,10471 Boca Woods Lane,Boca Raton,FL,33428,US,26.3569288,-80.2135385,2026-12-22T22:31:17Z
 580b60f8-de0f-467b-9fa1-6fef787b5770,relation/15559177,,,course,,,active,,,,,,,,,,,FL,,US,30.3873265,-87.0523973,2026-10-11T13:31:48Z
@@ -1022,7 +1023,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 78250135-def2-4aee-82a2-e803cd440c38,relation/3392667,,,course,,,active,18,72,,,,,,,,,FL,,US,30.1054552,-81.6103484,2026-10-11T15:12:33Z
 783b0cf2-66a1-47a7-9100-26e9b7923f96,way/1189051642,,,course,,,active,,,,,,,,,,,FL,,US,29.0301356,-82.3065161,2026-10-11T15:12:27Z
 785853e8-52f2-430a-8734-fa723938554e,way/1177150997,,,course,,,active,,,,,,,,,,,FL,,US,30.6060234,-81.4473406,2026-10-11T15:06:38Z
-78af68b2-e88c-4403-bebe-6452ad72c30e,way/415389232,Tesero Golf Club,,course,,,active,,,,,,https://tesoroclub.com/,,,125 SE VIA TESORO BLVD,PORT ST. LUCIE,FL,34984,US,27.2276273,-80.3214297,2026-10-11T15:12:15Z
 78b91601-8eef-4fb6-9186-07d6a6091f7f,way/331326486,El Diablo & El Santiago Golf Course (The Villages),,par3,,,active,,,,,+1-352-750-6670,https://golfthevillages.com/,,,2381 Enrique Dr,The Villages,FL,32162,US,28.9498634,-81.98477,2026-10-11T15:06:24Z
 78e3e7ed-6cd3-48d8-b1fa-96d2212fa88b,way/976384744,Grove XXIII,,course,,,active,18,72,,,,,,,2323 South East Blackcat Way,Hobe Sound,FL,33455,US,27.0789113,-80.218375,2026-10-11T15:12:24Z
 790831dd-2745-4780-83d6-62cb1b15ea6a,way/1140741070,,,course,,,active,,,,,,,,,,,FL,,US,30.4567276,-86.6257633,2026-10-11T15:12:27Z
@@ -1050,7 +1050,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 7b13e311-bc4e-43dd-886c-ed541eee715e,relation/7091571,Venetian Bay Golf Club,,course,,,active,18,72,,,+1-386-424-5775,https://www.venetianbaygolf.com/,,,63 North Airport Road,New Smyrna Beach,FL,32168,US,29.0225056,-81.0169724,2026-10-11T15:12:38Z
 7b26da16-d7ee-405b-bf7c-f7d69c83d53c,relation/3557090,,,course,,,active,,,,,,,,,,,FL,,US,28.9849588,-82.193522,2026-10-11T15:12:33Z
 7b327be3-9b34-4d82-bbd1-dba7879f8422,relation/16739800,The Saints at Port Saint Lucie Golf Course,,course,,,active,18,72,,,,https://www.cityofpsl.com,,,2601 Southeast Morningside Boulevard,Port St. Lucie,FL,34952,US,27.2600756,-80.3010467,2026-10-11T15:12:43Z
-7b339821-5852-4de0-acf1-c1b09c977a92,way/1195426568,,,course,,,active,,,,,,,,,,,FL,,US,28.2580909,-82.2018661,2026-10-11T15:12:27Z
 7b78f908-f7c7-4c7c-8eed-65ff2d1e1919,way/305929043,The Habitat,,course,,,active,18,72,,,,https://brevard.golf/,,,2374 Oak Street,Melbourne Beach,FL,32951,US,27.9585353,-80.5593648,2026-12-24T02:41:58Z
 7be5fd8d-53f0-4d70-85e6-4f05d9e3f9b7,way/303203536,Golf Hammock Golf and Country Club,,course,,,active,,,,,+1-863-382-2151,http://golfhammockgolfandcountryclub.com/,,,2222 Golf Hammock Drive,Sebring,FL,33872,US,27.4768904,-81.5061972,2026-10-11T15:06:24Z
 7be61107-69a1-4dab-b45a-9cc96a9a0681,way/1136084343,,,course,,,active,,,,,,,,,,,FL,,US,30.2480569,-85.6268677,2026-12-24T02:42:26Z
@@ -1098,7 +1097,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 80e2d64a-d796-47ff-b706-2c09cf93c21c,way/1178683800,,,course,,,active,,,,,,,,,,,FL,,US,27.2548786,-81.3990504,2026-10-11T15:06:38Z
 80eb9c61-8cb7-41b1-b5c5-8678dd5dc7d7,way/1172923713,,,course,,,active,,,,,,,,,,,FL,,US,30.1691272,-82.6722235,2026-10-11T15:12:27Z
 8115584e-f136-4c1f-ae0a-1ba33269ba46,way/1545177207,Dunes Island Club,,course,,,active,18,70,,,,https://www.sanibeldunesresort.com/,https://www.sanibeldunesresort.com/the-course/,,949 Sand Castle Road,Sanibel,FL,33957,US,26.4545338,-82.0464226,2026-12-26T08:37:31Z
-814bf593-7ca4-476e-8fa2-cfb30b5820bb,relation/21179617,Honeysuckle Executive Golf Course,,course,,,active,,,,,,,,,,Sumterville,FL,33585,US,28.7490377,-81.9741213,2026-10-11T15:06:54Z
 81779175-d58f-425d-8e93-6d2351655761,way/112673308,TPC Blue Monster,,course,,,active,,,,,+1-305-592-2000,https://www.trumpgolfdoral.com/blue-monster,,,4400 N.W. 87th Avenue,Miami,FL,33178,US,25.8197001,-80.3425041,2026-10-11T15:11:57Z
 81bd2134-95a8-4a94-8184-284afe452789,relation/4037170,Highland Fairways Golf Club,,course,,private,active,,,,,,http://www.highlandfairwaysgolf.com/,,,,Lakeland,FL,33810,US,28.084948,-81.9907214,2026-10-11T15:12:35Z
 82054b92-31ff-41ce-a0ef-96359e9977bf,way/155298197,Manatee Cove Golf Club,,course,,,active,18,71,,,,https://www.gopatrickfl.com/,,,861 Marina Road,Patrick Space Force Base,FL,32925,US,28.2197319,-80.6095445,2026-12-24T02:41:33Z
@@ -1299,7 +1297,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 9d839130-36e1-43f6-918b-cf052ac0cb81,way/461579183,King's Dunes Course,,course,,,active,,,,,+1-941-907-4700,https://www.lakewoodranchgolf.com/,,,7650 Legacy Boulevard,Lakewood Ranch,FL,34202,US,27.4114208,-82.417428,2026-10-11T15:12:17Z
 9d869e0d-905b-415e-9b24-53bd3aa9f112,way/163833016,,,course,,,active,,,,,,,,,,,FL,,US,26.2971861,-81.7478855,2026-10-11T15:12:01Z
 9d9c667b-f0d7-4c58-92ca-d946d3153330,relation/16881666,,,course,,,active,,,,,,,,,,,FL,,US,27.2200053,-82.4718001,2026-10-11T13:31:48Z
-9db44064-5e39-4a0e-8819-6819d0a74c2a,way/415389231,Tesero Golf Club - Palmer,,course,,,active,,,,,,https://tesoroclub.com/,,,125 SE VIA TESORO BLVD,PORT ST. LUCIE,FL,34984,US,27.2262452,-80.3348097,2026-10-11T15:12:15Z
 9dc01ac7-8fa8-4e59-9316-69c8288fe41f,relation/16015822,,,course,,,active,,,,,,,,,,,FL,,US,29.4101379,-81.6364425,2026-10-11T15:12:43Z
 9e079760-4cf7-42b5-9b83-4c8d2325de7d,relation/5462439,IMG Academy Golf Club,,course,,,active,,,,,+1-941-758-1464,https://www.imgacademygolfclub.com/,,,,Bradenton,FL,34210,US,27.4330391,-82.6021137,2026-10-11T15:06:47Z
 9e13e5cd-9af6-4839-afa9-fcba52023257,way/1140741016,,,course,,,active,,,,,,,,,,,FL,,US,30.431219,-86.6816572,2026-10-11T15:12:27Z
@@ -1403,7 +1400,8 @@ aa28391b-efcf-407b-b60c-de1969949c2b,relation/5462409,The Country Club of Mount 
 aa4028e3-d4ad-4655-a558-32b48e90f17e,way/23986980,Turnberry Isle Country Club,,course,,,active,,,,,,https://www.turnberryislecountryclub.com/,,,,,FL,,US,25.9605434,-80.133026,2026-12-24T17:42:22Z
 aa7aad15-0416-4f96-9313-9a62e8b1207b,way/196475840,Congo River Golf,,course,,,active,,,,,,https://www.congoriver.com/bonita-springs-experience-the-congo-golf.html,,,,Bonita Springs,FL,34134,US,26.3871616,-81.8096746,2026-10-11T13:30:03Z
 aab1280b-8107-441c-8e07-3610c2c97008,relation/16660693,Evans Prairie Country Club (The Villages),,course,,,active,,,,,+1-352-205-8910,https://golfthevillages.com/,,,1824 Evans Prairie Trail,The Villages,FL,32163,US,28.8543167,-81.999456,2026-10-11T15:12:43Z
-aad7a5d7-1753-4fd7-ad23-9de6acc0b286,way/1594717212,Tesoro Golf Club - Palmer,,course,,,active,,,,,,https://tesoroclub.com/,,,,,FL,,US,27.2290099,-80.3331209,2026-12-24T17:43:04Z
+aad7a5d7-1753-4fd7-ad23-9de6acc0b286,way/1594717212,Palmer Course,Tesoro Club,course,ba520053-6431-4ff8-aa41-ed4062fd4e73,,active,,,,,,https://tesoroclub.com/,,,125 SE VIA TESORO BLVD,PORT ST. LUCIE,FL,34984,US,27.2290099,-80.3331209,2026-12-30T19:53:10Z
+aad7a5d7-1753-4fd7-ad23-9de6acc0b286,way/415389231,Palmer Course,Tesoro Club,course,ba520053-6431-4ff8-aa41-ed4062fd4e73,,active,,,,,,https://tesoroclub.com/,,,125 SE VIA TESORO BLVD,PORT ST. LUCIE,FL,34984,US,27.2290099,-80.3331209,2026-12-30T19:53:10Z
 aadb8cfd-100b-4b58-aad0-e66092bff020,relation/4054123,North Shore Golf Club,,course,,,active,18,72,,,+1-407-277-9277,https://www.golfatnorthshore.com/,https://golfatnorthshore.com/golf/,,11507 North Shore Golf Club Boulevard,Orlando,FL,32832,US,28.4022106,-81.223225,2026-11-14T05:37:27Z
 aae11a0a-3214-4d89-afe4-c43144c86ca8,relation/16884543,,,course,,,active,,,,,,,,,,,FL,,US,27.2282554,-80.8173837,2026-10-11T15:12:43Z
 aaed8b31-d2b2-4446-a46f-76125040dd98,way/1232593311,,,course,,,active,,,,,,,,,,,FL,,US,26.880353,-82.262445,2026-10-11T13:31:12Z
@@ -1473,7 +1471,7 @@ b37b9147-363b-4784-aabf-f313563a8399,relation/16881665,,,course,,,active,,,,,,,,
 b3ebc1a0-f7c7-4d64-a953-6cff9c878e36,relation/4670758,Naples Heritage Golf & Country Club,,course,,private,active,18,72,,,+1-239-417-2555,https://www.nhgcc.com/,,,,Naples,FL,34112,US,26.1328838,-81.6984472,2026-12-24T02:42:59Z
 b3eededa-2bf6-46e3-a235-a070ab9051da,relation/4055702,Oak Harbor,,course,,,active,,,,,+1-772-562-3808,http://oakharborfl.com/,,,4755 South Harbor Drive,Vero Beach,FL,32967,US,27.6771968,-80.3954335,2026-10-11T15:12:35Z
 b4097c3c-57f4-458c-8f6e-691cad2c594e,way/88149630,Jacararanda Golf Course,,facility,,,active,,,,,,https://jacarandagolfclub.com/,https://jacarandagolfclub.com/Golf/East-Course,,9200 W Broward Blvd,Plantation,FL,33324,US,26.1127136,-80.2717239,2026-12-22T23:06:16Z
-b41f6459-20e5-47f4-8600-59ccb7f64a60,relation/14879169,Boca Raton Golf & Racquet Club,,course,,,active,,,,,,https://www.thebocaratonclub.com/,,,,,FL,,US,26.4165636,-80.1093872,2026-12-24T17:42:36Z
+b41f6459-20e5-47f4-8600-59ccb7f64a60,relation/14879169,Boca Raton Golf & Racquet Club,,course,,,active,,,,,,https://www.myboca.us/2043/Boca-Raton-Golf-Racquet-Club,,,,,FL,,US,26.4165636,-80.1093872,2026-12-30T19:53:10Z
 b42991a1-658b-4b7e-bb22-4c5ed668ca91,,East Course,Orangebrook Golf & Country Club,course,7f93889b-cca3-480d-82d0-044d6546c226,,active,18,72,,,+1-954-967-4653,https://www.orangebrook.com/,https://www.orangebrook.com/scorecard/,,400 Entrada Drive,Hollywood,FL,33021,US,26.0031509,-80.1714973,2026-11-13T11:45:01Z
 b484d232-96b5-456e-98da-5da4e919fd90,way/1232593295,,,course,,,active,,,,,,,,,,,FL,,US,26.9756018,-82.2185312,2026-10-11T15:12:28Z
 b48f8d91-2cdf-49bd-ae26-00928ce5e834,way/1234402374,,,course,,,active,,,,,,,,,,,FL,,US,27.280785,-82.4086636,2026-10-11T15:12:28Z
@@ -1533,6 +1531,7 @@ ba07c3b8-67b0-4cef-a29a-286adbf01f61,relation/5454444,Hibiscus Golf Club,,course
 ba1bf175-53fa-41b8-845b-102403660f81,way/257501631,Quail Valley Golf Club,,course,,,active,18,72,,,+1-772-299-0093,https://www.quailvalleygolfclub.com/,,,6545 Pinnacle Drive,Vero Beach,FL,32967,US,27.7120009,-80.4829917,2026-10-11T13:30:12Z
 ba214a73-4a4f-4b60-9bec-a465e6a91c9e,way/85227523,,,course,,,active,,,,,,,,,,,FL,,US,30.4023533,-84.2213999,2026-10-11T15:11:55Z
 ba34ca2f-008b-4588-9b46-b95688c0fb80,way/1195424785,,,course,,,active,,,,,,,,,,,FL,,US,28.2690914,-82.4699093,2026-10-11T15:12:27Z
+ba520053-6431-4ff8-aa41-ed4062fd4e73,,Tesoro Club,,facility,,,active,,,,,,https://tesoroclub.com/,,,125 SE VIA TESORO BLVD,PORT ST. LUCIE,FL,34984,US,27.2244234,-80.3270866,2026-12-30T19:53:10Z
 ba68978c-e944-4d35-9e44-1a2321faae34,node/3405453709,Palmetto Golf Course (The Villages),,course,,,active,,,,,+1-352-205-8911,https://golfthevillages.com/,,,,The Villages,FL,32163,US,28.8598499,-82.0112432,2026-10-11T13:29:32Z
 ba7ab5a3-0a58-481e-958a-4d6c76f01af4,way/1178343398,,,course,,,active,,,,,,,,,,,FL,,US,29.9410654,-82.0657698,2026-10-11T15:12:27Z
 ba995a46-80a2-4083-9a2c-ef78d7a906c0,way/179819235,Jake Gaither Golf Course,,course,,,active,,,,,,https://www.talgov.com/parks/golf.aspx,,,801 Bragg Drive,Tallahassee,FL,32313,US,30.4017177,-84.2949119,2026-10-11T15:12:01Z
@@ -1607,8 +1606,9 @@ c30e242d-86f7-4b5c-ac60-1b66965d2275,relation/4066133,Lakeview Golf Club,,course
 c310dad7-e491-4ee7-8181-43d6e28d1927,way/1232597389,,,course,,,active,,,,,,,,,,,FL,,US,26.8643269,-82.2915076,2026-10-11T15:12:28Z
 c363e05a-d5be-47da-a0cd-18f3d24ff817,relation/16881697,,,course,,,active,,,,,,,,,,,FL,,US,27.254083,-82.5041831,2026-10-11T15:12:43Z
 c3732d1f-c5b4-46b7-87f9-a8cb5ce61f67,relation/4023424,Golf Club at Palmira,,course,,private,active,,,,,+1-239-949-4466,https://www.golfclubatpalmira.org/,,,28501 Matteotti View,Bonita Springs,FL,34135,US,26.3242387,-81.714317,2026-12-24T02:42:54Z
-c38af46c-6aeb-43be-b5ba-a69d7f743d83,way/405236502,Belle Glade Municipal Golf Club,,course,,,active,,,,,+1 561 914 6435,https://www.belleglade.gov/golf,,,2619 West Canal Street South,Belle Glade,FL,33430,US,26.7061112,-80.6983804,2026-12-24T02:42:04Z
-c38af46c-6aeb-43be-b5ba-a69d7f743d83,relation/21669302,Belle Glade Municipal Golf Club,,course,,,active,,,,,+1 561 914 6435,https://www.belleglade.gov/golf,,,2619 West Canal Street South,Belle Glade,FL,33430,US,26.7061112,-80.6983804,2026-12-24T02:42:04Z
+c38af46c-6aeb-43be-b5ba-a69d7f743d83,way/405236502,Belle Glade Municipal Golf Club,,course,,,active,18,,,,+1 561 914 6435,https://www.belleglade.gov/golf,,,2619 West Canal Street South,Belle Glade,FL,33430,US,26.7061112,-80.6983804,2026-12-30T19:53:10Z
+c38af46c-6aeb-43be-b5ba-a69d7f743d83,relation/21669302,Belle Glade Municipal Golf Club,,course,,,active,18,,,,+1 561 914 6435,https://www.belleglade.gov/golf,,,2619 West Canal Street South,Belle Glade,FL,33430,US,26.7061112,-80.6983804,2026-12-30T19:53:10Z
+c38af46c-6aeb-43be-b5ba-a69d7f743d83,way/405199506,Belle Glade Municipal Golf Club,,course,,,active,18,,,,+1 561 914 6435,https://www.belleglade.gov/golf,,,2619 West Canal Street South,Belle Glade,FL,33430,US,26.7061112,-80.6983804,2026-12-30T19:53:10Z
 c3ad530b-7e63-4455-936e-ed6e56ddaeb2,relation/15559192,,,course,,,active,,,,,,,,,,,FL,,US,30.6520079,-87.0844834,2026-10-11T15:12:43Z
 c3dc60b6-ab29-47c1-b1d8-99ae1f6d7527,relation/4012803,Crane Lakes Golf & Country Club,,course,,,active,,,,,+1-386-304-6777,http://www.cranelakes.com/,,,1850 Crane Lakes Boulevard,Port Orange,FL,32128,US,29.1013349,-81.049234,2026-10-11T15:06:45Z
 c3ee5062-f8fd-42e8-8d46-3b627ce05691,way/252838104,Bonita Pass Golf Course (The Villages),,par3,,,active,,,,,+1-352-750-8029; +1-800-346-4556,https://golfthevillages.com/,,,2313 Buttonwood Run,The Villages,FL,32162,US,28.887855,-82.0076195,2026-10-11T15:06:18Z
@@ -1733,8 +1733,9 @@ d2297a27-060e-4559-aeff-3c159e1c0601,way/1232584040,,,course,,,active,,,,,,,,,,,
 d2473fed-835b-490d-8a32-d5f59dcffa63,relation/5450295,The Club at the Strand,,course,,private,active,,,,,+1-239-592-7710,http://www.thestrandclub.com,,,5840 Strand Boulevard,Naples,FL,34110,US,26.2892915,-81.7486823,2026-12-24T02:42:59Z
 d263e1af-9d48-43cf-ad4b-fe1a799ccf20,way/1196976539,,,course,,,active,,,,,,,,,,,FL,,US,26.7671143,-81.3919312,2026-10-11T15:12:27Z
 d27f90a8-e6bf-4453-b9c3-56ae0f925c46,way/1234065413,,,course,,,active,,,,,,,,,,,FL,,US,26.4139367,-81.8325978,2026-10-11T13:31:12Z
-d2827ef2-19ab-427e-b14b-242bd2fd04dd,relation/16872646,The Club at Renaissance,,course,,,active,18,71,,,,,,,,Fort Myers,FL,33912,US,26.5591343,-81.7994227,2026-12-24T02:43:12Z
-d2827ef2-19ab-427e-b14b-242bd2fd04dd,way/1382209503,The Club at Renaissance,,course,,,active,18,71,,,,,,,,Fort Myers,FL,33912,US,26.5591343,-81.7994227,2026-12-24T02:43:12Z
+d2827ef2-19ab-427e-b14b-242bd2fd04dd,node/7773621676,The Club at Renaissance,,course,,,active,18,71,,,+1-239-561-4170,https://www.theclubatrenaissance.com/,,,12801 Renaissance Way,Fort Myers,FL,33912,US,26.5591343,-81.7994227,2026-12-24T02:43:12Z
+d2827ef2-19ab-427e-b14b-242bd2fd04dd,relation/16872646,The Club at Renaissance,,course,,,active,18,71,,,+1-239-561-4170,https://www.theclubatrenaissance.com/,,,12801 Renaissance Way,Fort Myers,FL,33912,US,26.5591343,-81.7994227,2026-12-24T02:43:12Z
+d2827ef2-19ab-427e-b14b-242bd2fd04dd,way/1382209503,The Club at Renaissance,,course,,,active,18,71,,,+1-239-561-4170,https://www.theclubatrenaissance.com/,,,12801 Renaissance Way,Fort Myers,FL,33912,US,26.5591343,-81.7994227,2026-12-24T02:43:12Z
 d284b6a4-f33a-4e01-8a56-2e1615a1d266,relation/16890555,,,course,,,active,,,,,,,,,,,FL,,US,27.2445207,-80.3093032,2026-10-11T15:12:43Z
 d28a2639-dfd5-4c06-a395-ad2fe2ec7143,relation/4022913,LaPlaya Golf Club,,course,,,active,18,72,,,+1-239-254-5001,https://www.laplayaclub.com/,,,333 Palm River Boulevard,Naples,FL,34110,US,26.2822972,-81.7774234,2026-12-24T02:42:54Z
 d2b63a11-9afa-40ba-8f88-36af259bb741,relation/5452007,Glen Eagle Golf & Country Club,,course,,private,active,18,70,,,+1-239-353-3699,https://www.gleneaglecountryclub.com/239.353.3699,,,,Naples,FL,34104,US,26.1466272,-81.7306151,2026-12-24T02:42:59Z

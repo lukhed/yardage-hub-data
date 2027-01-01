@@ -1,0 +1,27 @@
+name: Request an API feature
+description: Something you want to build needs the yardage-hub API to do more.
+title: "API request: "
+labels: ["api request"]
+# The field ids are in the agent guide's prefilled links (docs/agent-guide.md, yardage-hub#461); tests/agent_guide.test.mjs
+# checks they match.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [API docs](https://loopdiaries.com/developers/docs) first: it may already be there. **This issue is public**, so leave out API keys, emails and anything private.
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to do that you can't?
+      description: What you're building and where you got stuck. This matters more than the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: A route, parameter or field you have in mind, if any.
+  - type: textarea
+    id: today
+    attributes:
+      label: What do you do today instead?

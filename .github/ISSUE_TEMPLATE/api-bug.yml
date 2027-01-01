@@ -1,0 +1,34 @@
+name: Report an API bug
+description: The yardage-hub API answered with something wrong or unexpected. (For one course's data, use the site.)
+title: "API bug: "
+labels: ["api bug"]
+# The field ids are in the agent guide's prefilled links (docs/agent-guide.md, yardage-hub#461); tests/agent_guide.test.mjs
+# checks they match.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Leave out your API key and anything private. A wrong par, tee or phone number isn't an API bug: fix it on the course's page at [loopdiaries.com](https://loopdiaries.com).
+  - type: textarea
+    id: sent
+    attributes:
+      label: What you sent
+      description: The method and URL, and the body if there was one. Not your key.
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What came back
+      description: The status and the response.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: input
+    id: when
+    attributes:
+      label: When
+      description: The date, time and time zone, so we can find it in the logs.

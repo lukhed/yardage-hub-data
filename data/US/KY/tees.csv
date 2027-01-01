@@ -6,6 +6,11 @@ course_id,tee_key,name,color,total_yardage
 380057a6-22ca-4fb2-b878-eaf1f75812fd,yellow,Yellow,yellow,5590
 419b8bef-ba10-4c82-b660-42f103a01fa4,tee-1-unnamed,Tee 1 (unnamed),,6566
 419b8bef-ba10-4c82-b660-42f103a01fa4,tee-2-unnamed,Tee 2 (unnamed),,4672
+4f07ed44-7a87-479c-b51a-dabb80e7387f,black,Black,black,6160
+4f07ed44-7a87-479c-b51a-dabb80e7387f,blue,Blue,blue,5929
+4f07ed44-7a87-479c-b51a-dabb80e7387f,gold,Gold,gold,5236
+4f07ed44-7a87-479c-b51a-dabb80e7387f,red,Red,red,4546
+4f07ed44-7a87-479c-b51a-dabb80e7387f,white,White,white,5545
 56a1259f-9559-448c-82bb-f1a9e20e20e0,black,Black,black,6979
 56a1259f-9559-448c-82bb-f1a9e20e20e0,burgandy,Burgandy,burgundy,5413
 56a1259f-9559-448c-82bb-f1a9e20e20e0,gold,Gold,gold,5908
@@ -13,9 +18,17 @@ course_id,tee_key,name,color,total_yardage
 5eac5bb8-b1bc-411f-b37b-819e92c0735f,beginner,Beginner,yellow,1026
 5eac5bb8-b1bc-411f-b37b-819e92c0735f,ladies-senior,Ladies & Senior,orange,1358
 5eac5bb8-b1bc-411f-b37b-819e92c0735f,men,Men,blue,1589
+62374878-335e-47a1-af0d-6a39efe40548,blue,Blue,blue,6167
+62374878-335e-47a1-af0d-6a39efe40548,red,Red,red,4473
+62374878-335e-47a1-af0d-6a39efe40548,white,White,white,5661
+62374878-335e-47a1-af0d-6a39efe40548,yellow,Yellow,yellow,5223
 6f8e56cb-864c-420b-ba09-aba83ed6d4cf,black,Black,black,2811
 6f8e56cb-864c-420b-ba09-aba83ed6d4cf,gold,Gold,gold,2294
 6f8e56cb-864c-420b-ba09-aba83ed6d4cf,white,White,white,2593
+75bcb3be-5754-461e-8022-b4ed297edc4d,black,Black,black,6148
+75bcb3be-5754-461e-8022-b4ed297edc4d,blue,Blue,blue,5332
+75bcb3be-5754-461e-8022-b4ed297edc4d,gold,Gold,gold,5770
+75bcb3be-5754-461e-8022-b4ed297edc4d,white,White,white,4634
 861e9ff1-fae3-4e8a-ad12-1a6e2d677a49,black,Black,black,7130
 861e9ff1-fae3-4e8a-ad12-1a6e2d677a49,blue,Blue,blue,6508
 861e9ff1-fae3-4e8a-ad12-1a6e2d677a49,gold,Gold,gold,4694
@@ -33,6 +46,11 @@ course_id,tee_key,name,color,total_yardage
 95b1fcc3-50cc-4490-842d-594b412349d1,l,L,red,5096
 95b1fcc3-50cc-4490-842d-594b412349d1,ncaa,NCAA,black,7192
 95b1fcc3-50cc-4490-842d-594b412349d1,ul,UL,gold,5630
+9dd53019-6ea2-4af4-a25f-090a99c75096,blue,Blue,blue,6854
+9dd53019-6ea2-4af4-a25f-090a99c75096,red,Red,red,4925
+9dd53019-6ea2-4af4-a25f-090a99c75096,silver,Silver,silver,5891
+9dd53019-6ea2-4af4-a25f-090a99c75096,white,White,white,6423
+9dd53019-6ea2-4af4-a25f-090a99c75096,yellow,Yellow,yellow,5331
 9ead1277-c00d-4a49-9105-623cb1bdf56d,back-tees,Back Tees,,2598
 9ead1277-c00d-4a49-9105-623cb1bdf56d,front-tees,Front Tees,,1986
 9f31db37-d172-4a62-8aca-dcfdc26540bb,blue,Blue,blue,6768

@@ -330,7 +330,8 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 6aa7cff0-605a-4034-9628-5a3f1de01feb,way/820360062,River Creek Park Golf Course,,course,,,active,18,71,,,,,,,1605 FM 1177,Wichita Falls,TX,76305,US,34.055594,-98.4866942,2026-10-11T15:12:23Z
 6b054863-cc82-4d93-a7a7-9f9c243c28fa,relation/17347561,Treasure Hills Golf Club,,course,,,active,,,,,,http://www.golftexas.com/golf-courses/south/harlingen/treasure.htm,,,3009 Augusta National Drive,Harlingen,TX,78550,US,26.1799862,-97.6468641,2026-10-11T15:12:45Z
 6b7195f9-a93d-4729-96ff-0e9a5003f5d0,way/28541360,Riverside Golf Club,,course,,,active,18,72,,,,https://www.playriversidetx.com/,,,3000 Riverside Parkway,Grand Prairie,TX,75050,US,32.8041112,-97.0607005,2026-10-11T15:11:49Z
-6ba44db9-4a39-451e-91f1-4cc0a12625a7,relation/12799925,,,course,,,active,18,70,,,,,,,,,TX,,US,28.7469916,-96.4779232,2026-10-11T15:06:51Z
+6ba44db9-4a39-451e-91f1-4cc0a12625a7,node/11619394476,Wolf Point Ranch Golf Course,,course,,,active,18,70,,,,,,,19854 State Hwy 172,Port Lavaca,TX,77979,US,28.7469916,-96.4779232,2026-12-30T19:53:10Z
+6ba44db9-4a39-451e-91f1-4cc0a12625a7,relation/12799925,Wolf Point Ranch Golf Course,,course,,,active,18,70,,,,,,,19854 State Hwy 172,Port Lavaca,TX,77979,US,28.7469916,-96.4779232,2026-12-30T19:53:10Z
 6bcdce00-130f-45d3-b237-a3e01da72c0b,way/1175982342,Fields Ranch - West Course,,course,,,active,,,,,,https://fieldsranch.com,,,3725 PGA Pkwy,Frisco,TX,75033,US,33.2070044,-96.8605896,2026-10-11T15:12:27Z
 6c2fcbb6-f223-40a1-aec5-7b89c61002a1,way/28469868,Dallas Athletic Club,,course,,,active,,,,,,https://www.dallasathleticclub.org/,,,4111 Dallas Athletic Club Drive,Dallas,TX,75228,US,32.8442821,-96.6448171,2026-12-02T08:52:22Z
 6c4c6ebc-4a45-428c-9842-9d9969e58ddc,relation/18286836,Barton Creek Lakeside Country Club,,course,,,active,18,71,,,,https://www.bartoncreekmembers.com/,,,1900 Clubhouse Hill Drive,Spicewood,TX,78669,US,30.4621889,-98.0945677,2026-12-24T02:43:16Z
@@ -516,7 +517,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 9e79f78f-7f2c-42fb-ae5b-1a7f1032b5d2,way/1326372740,The Clubs of Cordillera Ranch,,course,,,active,18,72,,,,,,,,Boerne,TX,78006,US,29.8428634,-98.6059402,2026-10-11T15:12:29Z
 9ebea8d7-a4b0-4675-841a-e8ae00a8b196,node/2918113905,Cowan Creek Golf Club,,course,,,active,,,,,+1-512-948-7580,http://golf.sctxca.org/,,,1433 Cool Spring Way,Georgetown,TX,78633,US,30.7284655,-97.7454467,2026-10-11T13:29:32Z
 9f02167a-9cd4-46f7-8422-5e789c70d9fc,way/193429098,Oso Beach Municipal Golf Course,,course,,,active,18,70,,,,https://www.osobeachgolf.com/,,,,Corpus Christi,TX,78412,US,27.7137856,-97.3471085,2026-12-02T08:51:12Z
-9f5ffc55-1e93-4520-afbd-38950495f7eb,node/11619394476,TX0,,course,,,active,,,,,,,,,19854 State Hwy 172,Port Lavaca,TX,77979,US,28.750171,-96.4564648,2026-10-11T13:29:32Z
 9f80ee41-20a0-4832-8858-0a46c912cd96,way/78568344,Willow Springs Golf Course,,course,,,active,18,72,,,,,,,202 AT&T Center Parkway,San Antonio,TX,78219,US,29.4286119,-98.428781,2026-10-11T15:11:55Z
 9f98a963-9204-42b3-be42-bfb8cf8e00c1,relation/1199950,Canyon Springs Golf Club,,course,,,active,18,72,,,,,,,,San Antonio,TX,78260,US,29.6727905,-98.4779818,2026-10-11T15:12:30Z
 a12003e0-9170-419c-bafc-a7513c7504c7,relation/17812863,Firewheel Golf Park,,course,,,active,,,,,,,,,,Garland,TX,75044,US,32.9690873,-96.6283532,2026-10-11T15:12:45Z
@@ -711,7 +711,7 @@ d872d47b-abd3-44aa-9634-aa0b38c285a9,way/544456873,,,course,,,active,,,,,,,,,,,T
 d93e4b00-df6b-419d-b45c-fd2933af7d2a,way/549843173,Rio Colorado,,course,,,active,,,,,,https://riocoloradogolfcourse.com/,,,,Bay City,TX,77414,US,28.9229058,-95.9973725,2026-12-06T19:12:39Z
 d95197cd-d48b-4e49-903b-fab3d48af307,way/1374207418,White Bluff Old Course,,course,,,active,18,72,,,,https://whitebluffresort.com/old-golf-course/,,,,Whitney,TX,76692,US,32.0196614,-97.406931,2026-12-24T02:42:31Z
 d95d4d00-0144-4d63-97e6-d3adfd0ff1bb,way/223723229,Lochinvar Golf Club,,course,,,active,,,,,,https://www.lochinvargolf.com/,,,,Houston,TX,77073,US,29.977882,-95.3805717,2026-12-05T19:16:10Z
-d9608e32-c92d-4202-898a-b7f918bf6560,way/219718737,Swanson Golf Center,,course,,,active,,,,,,,,,,Houston,TX,77066,US,29.9681001,-95.5207843,2026-10-11T15:12:03Z
+d9608e32-c92d-4202-898a-b7f918bf6560,way/219718737,Swanson Golf Center,,practice,,,active,,,,,,,,,,Houston,TX,77066,US,29.9681001,-95.5207843,2026-12-30T18:51:35Z
 d98c47ae-c487-4e94-a790-c14acd93b2e0,way/62490524,San Saba River Golf Course,,course,,,active,,,,,+1 325-372-3212,https://www.golfsansaba.com/,,,723 County Road 102,san saba,TX,76877,US,31.2051944,-98.6873604,2026-10-11T15:11:55Z
 d9de8091-037b-4eb7-a962-6aa88c8abdab,way/413740607,Crane County Golf Course,,course,,,active,,,,,,,,,,Crane,TX,79731,US,31.4285439,-102.3563323,2026-10-11T15:06:28Z
 da0bd54d-9ac9-4e22-90a2-8310a788f6ce,way/1272924400,,,course,,,active,9,,,,,,,,,,TX,,US,29.8515425,-97.6982812,2026-10-11T13:31:12Z

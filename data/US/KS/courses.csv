@@ -5,7 +5,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 07f70137-b6b0-4461-add6-105ac9994484,way/704137395,Protection Golf Course,,course,,,active,,,,,,https://www.facebook.com/Protection-Golf-Course-Protection-KS-217601718811853/,,,,Protection,KS,67127,US,37.1952858,-99.4775471,2026-10-11T15:12:21Z
 0e21d599-818f-42af-98ad-92aaacc6b186,way/1087053856,Sharon Springs Golf Course,,course,,,active,,,,,,,,,,Sharon Springs,KS,67758,US,38.8793586,-101.7531154,2026-10-11T15:12:24Z
 0fbee254-4a75-46f0-9ad8-0fe5a2408e3c,way/619030828,Downs Golf Club,,course,,,active,,,,,,,,,,Downs,KS,67437,US,39.5716494,-98.5460987,2026-10-11T13:30:54Z
-0fe4287e-1b25-4fed-91c0-4d8701b2044f,way/70405900,Manhattan Country Club,,course,,,active,,,,,,https://www.themanhattancountryclub.com/,,,,Manhattan,KS,66502,US,39.1988993,-96.5671731,2026-10-27T16:35:13Z
+0fe4287e-1b25-4fed-91c0-4d8701b2044f,way/70405900,Manhattan Country Club,,course,,,active,18,70,,,,https://www.themanhattancountryclub.com/,https://www.themanhattancountryclub.com/golf/course,,,Manhattan,KS,66502,US,39.1988993,-96.5671731,2027-01-01T05:48:09Z
 10b9efbd-7e97-4d28-bc91-77b7651d993a,way/237531758,Ironhorse Golf Club,,course,,,active,18,,,,+1 913-685-4653,https://www.ironhorsegolf.com/,,,15400 Mission Road,Leawood,KS,66224,US,38.8509525,-94.6350275,2026-12-24T02:41:41Z
 11264b76-748b-43bf-afc5-67b141930787,way/151987405,Wolf Creek Golf,,course,,,active,18,72,,,+1-913-592-4020,https://wolfcreekks.com/,,,18695 South Lackman Road,Olathe,KS,66062,US,38.7927886,-94.7537362,2026-10-11T15:12:00Z
 129ba07d-cfb1-4bf3-9d42-90b276d9a902,relation/12346808,Coffeyville Country Club,,course,,,active,18,72,,,,https://www.coffeyville.cc/,,,,Coffeyville,KS,67337,US,37.0565907,-95.6790478,2026-10-11T15:12:41Z
@@ -19,11 +19,11 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 1723d2cb-bd27-4aa1-8594-3bcc4b90f36d,way/426340591,Smoky Hill Country Club,,course,,,active,18,71,,,,https://www.smokyhillcc.com/,,,3303 Hall,Hays,KS,67601,US,38.8933409,-99.3432592,2026-10-11T13:30:44Z
 18bf2636-3e53-4ae0-8092-e4b0327a401a,way/95136491,Marysville Country club,,course,,,active,,,,,,,,,,Marysville,KS,66508,US,39.8438016,-96.6237413,2026-10-11T13:29:49Z
 19640100-3fcc-48e1-ab53-20d340f0cf1e,way/671206531,Osacge City Golf Club,,course,,,active,,,,,,http://www.osagecitygolf.com/,,,1401 South 4th Street,Osage City,KS,66523,US,38.612376,-95.8352725,2026-10-11T15:12:20Z
-1a06c0de-29b4-41ac-b7ef-662dd9ad0640,way/454532838,Eureka Golf Course,,course,,,active,,,,,,https://eurekacountryclub.com/,,,1563 N Road,Eureka,KS,67045,US,37.8369243,-96.3084135,2026-10-27T16:38:15Z
+1a06c0de-29b4-41ac-b7ef-662dd9ad0640,way/454532838,Eureka Golf Course,,course,,,active,18,72,,,,https://eurekacountryclub.com/,https://eurekacountryclub.com/golf,,1563 N Road,Eureka,KS,67045,US,37.8369243,-96.3084135,2027-01-01T08:47:55Z
 1a5eb533-2147-4143-8a1a-0f6161abf8e6,way/472122637,Hiawatha Country Club,,course,,,active,,,,,,https://hiawathacountryclub.com/,,,,Hiawatha,KS,66434,US,39.8373947,-95.5396928,2026-10-11T15:12:17Z
 1befac2a-6513-4b5f-957f-5efe8c65357a,way/453607865,Hays Municipal Golf Course,,course,,,active,18,71,,,+1 785 625 9949,https://www.haysusa.com/html/golf_course.html,,,1450 Golf Course Road,Hays,KS,67601,US,38.8642424,-99.3459758,2026-10-11T15:12:17Z
 1bff84ea-fbf0-4191-832a-a2f9d105e80e,way/141346987,The Kansas City Country Club,,course,,,active,18,70,,,+1 913-236-2100,https://kccc.com/,,,6200 Indian Lane,Mission Hills,KS,66208,US,39.0215515,-94.6208824,2026-10-11T15:12:00Z
-1c11013e-ce95-4da0-932b-5814d1579fed,way/228040721,Beloit Country Club,,course,,,active,,,,,,https://beloitcountryclub.com/,,,,Beloit,KS,67420,US,39.4626403,-98.0855595,2026-10-27T16:33:58Z
+1c11013e-ce95-4da0-932b-5814d1579fed,way/228040721,Beloit Country Club,,course,,,active,9,35,,,,https://beloitcountryclub.com/,https://beloitcountryclub.com/the-course/,,,Beloit,KS,67420,US,39.4626403,-98.0855595,2027-01-01T05:48:09Z
 1cb90b74-f823-4e45-a612-cbd2d869b1c0,relation/1975330,Reflection Ridge Golf Club,,course,,,active,18,72,,,,https://reflectionridgegolf.com/,,,,Wichita,KS,67205,US,37.7286558,-97.4353595,2026-11-02T20:43:22Z
 1cdad250-8869-4514-a5d6-eb8c7de6a46c,way/1336487497,Smith Center Municipal Golf Course,,course,,,active,9,35,,,,,,,20082 us 281,smith center,KS,66967,US,39.7171908,-98.7811153,2026-10-11T15:12:29Z
 1cf845a3-0628-4a52-8ddb-2dd046594e68,way/1356312767,Crestwood Country Club,,course,,,active,18,72,,,,,,,,Pittsburg,KS,66762,US,37.3866079,-94.7495591,2026-10-11T15:12:29Z
@@ -37,8 +37,8 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 2637f4f2-53ea-4ff1-8e82-93138956f1a9,way/169742127,Salina Country Club,,course,,,active,18,71,,,,https://salinacountryclub.com/,,,,Salina,KS,67401,US,38.8452792,-97.5720657,2026-12-24T02:41:38Z
 27778dd1-1e48-4c4a-923d-0ca270d94277,way/315833537,Indian Hills Country Club,,course,,,active,18,,,,+1 913-362-6200,https://www.ihcckc.com/,,,6847 Tomahawk Road,Mission Hills,KS,66208,US,39.0029916,-94.6230982,2026-10-11T15:12:12Z
 2863705a-0dbf-4cb0-a37f-6187310e49bd,way/588515848,,,course,,,active,,,,,,,,,,,KS,,US,37.2729834,-98.5523308,2026-10-11T15:12:20Z
-2b366ae4-9896-4cb9-a1d5-7400a32e1153,way/329961222,Mariah Hills Golf Course,,course,,,active,,,,,,https://www.mariahhillsgolf.com/,,,1800 Matt Down Road,Dodge City,KS,67801,US,37.7692831,-100.0465651,2026-10-27T16:36:38Z
-2b36834a-5660-4f26-965e-28e8ce2d08e3,way/151941812,Forbes Public Golf Course,,course,,,active,,,,,,https://forbesgc.com/,,,,Topeka,KS,66619,US,38.9389509,-95.6942696,2026-10-27T16:34:53Z
+2b366ae4-9896-4cb9-a1d5-7400a32e1153,way/329961222,Mariah Hills Golf Course,,course,,,active,18,71,,,,https://www.mariahhillsgolf.com/,https://www.mariahhillsgolf.com/golf/course-details,,1800 Matt Down Road,Dodge City,KS,67801,US,37.7692831,-100.0465651,2027-01-01T08:47:54Z
+2b36834a-5660-4f26-965e-28e8ce2d08e3,way/151941812,Forbes Public Golf Course,,course,,,active,18,70,,,,https://forbesgc.com/,https://forbesgc.com/scorecard/,,,Topeka,KS,66619,US,38.9389509,-95.6942696,2027-01-01T05:48:10Z
 2b58d99a-f74b-4997-81ae-b5a41a217eb0,relation/13772939,Colbert Hills Golf Course,,course,,,active,18,72,,,,https://www.colberthills.com/,,,,Manhattan,KS,66503,US,39.2123799,-96.640673,2026-12-24T02:43:08Z
 2b8117b2-01b8-4f39-a7a4-8a48aac263b2,way/146321252,Arthur B. Sim Golf Course,,course,,,active,18,71,,,,,,,,Wichita,KS,67203,US,37.700594,-97.3669346,2026-10-11T15:12:00Z
 2c029369-5acf-4a98-b030-f59f7133cb8d,relation/2053245,Lake Shawnee Golf Course,,course,,,active,,,,,,https://lakeshawneegolf.com/,,,,Topeka,KS,66609,US,38.9934858,-95.6271629,2026-10-27T16:35:11Z
@@ -53,7 +53,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 33d1c2ae-4e92-45a7-91b8-8155c947a56c,way/588760532,Cool Springs Golf Course,,course,,,active,,,,,+1 785 889 7128,https://www.coolspringsgc.com/,,,20770 Kelley Creek Road,Onaga,KS,66521,US,39.5041317,-96.176945,2026-12-24T02:42:14Z
 34f8b8b1-25c5-4815-aa28-35cddc1ba76d,way/117417596,Tomahawk Hills Golf Course,,course,,,active,18,70,,,+1-913-631-8000,https://jcprd.com/329/Tomahawk-Hills,https://jcprdgolf.com/tomahawk-hills/scorecard/,,17501 Midland Drive,Shawnee,KS,66217,US,38.9971895,-94.7900334,2026-11-20T05:42:15Z
 3528e632-698b-46cc-8a17-9757e48820a0,way/546421534,Scott Community Golf Course,,course,,,active,9,34,,,,https://www.scottcommunitygc.com/,https://www.scottcommunitygc.com/copy-of-golf,,806 North Main Street,Scott City,KS,67871,US,38.4946951,-100.9040701,2026-12-22T23:12:38Z
-358ea7f7-a366-49a2-ae3f-aaa7f0a2eb64,relation/11845517,Hidden Lake Golf Course,,course,,,active,18,72,,,,https://www.hiddenlakesgolfcourse.com/,,,,Derby,KS,67037,US,37.5820128,-97.2031554,2026-10-28T03:29:04Z
+358ea7f7-a366-49a2-ae3f-aaa7f0a2eb64,relation/11845517,Hidden Lake Golf Course,,course,,,active,18,72,,,,https://www.hiddenlakesgolfcourse.com/,https://www.hiddenlakesgolfcourse.com/course-details/,,,Derby,KS,67037,US,37.5820128,-97.2031554,2027-01-01T08:47:56Z
 35d89464-9a46-4f5e-91d1-d6a26849da23,way/956976968,,,course,,,active,,,,,,,,,,,KS,,US,37.6554154,-98.132265,2026-10-11T15:12:23Z
 364bd94d-49a0-4a3e-9a99-4cc9f2717058,way/339465126,Cimarron Golf Club,,course,,,active,,,,,,https://cimarrongolfclub.com/,,,,Cimarron,KS,67835,US,37.8122187,-100.3542366,2026-12-24T02:42:01Z
 37301312-d8c3-413f-9f47-0f8252a2fdb4,way/588478170,,,course,,,active,,,,,,,,,,,KS,,US,38.3359526,-98.2041096,2026-10-11T15:12:20Z
@@ -117,11 +117,11 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 8385bf38-d23d-4d40-96c6-714f243b2877,way/662850876,Forewinds Municipal Golf Club,,course,,,active,,,,,,,,,,Hugoton,KS,67951,US,37.1744531,-101.3990236,2026-10-11T15:12:20Z
 869d6d42-0a66-43b3-bf27-f2a0da616e0d,relation/2053560,The Jayhawk Club,,course,,,active,,,,,,https://www.thejayhawkclub.com/,,,1809 Birdie Lane,Lawrence,KS,66047,US,38.9505805,-95.2932067,2026-10-11T15:12:30Z
 891511db-9544-4f00-9004-5dafc5bec74f,way/417059136,,,course,,,active,,,,,,,,,,,KS,,US,38.1901114,-99.088807,2026-10-11T15:06:28Z
-8d1da58e-6b79-406f-87c6-f0c9320510c4,way/35110686,Katy Golf Course,,course,,,active,9,36,,,,https://thekatygolfclub.com/,,,,Parsons,KS,67357,US,37.3593047,-95.2720993,2026-10-27T16:38:44Z
+8d1da58e-6b79-406f-87c6-f0c9320510c4,way/35110686,Katy Golf Course,,course,,,active,18,72,,,,https://thekatygolfclub.com/,https://thekatygolfclub.com/about/,,,Parsons,KS,67357,US,37.3593047,-95.2720993,2027-01-01T08:47:57Z
 8d3f6004-ba23-4977-b4b3-4fe4f284ca95,way/640106195,Carey Park Golf Course,,course,,,active,9,36,,,,http://www.careyparkgolf.com/,,,,Hutchinson,KS,67501,US,38.0248519,-97.9184015,2026-12-24T02:42:17Z
 915306de-5d51-4f8e-a3e3-37e7a4a5dbb8,way/988870323,,,course,,,active,,,,,,,,,,,KS,,US,38.5323359,-98.4965016,2026-10-11T13:31:06Z
 91998ad8-d757-447e-9ede-e21a793565b1,way/1322747160,,,practice,,,active,,,,,,,,,,,KS,,US,37.720629,-97.4386511,2026-10-11T15:12:29Z
-95abfdd2-7ffb-4ea1-afc1-56392fdc0168,way/70764331,Stagg Hill Golf Course,,course,,,active,,,,,,https://www.stagghillgolfclub.com/,,,,Manhattan,KS,66502,US,39.1537692,-96.6299452,2026-10-27T16:35:46Z
+95abfdd2-7ffb-4ea1-afc1-56392fdc0168,way/70764331,Stagg Hill Golf Course,,course,,,active,18,72,,,,https://www.stagghillgolfclub.com/,https://www.stagghillgolfclub.com/scorecard,,,Manhattan,KS,66502,US,39.1537692,-96.6299452,2027-01-01T05:48:11Z
 95dca35d-a068-42aa-aa35-c0fec7757b9c,way/220748892,Leavenworth Golf Club (CLOSED),,course,,,active,,,,,,,,,,Lansing,KS,66043,US,39.2644118,-94.9046453,2026-10-11T15:12:03Z
 963f42ce-d621-4c7a-ba5c-a5d7e4133a8f,way/471511758,Brookridge Golf Club,,course,,,active,,,,,,https://www.brookridgegolfclub.com/,,,,Overland Park,KS,66212,US,38.9384214,-94.6888426,2026-10-28T03:28:33Z
 96d78481-9795-42a3-8f34-284b18ce1d81,way/170670007,Oakley Golf Course & Country Club,,course,,,active,,,,,,https://oakleycountryclubandgolfcourse.weebly.com/,,,,Oakley,KS,67748,US,39.1214952,-100.8646982,2026-10-27T16:36:44Z
@@ -162,12 +162,12 @@ bc9994d6-9494-4e04-829b-5f4682299421,way/275013117,Pure Golf Topeka,,course,,,ac
 bde0ef82-273d-40bf-9cd9-6a5f2b862535,way/588824246,,,course,,,active,,,,,,,,,,,KS,,US,37.5121807,-95.8307666,2026-10-11T15:12:20Z
 bf9d6521-00d5-49c1-841d-92b88e9073e4,way/83189464,The Oaks Golf Course,,course,,,active,,,,,,,,,,Leavenworth,KS,66048,US,39.2835823,-94.920797,2026-10-11T13:29:49Z
 bfece82e-d689-4f28-b310-e67cb9b9cd74,way/66324581,Wildcat Creek Golf & Fitness,,course,,,active,,,,,,,,,Wildcat Creek Golf & Fitness,Manhattan,KS,66503,US,39.1848853,-96.624847,2026-10-11T15:11:55Z
-c04a08b9-34d3-4c60-9670-3bce10bcbec0,way/151941809,Cypress Ridge Golf Course,,course,,,active,,,,,,https://cypressridgegc.com/,,,,Topeka,KS,66614,US,39.0216435,-95.7856274,2026-10-27T16:34:51Z
+c04a08b9-34d3-4c60-9670-3bce10bcbec0,way/151941809,Cypress Ridge Golf Course,,course,,,active,18,70,,,,https://cypressridgegc.com/,https://cypressridgegc.com/about-us/,,,Topeka,KS,66614,US,39.0216435,-95.7856274,2027-01-01T05:48:12Z
 c08437f5-2137-4461-aa9a-4951732e2609,way/718176527,Lakeside Golf Course (Pasture),,course,,,active,,,,,,https://www.pasturegolf.com/courses/lakeside.htm,,,,Yates Center,KS,66783,US,37.869979,-95.7489061,2026-10-11T15:12:21Z
 c204789f-d2d8-494c-a205-eb2562594db6,way/263536285,Belleville Country Club,,course,,,active,,,,,,https://www.bellevillecountryclub.com/,,,,Belleville,KS,66935,US,39.817807,-97.6193633,2026-10-27T16:33:56Z
-c35210f9-4dc0-4fac-858e-98eca30afcbc,way/674597214,Independence Golf Club,,course,,,active,18,71,,,,https://independencecountryclub.com/,,,,Independence,KS,67301,US,37.2562133,-95.7153311,2026-10-27T16:38:41Z
+c35210f9-4dc0-4fac-858e-98eca30afcbc,way/674597214,Independence Golf Club,,course,,,active,18,71,,,,https://independencecountryclub.com/,https://independencecountryclub.com/golf/,,,Independence,KS,67301,US,37.2562133,-95.7153311,2027-01-01T08:47:58Z
 c4f883d1-8126-4f18-8e1d-71a73ba9d76a,way/146321250,Pine Bay Golf Course,,course,,,active,,,,,,https://pinebaygolf.com/,,,,Wichita,KS,67216,US,37.5753654,-97.3108913,2026-10-27T16:39:00Z
-c5b9e90a-6290-426b-9da9-07d7b62eabcb,way/146313015,Indian Hill Golf Course,,course,,,active,,,,,,https://www.indianhillgc.com/,,,,Chapman,KS,67431,US,38.9745337,-97.0351874,2026-10-27T16:35:06Z
+c5b9e90a-6290-426b-9da9-07d7b62eabcb,way/146313015,Indian Hill Golf Course,,course,,,active,9,36,,,,https://www.indianhillgc.com/,https://www.indianhillgc.com/rates-scorecard/,,,Chapman,KS,67431,US,38.9745337,-97.0351874,2027-01-01T05:48:12Z
 c62cef82-2406-4fa1-9058-f3b9a9566cc5,way/702517084,Metcalf Ridge Golf Course,,course,,,active,,,,,,,,,,Louisburg,KS,66053,US,38.5956103,-94.6617699,2026-10-11T15:12:21Z
 c68a7f32-73aa-4487-8637-6f323cf617b0,way/1219615448,,,course,,,active,,,,,,,,,,,KS,,US,37.2104296,-96.9928101,2026-10-11T15:12:27Z
 c7b379ba-bf22-4fe4-9a8b-bf16ef677f35,way/507582564,Meadow Lake Golf Course,,course,,,active,,,,,,,,,,Colby,KS,67701,US,39.4060015,-101.0315426,2026-10-11T15:12:18Z

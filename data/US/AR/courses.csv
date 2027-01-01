@@ -43,8 +43,13 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 49c2547b-c7c5-4ab7-94ec-e595afbc0b61,way/961896922,Centennial Valley,,course,,,active,,,,,,https://www.centennialvalleygolfac.com/,,,,Conway,AR,72034,US,35.1023679,-92.5078,2026-10-20T23:32:37Z
 4b592b1c-fd80-4070-9dfa-d70d84122175,way/490784693,Links at Fayetteville Golf Course,,course,,,active,,,,,,,,,3600 West Player Lane,Fayetteville,AR,72704,US,36.080639,-94.2115208,2026-12-24T02:42:11Z
 4e318979-592a-4ca8-be43-b0f2bd881822,way/296932138,New Haven Golf Club,,course,,,active,,,,,+1 870-774-5771,http://www.newhavengc.com/,,,2321 Line Ferry Road,Texarkana,AR,71854,US,33.3958112,-94.0337063,2026-10-11T15:12:10Z
-4e918642-0742-4cbc-a256-88b0523e467b,way/1153921858,Indian Hills Golf & COuntry Club,,course,,,active,18,71,,,,https://www.indianhillsgolfresort.com/,https://www.indianhillsgolfresort.com/aboutus/scorecard/,,337 Snead Drive,Fairfield Bay,AR,72088,US,35.6212136,-92.2443674,2026-12-26T05:42:07Z
-4e918642-0742-4cbc-a256-88b0523e467b,way/1594345670,Indian Hills Golf & COuntry Club,,course,,,active,18,71,,,,https://www.indianhillsgolfresort.com/,https://www.indianhillsgolfresort.com/aboutus/scorecard/,,337 Snead Drive,Fairfield Bay,AR,72088,US,35.6212136,-92.2443674,2026-12-26T05:42:07Z
+4e918642-0742-4cbc-a256-88b0523e467b,way/1153921858,Indian Hills Golf & Country Club,,course,,,active,18,71,,,,https://www.indianhillsgolfresort.com/,https://www.indianhillsgolfresort.com/aboutus/scorecard/,,337 Snead Drive,Fairfield Bay,AR,72088,US,35.6212136,-92.2443674,2026-12-30T19:53:10Z
+4e918642-0742-4cbc-a256-88b0523e467b,way/1594345670,Indian Hills Golf & Country Club,,course,,,active,18,71,,,,https://www.indianhillsgolfresort.com/,https://www.indianhillsgolfresort.com/aboutus/scorecard/,,337 Snead Drive,Fairfield Bay,AR,72088,US,35.6212136,-92.2443674,2026-12-30T19:53:10Z
+4e918642-0742-4cbc-a256-88b0523e467b,way/1153921856,Indian Hills Golf & Country Club,,course,,,active,18,71,,,,https://www.indianhillsgolfresort.com/,https://www.indianhillsgolfresort.com/aboutus/scorecard/,,337 Snead Drive,Fairfield Bay,AR,72088,US,35.6212136,-92.2443674,2026-12-30T19:53:10Z
+4e918642-0742-4cbc-a256-88b0523e467b,way/1153921859,Indian Hills Golf & Country Club,,course,,,active,18,71,,,,https://www.indianhillsgolfresort.com/,https://www.indianhillsgolfresort.com/aboutus/scorecard/,,337 Snead Drive,Fairfield Bay,AR,72088,US,35.6212136,-92.2443674,2026-12-30T19:53:10Z
+4e918642-0742-4cbc-a256-88b0523e467b,way/1153921860,Indian Hills Golf & Country Club,,course,,,active,18,71,,,,https://www.indianhillsgolfresort.com/,https://www.indianhillsgolfresort.com/aboutus/scorecard/,,337 Snead Drive,Fairfield Bay,AR,72088,US,35.6212136,-92.2443674,2026-12-30T19:53:10Z
+4e918642-0742-4cbc-a256-88b0523e467b,way/1153925285,Indian Hills Golf & Country Club,,course,,,active,18,71,,,,https://www.indianhillsgolfresort.com/,https://www.indianhillsgolfresort.com/aboutus/scorecard/,,337 Snead Drive,Fairfield Bay,AR,72088,US,35.6212136,-92.2443674,2026-12-30T19:53:10Z
+4e918642-0742-4cbc-a256-88b0523e467b,way/1153925286,Indian Hills Golf & Country Club,,course,,,active,18,71,,,,https://www.indianhillsgolfresort.com/,https://www.indianhillsgolfresort.com/aboutus/scorecard/,,337 Snead Drive,Fairfield Bay,AR,72088,US,35.6212136,-92.2443674,2026-12-30T19:53:10Z
 50b4f761-2467-4840-9895-dc77f1c7fd1e,way/439252145,,,course,,,active,,,,,,,,,,,AR,,US,34.6770609,-92.4259295,2026-10-11T15:12:15Z
 518d4696-7f61-465f-b804-1f477608147b,way/296932131,Gurdon Golf Course,,course,,,active,,,,,,,,,,Gurdon,AR,71743,US,33.8734367,-93.1456053,2026-10-11T15:12:10Z
 51a5b992-72ca-493c-adfa-b20e99478ece,way/1018564696,Lost Springs Golf & Athletic Club,,course,,,active,18,72,,,,https://lostspringsgolfac.com/,,,3024 N 22nd St,Rogers,AR,72756,US,36.3627692,-94.1492042,2026-10-20T23:32:40Z
@@ -52,7 +57,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 54d50ff0-0ce7-4c7e-b1b2-37953211f9c2,way/296932134,Lions Club Golf Course,,course,,,active,,,,,,,,,,Mena,AR,71953,US,34.5678113,-94.2518707,2026-10-11T15:12:10Z
 5803a3b6-0899-4a0e-acc3-c63df2bac124,way/416414177,Delta Country Club and Golf Course,,course,,,active,,,,,,,,,,Mc Gehee,AR,71654,US,33.6032972,-91.3507387,2026-10-11T13:30:44Z
 593a2151-8588-47c4-a0d3-7e0803054650,way/680115593,Chenal Country Club,,course,,,active,,,,,,https://www.chenalcc.com/,,,,Little Rock,AR,72223,US,34.7782162,-92.4761192,2026-10-20T23:32:38Z
-59ae305d-27f9-4349-9c34-dfc84c48fb45,way/1153921860,,,course,,,active,,,,,,,,,,,AR,,US,35.6243144,-92.246435,2026-10-11T15:12:27Z
 59df8f87-7323-407b-b3a2-64fa76a7b478,way/452065461,,,course,,,active,,,,,,,,,,,AR,,US,36.4084622,-90.5701893,2026-10-11T15:12:17Z
 5aa1f779-e4d2-4051-b159-c2b066900d11,way/501724835,Harrison Country Club,,course,,,active,,,,,,https://www.theharrisoncountryclub.com/,,,,Harrison,AR,72601,US,36.2697898,-93.1225329,2026-10-20T23:32:40Z
 5e535475-7e3e-4126-a1d4-e132bcf76580,way/465027211,Cedars Country Club,,course,,,active,,,,,,,,,,Van Buren,AR,72956,US,35.4528373,-94.3450553,2026-10-11T15:12:17Z
@@ -65,7 +69,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 64f73242-cd6a-4019-aeb4-e995bcb5e396,relation/3869056,,,course,,,active,,,,,,,,,,,AR,,US,36.2812769,-91.5941321,2026-10-11T15:12:35Z
 685569f2-457f-4276-b7f1-8d1fdb7594c3,way/889653505,Greystone Country Club,,course,,,active,18,72,,,,,,,,Cabot,AR,72023,US,35.0205406,-92.0580915,2026-10-11T15:06:35Z
 68c4ef54-d921-4adf-afbc-6f32a752fc7c,relation/9510054,Pleasant Valley Country Club,,course,,,active,18,72,,,,https://pleasantvalleycountryclub.net/,,,1 Pleasant Valley Drive,Little Rock,AR,72212,US,34.7798801,-92.41173,2026-10-20T23:32:41Z
-6b8bd5ba-2f72-4eee-a6fb-0365ed288b83,way/1153925286,,,course,,,active,,,,,,,,,,,AR,,US,35.6262177,-92.2459791,2026-10-11T13:31:09Z
 6d4de8b1-7950-42b4-9de2-08a8c136d47b,way/469484970,,,course,,,active,,,,,,,,,,,AR,,US,35.5869546,-92.4459155,2026-10-11T15:12:17Z
 6de8af14-a7e3-46d8-aa5a-a08de99b3016,way/77018704,Rebsamen Golf Course,,course,,,active,18,72,,,+15016667965,https://www.rebsamengolf.com/,,,3400 Rebsamen Park Road,Little Rock,AR,72202,US,34.7806003,-92.3197144,2026-10-11T15:11:55Z
 6ef0c033-fc25-4122-82e9-3dc5e2a73c42,way/342773722,Mystic Creek Golf Club,,course,,,active,18,72,,,+1 870-312-0723,https://mysticcreekgolf.com/,,,191 Club House Drive,El Dorado,AR,71730,US,33.2255666,-92.7399291,2026-10-11T15:12:14Z
@@ -110,7 +113,6 @@ adec6fc4-3647-4142-ba12-144c9c7ec6dd,way/470450870,,,course,,,active,,,,,,,,,,,A
 aea3b194-40c2-4adf-99c6-f1cf61ccba90,way/450685998,Camden Country Club,,course,,,active,18,71,,,,,,,1915 West Washington,Camden,AR,71701,US,33.5826741,-92.8738441,2026-10-11T15:12:17Z
 afabe500-46cd-4ab2-9c99-54a731804256,way/1220117263,,,course,,,active,,,,,,,,,,,AR,,US,36.3473412,-92.3530621,2026-10-11T15:12:27Z
 b07c077b-e065-4fc4-8330-93d9ba5517c7,way/1192974731,,,course,,,active,,,,,,,,,,,AR,,US,34.6330947,-92.3721769,2026-10-11T15:12:27Z
-b2d9377f-fc00-4d65-a60d-fc6cbcef4ba9,way/1153925285,,,course,,,active,,,,,,,,,,,AR,,US,35.6231624,-92.2510922,2026-10-11T15:12:27Z
 b4544417-afc5-4bab-a5c4-2bab277977f7,relation/5188887,RidgePointe Country Club,,course,,,active,18,,,,+1 870-931-5000,https://ridgepointecountryclub.com/,,,2510 Ridgepointe Drive,Jonesboro,AR,72404,US,35.8101037,-90.772893,2026-10-11T15:12:36Z
 b4a9f49d-7451-43eb-94ac-11b91fa081f3,relation/6677178,Blessings Golf Club,,course,,,active,18,72,,,,,,,,Fayetteville,AR,72704,US,36.1311037,-94.1928667,2026-10-11T13:31:37Z
 b726c470-e768-4648-bda5-f09a8613ec93,way/296932148,Siloam Springs Country Club,,course,,,active,,,,,,https://siloamspringsgolf.com/,,,801 North Country Club Road,Siloam Springs,AR,72761,US,36.1934703,-94.5203972,2026-10-20T23:32:41Z
@@ -125,7 +127,6 @@ c2172e8f-70d6-4244-849c-7d9ad79304c4,way/450850874,Lake Village Country Club,,co
 c297b15b-e374-4fcd-a96a-c8daa58b0500,relation/3949171,Ponce de Leon Golf Course,,course,,,active,,,,,+1 501-922-4250,http://hsvpoa.org/golf/courses/ponce-de-leon-golf-course/,,,300 Ponce de Leon Drive,Hot Springs Village,AR,71909,US,34.6522317,-92.8943313,2026-10-11T15:12:35Z
 c3a1fd3c-122f-4c9b-b618-a26443695b3b,way/487300495,Degray State Park Golf Course,,course,,,active,,,,,,,,,2027 State Park Maintenance Road,Bismarck,AR,71929,US,34.2548125,-93.1456792,2026-10-11T15:12:17Z
 c418c95c-812e-42e8-b0a2-00bb5e009b2f,way/941108080,,,course,,,active,,,,,,,,,,,AR,,US,35.0587558,-90.7640933,2026-10-11T15:06:35Z
-c7023565-3097-4439-80b0-0f014e549267,way/1153921856,,,course,,,active,,,,,,,,,,,AR,,US,35.6174995,-92.2457293,2026-10-11T13:31:09Z
 c90dad7d-77c6-4007-b669-21bd8861aa37,way/889061134,Hickory Creek,,course,,,active,18,69,,,,https://www.hickorycreekgolfcourse.net/,,,8933 Arrington Road,Jacksonville,AR,72076,US,34.9487764,-92.1717494,2026-10-20T23:32:40Z
 c987d879-2758-42ed-9793-a26bc697d64b,way/323166187,Bald Knob Country Club,,course,,,active,,,,,,,,,,Bald Knob,AR,72010,US,35.3153102,-91.5888642,2026-10-11T15:12:12Z
 ca2dd91e-84cd-462b-8fd3-c1486b023083,way/1590571379,Links at Fayetteville Golf Course,,course,,,active,9,35,,,,,,,,,AR,,US,36.0847379,-94.2136534,2026-12-24T02:42:39Z
@@ -139,7 +140,6 @@ dd0b548a-192e-44fe-9626-131a300cc809,relation/3373897,The Links at Bentonville,,
 e8950ebb-b8d1-4b16-b954-8b4e40dfa205,way/961896924,Centennial Valley,,course,,,active,,,,,,https://www.centennialvalleygolfac.com/,,,,Conway,AR,72034,US,35.1039704,-92.5166574,2026-10-20T23:32:38Z
 ec539c15-ad42-4ec4-9024-9a4971936298,,Majestic,Hot Springs Country Club,course,48da0d58-da68-4fc6-87f1-6d3cfdfbc9fe,,active,,,,,+1 501 623 4981,https://www.hotspringscc.com/,,,101 Country Club Drive,Hot Springs,AR,71901,US,34.4790659,-93.0347715,2026-12-14T01:44:11Z
 ed42ec38-ff49-460b-ab99-d8abd1198fb1,way/251436708,Kingswood Berksdale Golf Course,,course,,,active,,,,,+1-479-855-8123,https://bellavistapoa.com/golf/berksdale.asp,,,4 Kingsdale Lane,Bella Vista,AR,72714,US,36.4598913,-94.2432591,2026-10-11T15:12:05Z
-ee6ae669-be75-4048-aa9b-d90b38f84e32,way/1153921859,,,course,,,active,,,,,,,,,,,AR,,US,35.6216678,-92.249133,2026-10-11T15:12:27Z
 ef5c9320-eee7-4e1a-9d25-6904cdd5bd7a,,Pinnacle Country Club,,course,,,active,,,,,,http://www.pinnaclecc.com/,,,,Rogers,AR,,US,36.297,-94.199,2026-12-14T01:44:48Z
 efbde8a7-6505-423f-8784-90a1c92aeddb,relation/5415208,Holiday Island Country Club,,course,,,active,18,,,,+1 479 253 9511,https://holidayisland.us/golf/,,,1 Country Club Drive,Holiday Island,AR,72631,US,36.4632363,-93.7262935,2026-10-11T15:12:36Z
 f16bff0c-3ea1-47be-8387-04ee6a73cfc3,way/1187919907,Meadowbrook Country Club,,course,,,active,,,,,,https://meadowbrookgc.com/,,,,West Memphis,AR,72301,US,35.1416314,-90.2106616,2026-10-20T23:32:40Z

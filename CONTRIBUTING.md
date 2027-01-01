@@ -26,9 +26,13 @@ A free Loop Diaries account is needed to send edits, so they can be credited to 
   ([open an issue](https://github.com/lukhed/yardage-hub-data/issues/new?template=missing-course.yml)).
 - An app you built on yardage-hub, to be listed in the README
   ([open an issue](https://github.com/lukhed/yardage-hub-data/issues/new?template=app-listing.yml)).
+- Something you want the API to do
+  ([request a feature](https://github.com/lukhed/yardage-hub-data/issues/new?template=api-request.yml)).
+- A bug in the API
+  ([report it](https://github.com/lukhed/yardage-hub-data/issues/new?template=api-bug.yml)).
 - A problem with the files themselves (a broken CSV, a confusing column): open an issue.
 
-**Stuck, or found a bug in the API?** Start with the
+**Stuck?** Start with the
 [API documentation](https://loopdiaries.com/developers/docs). Still stuck? Reach out to the lead
 developer on X, [@LukeHeide1](https://x.com/LukeHeide1) (faster), or by email,
 [theloopdiaries@gmail.com](mailto:theloopdiaries@gmail.com). See

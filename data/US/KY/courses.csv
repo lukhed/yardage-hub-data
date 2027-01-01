@@ -67,7 +67,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 49f624c1-1740-496d-9963-02112e50c841,way/1021144041,Caveland Country Club,,course,,,active,,,,,,https://www.cavelandcountryclub.com/,,,,Munfordville,KY,42765,US,37.2349839,-85.8884582,2026-10-27T16:44:12Z
 4a674de4-28c3-45fd-8736-9c0db8a21990,way/60472591,Crescent Hill Golf Course,,course,,,active,9,36,,,+1-502-896-9193,https://www.metroparksgolf.net/crescenthill/,,,3110 Brownsboro Road,Louisville,KY,40206,US,38.2612628,-85.6778036,2026-10-11T15:11:55Z
 4c2091d3-6a1e-4c34-af54-4c1a5e04f371,way/407461553,Farmsley Golf Center,,course,,,active,,,,,,,,,2232 Schaffner Drive,Shively,KY,40216,US,38.1964567,-85.8200413,2026-10-11T15:12:15Z
-4f07ed44-7a87-479c-b51a-dabb80e7387f,way/1268218712,Raven Rock Golf Course,,course,,,active,18,71,,,,https://www.ravenrockgolfcourse.com/,,,,Jenkins,KY,41537,US,37.1765817,-82.6528724,2026-10-27T16:42:44Z
+4f07ed44-7a87-479c-b51a-dabb80e7387f,way/1268218712,Raven Rock Golf Course,,course,,,active,18,71,,,,https://www.ravenrockgolfcourse.com/,https://www.ravenrockgolfcourse.com/course-details/,,,Jenkins,KY,41537,US,37.1765817,-82.6528724,2027-01-01T08:48:01Z
 4f63b310-7527-4d42-b578-549d2ca244c4,way/59665129,Bobby Nichols Golf Course,,course,,,active,9,35,,,+1-502-937-9051,https://louisvilleky.gov/content/bobby-nichols-golf-course,,,4301 East Pages Lane,Louisville,KY,40272,US,38.1262049,-85.836662,2026-10-11T15:11:55Z
 513cc621-9144-4439-87b3-9ab72920b79a,way/544416846,Deerfield Golf Club,,course,,,active,18,,,,,https://www.deerfieldgolfclubky.com/,,,,Maysville,KY,41056,US,38.643513,-83.7863939,2026-12-24T02:42:14Z
 53ef869c-8b98-4d1a-8681-9f879162e145,way/59542701,Big Spring Country Club,,course,,,active,,,,,,https://www.bigspringcc.com/,,,,Louisville,KY,40205,US,38.2307536,-85.6506293,2026-10-27T16:43:09Z
@@ -90,7 +90,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 60767f6d-4d22-4374-968a-de25f88f3710,node/12739248169,,,course,,,active,,,,,,,,,,,KY,,US,37.7696925,-86.4637785,2026-10-11T13:29:32Z
 617dc456-fda6-4840-b273-b5ba76faf8d3,way/108069444,Summit Hills Country Club,,course,,,active,,,,,,https://www.summithillscc.com/,,,,Ft Mitchell,KY,41017,US,39.0159065,-84.5699188,2026-10-27T16:42:02Z
 620ce5ee-8823-4d69-b29c-1f7b9e810c70,way/1018343745,Wayne county country club,,course,,,active,,,,,,,,,,Monticello,KY,42633,US,36.8457117,-84.8564324,2026-10-11T15:12:24Z
-62374878-335e-47a1-af0d-6a39efe40548,way/613053471,Canewood Golf Course,,course,,,active,,,,,,https://canewoodgolf.com/,,,,Georgetown,KY,40324,US,38.2164571,-84.5886882,2026-10-27T16:40:56Z
+62374878-335e-47a1-af0d-6a39efe40548,way/613053471,Canewood Golf Course,,course,,,active,18,70,,,,https://canewoodgolf.com/,https://canewoodgolf.com/course-details/,,,Georgetown,KY,40324,US,38.2164571,-84.5886882,2027-01-01T08:47:59Z
 63859e60-6044-4bc7-9c72-0df56a1ff0a6,way/257415439,,,course,,,active,,,,,,,,,,,KY,,US,37.578859,-84.2766421,2026-10-11T13:30:12Z
 649861d2-f799-42b3-9f40-25b139743712,way/1320440349,,,course,,,active,18,72,,,,,,,,,KY,,US,37.016632,-86.4360377,2026-10-11T15:12:29Z
 64f8b13b-8be8-44ea-bd11-ee0a5b0e9e1a,way/221243957,,,course,,,active,,,,,,,,,,,KY,,US,36.9457632,-84.5946213,2026-10-11T13:30:07Z
@@ -108,7 +108,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 74bc9aef-0892-43d7-b306-3416f2bf8189,node/3181980743,Wayne county country club,,course,,,active,,,,,,,,,,Monticello,KY,42633,US,36.8457298,-84.8590994,2026-10-11T13:29:32Z
 751578e6-80ec-4c9d-89da-abe23e5f258d,relation/3959254,Crooked Creek Golf Club,,course,,,active,,,,,+1-606-877-1993,http://www.crookedcreekgolfky.com/,,,781 Crooked Creek Drive,London,KY,40744,US,37.0874944,-84.0299682,2026-10-11T15:12:35Z
 75652c2e-db5d-4f86-ab39-950d13e265c9,way/646105696,,,course,,,active,,,,,,,,,,,KY,,US,37.0952025,-84.1113398,2026-10-11T13:30:54Z
-75bcb3be-5754-461e-8022-b4ed297edc4d,way/277181323,Hickory Sticks Golf Club,,course,,,active,,,,,,https://www.hickorysticks.com/,,,,California,KY,41007,US,38.9575771,-84.3052211,2026-10-27T16:41:16Z
+75bcb3be-5754-461e-8022-b4ed297edc4d,way/277181323,Hickory Sticks Golf Club,,course,,,active,18,71,,,,https://www.hickorysticks.com/,https://www.hickorysticks.com/scorecard/,,,California,KY,41007,US,38.9575771,-84.3052211,2027-01-01T08:48:00Z
 764ffb8b-af97-4471-8b27-ac20dcf608d2,way/589292850,,,course,,,active,,,,,,,,,,,KY,,US,36.7462031,-86.2037507,2026-10-11T15:12:20Z
 76a2489e-2b49-4c64-ab4c-5c6d6266ed29,relation/3959251,Andover Golf & Country Club,,course,,,active,,,,,+1-859-263-3710,https://www.golfandover.com/,,,3450 Todds Road,Lexington,KY,40509,US,38.0022393,-84.4149721,2026-10-11T15:12:35Z
 76f2ad2e-df61-4c51-8c8a-a0fe735e0b04,way/1339896689,,,course,,,active,18,72,,,,,,,,,KY,,US,38.025633,-83.6298633,2026-10-11T15:12:29Z
@@ -147,7 +147,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 9cd82665-233f-4f9b-ab6d-0fe3dec922fa,way/461403547,Louisville Country Club,,course,,,active,18,72,,,+1-502-896-1721,https://www.loucc.net/,,,25 Mockingbird Valley Trail,Louisville,KY,40207,US,38.2777829,-85.6749336,2026-10-11T13:30:48Z
 9d0be2e3-3cfc-4eae-be83-fc7c2502312e,way/60141550,Glenmary Country Club,,course,,,active,,,,,,,,,,Louisville,KY,40291,US,38.1254139,-85.5696378,2026-10-11T15:11:55Z
 9d37ea59-2a50-4eb6-b79a-5df3895c0ba2,way/645145920,Benton Golf & Country Club,,course,,,active,,,,,,,,,,Benton,KY,42025,US,36.843318,-88.359122,2026-10-11T15:12:20Z
-9dd53019-6ea2-4af4-a25f-090a99c75096,way/1284214554,Houston Oaks Golf Course,,course,,,active,18,72,,,,https://houstonoaksgc.com/,,,555 Houston Oaks Drive,Paris,KY,40361,US,38.1770341,-84.2960932,2026-10-27T16:41:23Z
+9dd53019-6ea2-4af4-a25f-090a99c75096,way/1284214554,Houston Oaks Golf Course,,course,,,active,18,72,,,,https://houstonoaksgc.com/,https://houstonoaksgc.com/golf-course/,,555 Houston Oaks Drive,Paris,KY,40361,US,38.1770341,-84.2960932,2027-01-01T08:48:00Z
 9e6c6c2e-913a-486a-8202-48e4a83b689a,node/4525198042,Riverview Municipal Golf Course,,course,,,active,,,,,,,,,,Bowling Green,KY,42101,US,37.012178,-86.4615545,2026-10-11T13:29:32Z
 9ead1277-c00d-4a49-9105-623cb1bdf56d,node/4291817589,Sullivan's Par Three,,par3,,,active,18,54,,,,https://sullivansgolf.com/,https://sullivansgolf.com/course.html,,2107 Brinn Road,Murray,KY,42071,US,36.6384493,-88.3262352,2026-12-24T02:42:39Z
 9ead1277-c00d-4a49-9105-623cb1bdf56d,way/1576913160,Sullivan's Par Three,,par3,,,active,18,54,,,,https://sullivansgolf.com/,https://sullivansgolf.com/course.html,,2107 Brinn Road,Murray,KY,42071,US,36.6384493,-88.3262352,2026-12-24T02:42:39Z
@@ -163,7 +163,7 @@ a6f4ede8-556f-4dda-811d-74a406dc19b3,way/1011749417,Franklin Country Club,,cours
 a7c70971-c60d-4835-a6eb-32b862eb4730,way/297625187,The Woodford Club,,course,,,active,18,71,,,+1-859-495-2582,https://www.thewoodfordclub.com/,https://www.thewoodfordclub.com/golf,,3495 McCowans Ferry Road,Versailles,KY,40383,US,38.013279,-84.7716275,2026-11-20T08:45:36Z
 a82a0617-9772-445b-b826-9a71103fb72b,way/1101367849,Lakewood Country Club of Russell Springs,,course,,,active,,,,,,,,,,Russell Springs,KY,42642,US,37.0120664,-85.1196225,2026-10-11T15:06:36Z
 a88207ba-1ef3-416e-82ec-b5d650e33e5b,way/642939039,,,course,,,active,,,,,,,,,,,KY,,US,37.0220243,-88.3235708,2026-10-11T13:30:54Z
-a8fb6202-3f65-4ddd-8fdf-4e37304efc55,way/1193632486,The Crossings Golf Course,,course,,,active,18,71,,,+1-502-994-0812,https://www.facebook.com/playthecrossings,,,205 Letts Road,Brooks,KY,40109,US,38.0791475,-85.7216527,2026-10-11T15:12:27Z
+a8fb6202-3f65-4ddd-8fdf-4e37304efc55,way/1193632486,The Crossings Golf Course,,course,,,active,18,71,,,+1-502-994-0812,https://www.thecrossings.net/,,,205 Letts Road,Brooks,KY,40109,US,38.0791475,-85.7216527,2027-01-01T18:49:17Z
 aa5f834d-201c-42fe-aa29-7868cf0f2db4,way/170418636,City of Florence Golf Course,,course,,,active,18,58,,,,,,,,Florence,KY,41042,US,39.0076179,-84.6473299,2026-10-11T15:12:01Z
 aa7170ef-9d34-4905-9e68-23d5e579fffd,way/846456282,Hickman Country Club,,course,,,active,,,,,,,,,2779 State Route 125,Hickman,KY,42050,US,36.5457187,-89.1601792,2026-10-11T15:12:23Z
 aa89162b-edde-4c55-a174-b552195cdaec,way/60413779,Midland Trail Golf Club,,course,,,active,18,72,,,+1-502-245-0223,https://midlandtrailgc.com/,,,15360 Shelbyville Road,Louisville,KY,40245,US,38.2297003,-85.4757212,2026-10-11T15:11:55Z

@@ -12,7 +12,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 032f5df8-dc3d-4f76-8b50-474abe23c0a5,way/503582156,Krendale Golf Course,,course,,,active,,,,,+1 724-482-4065,http://krendalegolfcourse.com/,,,131 North Eberhart Road,Butler,PA,16001,US,40.8704757,-79.9615124,2026-10-11T13:30:51Z
 035a4f66-f463-4ab3-b8d0-1e83b73dc55b,relation/6123695,North Park Driving Range,,practice,,,active,,,,,,,,,,,PA,,US,40.5901706,-80.0160437,2026-10-11T15:12:36Z
 036b1e4a-14ec-4b39-bcc3-c063e6a647ba,node/11141834431,Duffer's Indoor Golf,,practice,,,active,,,,,,,,,247 Seneca Street,,PA,,US,41.4352256,-79.7085896,2026-10-11T15:05:59Z
-03cac62c-6a02-49af-94db-df2c2284148e,way/1422716211,,,course,,,active,,,,,,,,,,,PA,,US,41.1522186,-78.7018811,2026-10-11T15:12:29Z
 045b7e0c-0161-440e-bdea-0feb9c425098,way/288642388,Sweetwater Golf Course,,course,,,active,,,,,,,,,2554 Geryville Pike,Pennsburg,PA,18073,US,40.381335,-75.4656031,2026-10-11T15:12:07Z
 05671081-600e-4c7c-90c8-ab8e9fb87f7b,way/669611300,,,course,,,active,,,,,,,,,,,PA,,US,40.1487322,-75.2944856,2026-10-11T15:12:20Z
 05884cef-277b-4379-ae40-9ced54df47e1,way/1205883324,Norvelt Golf Club,,course,,,active,,,,,+1-724-423-5400,https://www.norveltgolfclub.com/,,,168 Holly Place,Mt. Pleasant,PA,15666,US,40.1961247,-79.4851674,2026-10-11T15:12:27Z
@@ -104,6 +103,7 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 28fc4ce6-713a-4830-afa0-e9fbe9c98082,way/679953237,Saint Martin's Golf Course,,course,,,active,9,35,,,,https://www.philacricket.com/club/scripts/custom/custom.asp?NS=PG&PAGECFG=COURSETOURV2&CID=742#/,,,,Philadelphia,PA,19118,US,40.065146,-75.214304,2026-10-11T15:12:20Z
 2bd09084-2f97-4015-96ca-98e48ee64c40,node/11226099749,Double Eagle Chip and Put,,course,,,active,,,,,,,,,,Morrisville,PA,19067,US,40.1995563,-74.7924178,2026-10-11T13:29:32Z
 2c19b8bc-9a9d-406e-b537-9167ffa10027,way/807609450,Oakview,,course,,,active,,,,,,,,,,Slippery Rock,PA,16057,US,41.0381302,-80.0154748,2026-10-11T15:12:21Z
+2c51a322-deab-4265-9910-7b79f812bd36,,Butler's Golf Course,,facility,,,active,,,,,,https://www.butlersgolf.com/,,,,Elizabeth,PA,15037,US,40.2653874,-79.8165867,2026-12-30T19:53:10Z
 2c6828c4-2c47-4c62-936f-2e6b8d4d744b,way/411853414,Cliff Park Inn Golf Course,,course,,,active,,,,,,,,,155 Cliff Park Road,Milford,PA,18337,US,41.3070513,-74.8289743,2026-10-11T13:30:44Z
 2ca2f9dd-d86c-4cba-b0ac-6a3e6241044b,way/368960569,Mt Hope Golf Course,,course,,,active,,,,,,https://mhgc.org,,,29790 State Route 27,Guys Mills,PA,16327,US,41.5970275,-79.9475277,2026-12-20T19:28:07Z
 2ce6856c-0fbd-470b-b841-915e202c36f3,way/234512019,,,course,,,active,,,,,,,,,,,PA,,US,40.0339371,-78.8528366,2026-10-11T15:12:03Z
@@ -146,8 +146,13 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 3c6a64e9-f614-43a3-877d-f043987e28e2,way/299132590,Highland Springs Golf Course,,course,,,active,18,72,,,+1-304-737-2201,https://www.highlandspringsgolf.com/,,,1600 Washington Pike,Wellsburg,PA,26070,US,40.2549439,-80.5199714,2026-10-11T15:12:10Z
 3c84db9b-a34e-43cd-867f-c2979896edf7,way/378971461,The Ridge Golf Club,,course,,,active,18,71,,,,https://ridgegolfclub.com/,,,10085 Peach Street,Waterford,PA,16441,US,42.0020315,-80.03059,2026-12-24T02:42:04Z
 3cda119b-6b31-47eb-8301-90395daf7985,way/1165950639,,,course,,,active,,,,,,,,,,,PA,,US,40.2554969,-75.9729937,2026-10-11T15:12:27Z
-3d406ae7-92b5-4dfa-a824-bdd8883098d4,way/1085610260,Treasure Lake - Gold Course,,course,,,active,,,,,,,,,,,PA,,US,41.1560118,-78.7101373,2026-12-24T18:20:08Z
-3d406ae7-92b5-4dfa-a824-bdd8883098d4,way/1593917796,Treasure Lake - Gold Course,,course,,,active,,,,,,,,,,,PA,,US,41.1560118,-78.7101373,2026-12-24T18:20:08Z
+3d406ae7-92b5-4dfa-a824-bdd8883098d4,way/1085610260,Treasure Lake - Gold Course,,course,,,active,18,72,,,,,,,,,PA,,US,41.1560118,-78.7101373,2026-12-30T19:53:10Z
+3d406ae7-92b5-4dfa-a824-bdd8883098d4,way/1593917796,Treasure Lake - Gold Course,,course,,,active,18,72,,,,,,,,,PA,,US,41.1560118,-78.7101373,2026-12-30T19:53:10Z
+3d406ae7-92b5-4dfa-a824-bdd8883098d4,way/1422510739,Treasure Lake - Gold Course,,course,,,active,18,72,,,,,,,,,PA,,US,41.1560118,-78.7101373,2026-12-30T19:53:10Z
+3d406ae7-92b5-4dfa-a824-bdd8883098d4,way/1422510740,Treasure Lake - Gold Course,,course,,,active,18,72,,,,,,,,,PA,,US,41.1560118,-78.7101373,2026-12-30T19:53:10Z
+3d406ae7-92b5-4dfa-a824-bdd8883098d4,way/1422510741,Treasure Lake - Gold Course,,course,,,active,18,72,,,,,,,,,PA,,US,41.1560118,-78.7101373,2026-12-30T19:53:10Z
+3d406ae7-92b5-4dfa-a824-bdd8883098d4,way/1422510743,Treasure Lake - Gold Course,,course,,,active,18,72,,,,,,,,,PA,,US,41.1560118,-78.7101373,2026-12-30T19:53:10Z
+3d406ae7-92b5-4dfa-a824-bdd8883098d4,way/1422716211,Treasure Lake - Gold Course,,course,,,active,18,72,,,,,,,,,PA,,US,41.1560118,-78.7101373,2026-12-30T19:53:10Z
 3dd1ad77-bc39-4334-a6b3-b54b6ba6c82e,node/4923137562,Wind Wizards Disc Golf,,disc,,,active,,,,,,,,,,,PA,,US,41.2305095,-76.7476694,2026-10-11T15:05:59Z
 3e002d6f-9c77-48d3-ae0f-79b87c9f7d70,way/424470322,,,course,,,active,,,,,,,,,,,PA,,US,40.2963633,-75.6204201,2026-10-11T15:06:28Z
 3e2affab-102d-405b-b542-72f4e1fc5fb4,way/365152697,Doylestown Country Club,,course,,,active,18,72,,,,https://doylestowncountryclub.com/,,,20 Country Club Lane,Doylestown,PA,18901,US,40.30718,-75.1183724,2026-11-21T17:57:30Z
@@ -229,7 +234,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 5d99e07f-5069-4349-9eb9-35cfd517947a,way/406116700,Lone Pine Country Club,,course,,,active,,,,,,,,,,Washington,PA,15301,US,40.1121953,-80.3002103,2026-12-24T02:42:04Z
 5dae8261-5c63-4c0a-b468-c299d0c2ca76,way/998616702,Stone Meadows Golf Course,,course,,,active,,,,,,https://www.stonemeadowsgolf.com/,,,,White Haven,PA,18661,US,41.168213,-75.6633037,2026-11-22T18:27:22Z
 5db4808c-76ce-4fee-9d31-692ee76f9794,way/308963689,Reading Country Club,,course,,,active,18,70,,,,https://readingcountryclub.com/,,,,Reading,PA,19606,US,40.3039464,-75.8507609,2026-12-24T02:42:01Z
-5e702a62-b5a8-421f-a3d6-cb1f32b5c048,way/1422510741,,,course,,,active,,,,,,,,,,,PA,,US,41.1569807,-78.7075567,2026-10-11T13:31:14Z
 5ec599df-73b2-4bf4-9684-2ffda4da6232,way/785254284,The Madison Club,,course,,,active,18,72,,,,https://www.themadisonclub.com/,,,519 Yukon Road,Madison,PA,15663,US,40.2337982,-79.6735019,2026-11-20T19:05:36Z
 603d9c17-b592-4663-88a7-42da4f7e8b57,way/137682402,Spring Mill Country Club,,course,,,active,18,72,,,,https://springmillcountryclub.com/,,,80 Jacksonville Road,Northampton Township,PA,18974,US,40.2080952,-75.0556001,2026-11-21T17:59:53Z
 609f8e68-b6dc-4eed-83a2-634bc8954a57,way/442779063,Deer Valley Golf Course,,course,,,active,18,72,,,,https://www.deervalleygc.com/,,,101 Stoudt Road,Hummelstown,PA,17036,US,40.2999138,-76.717163,2026-11-24T21:09:39Z
@@ -244,7 +248,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 63dd77af-481a-4560-b815-be110de978b0,way/735331051,Clayton Park Golf Course,,course,,,active,9,32,,,,,,,,Glen Mills,PA,19342,US,39.8620038,-75.4860062,2026-10-11T15:06:33Z
 6429396c-3a05-4750-a9c8-96bc87db12d5,way/73007811,Lawrence Park Golf Club,,course,,,active,18,72,,,,https://lawrenceparkgc.com/,,,3700 East Lake Road,Erie,PA,16511,US,42.1573816,-80.0255628,2026-11-22T18:29:37Z
 643a7186-3d54-4f37-bc6b-72fe6f483d89,,Mystic Rock,Nemacolin,course,9ebb857e-48e3-4532-84ac-3a14be70215d,,active,,,,,,,,,,Farmington,PA,15437,US,39.8026664,-79.5351158,2026-12-14T01:44:39Z
-64c15629-3b20-4d45-ab46-d5937788a32a,way/1422552487,,,course,,,active,,,,,,,,,,,PA,,US,41.1856285,-78.7382599,2026-10-11T15:12:29Z
 64ed4fe8-c90a-48ca-9c37-3c55f40ca528,way/935473833,Elk Valley Golf Course,,course,,,active,18,72,,,,https://www.elkvalleygc.com/,,,7085 Van Camp Road,Fairview,PA,16415,US,41.9792088,-80.2132692,2026-11-22T18:28:16Z
 655fc85d-56d2-438d-915d-47bc696b7adf,way/29472936,Rolling Green Golf Club,,course,,,active,18,71,,,,,,,,Springfield,PA,19064,US,39.9457405,-75.3368695,2026-10-11T15:11:49Z
 659daac9-de55-4cb5-98a0-922cea5520e8,way/284964227,Penn Oaks Golf Club,,course,,,active,,,,,,,,,,West Chester,PA,19382,US,39.9100914,-75.5620756,2026-10-11T15:12:07Z
@@ -277,8 +280,11 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 702af3a8-3add-4132-857d-14beff0084c2,way/72501985,Carroll Valley Golf Resort,,course,,,active,18,71,,,,,,,,Fairfield,PA,17320,US,39.7569867,-77.3781789,2026-10-11T15:11:55Z
 7031bd6f-4e6c-4027-b137-490a874db926,way/637978838,Clinton County Country Club,,course,,,active,,,,,,https://clintoncountryclub.com/,,,,Mill Hall,PA,17751,US,41.1182644,-77.4932193,2026-11-19T19:30:17Z
 707e5e47-98d1-44ae-b3ac-dff4bacf368e,relation/3963288,Treesdale Golf and Country Club,,course,,,active,,,,,+1 724-625-2220,https://www.clubcorp.com/Clubs/Treesdale-Golf-Country-Club,,,One Arnold Palmer Drive,Gibsonia,PA,15044,US,40.6746328,-80.0185854,2026-10-11T15:12:35Z
-71758e64-ee9e-48d9-b757-a3da6e3e1173,way/1422552495,Treasure Lake - Silver Course,,course,,,active,,,,,,,,,,,PA,,US,41.192689,-78.7333897,2026-12-24T18:13:51Z
-71758e64-ee9e-48d9-b757-a3da6e3e1173,way/1593835143,Treasure Lake - Silver Course,,course,,,active,,,,,,,,,,,PA,,US,41.192689,-78.7333897,2026-12-24T18:13:51Z
+71758e64-ee9e-48d9-b757-a3da6e3e1173,way/1422552495,Treasure Lake - Silver Course,,course,,,active,18,73,,,,,,,,,PA,,US,41.192689,-78.7333897,2026-12-30T19:53:10Z
+71758e64-ee9e-48d9-b757-a3da6e3e1173,way/1593835143,Treasure Lake - Silver Course,,course,,,active,18,73,,,,,,,,,PA,,US,41.192689,-78.7333897,2026-12-30T19:53:10Z
+71758e64-ee9e-48d9-b757-a3da6e3e1173,way/1422552486,Treasure Lake - Silver Course,,course,,,active,18,73,,,,,,,,,PA,,US,41.192689,-78.7333897,2026-12-30T19:53:10Z
+71758e64-ee9e-48d9-b757-a3da6e3e1173,way/1422552487,Treasure Lake - Silver Course,,course,,,active,18,73,,,,,,,,,PA,,US,41.192689,-78.7333897,2026-12-30T19:53:10Z
+71758e64-ee9e-48d9-b757-a3da6e3e1173,way/1422552494,Treasure Lake - Silver Course,,course,,,active,18,73,,,,,,,,,PA,,US,41.192689,-78.7333897,2026-12-30T19:53:10Z
 717d629c-3cf9-44d6-98a1-68c5e221d89b,way/1067007043,,,course,,,active,18,72,,,,,,,,,PA,,US,40.6776375,-75.7353262,2026-10-11T13:31:06Z
 71c6f6bc-7ac7-4a53-8354-e6719129ca02,way/225722011,Merion Golf Club West,,course,,,active,18,,,,,https://www.meriongolfclub.com/,,,,Haverford,PA,19041,US,39.9904488,-75.3336219,2026-11-23T22:34:54Z
 72394bef-b84f-426e-81b8-1ea1a4723e37,node/6919112260,Tower Golf,,course,,,active,,,,,,,,,,Washington,PA,15301,US,40.1885098,-80.2298479,2026-10-11T13:29:32Z
@@ -327,7 +333,6 @@ id,osm_id,name,club_name,kind,facility_id,type,status,holes_count,par,architect,
 83791f13-c706-471a-ab8f-46f8a08d4aa8,way/292021491,Kennett Square Golf and Country Club,,course,,,active,18,71,,,,,,,100 East Locust Lane,Kennett Square,PA,19348,US,39.8668056,-75.7105583,2026-10-11T13:30:16Z
 83f645f0-1719-4342-88f9-d74d607d0fd7,way/69962450,Sunnehanna Country Club,,course,,,active,18,70,,,,https://www.sunnehannacountryclub.com/,,,,Johnstown,PA,15905,US,40.3248165,-78.943975,2026-11-19T19:31:13Z
 84510aa2-f024-4386-b2b1-534761a5e524,way/432000321,,,course,,,active,,,,,,,,,,,PA,,US,41.0694405,-75.0660956,2026-10-11T15:12:15Z
-8470a8de-5d48-421d-86e5-0cdcb6f244b6,way/1422510739,,,course,,,active,,,,,,,,,,,PA,,US,41.1582528,-78.7040967,2026-10-11T15:12:29Z
 84e8ac9b-fb67-453e-9c84-3bbc6e480112,way/730052461,Wanango Country Club,,course,,,active,18,,,,+1 814-676-8133,https://www.wanangocountryclub.com,,,314 Chestnut Street,Reno,PA,16343,US,41.4139495,-79.7435547,2026-10-11T15:12:21Z
 85a8a1d2-902d-4aa1-aa54-881af6f5e005,relation/9881590,The Club at Nevillewood,,course,,,active,18,72,,,,,,,,Presto,PA,15142,US,40.3854099,-80.1227406,2026-10-11T15:12:38Z
 86203bdc-828c-424c-96fd-6b465a2b9ef4,way/867020860,Over Lake Golf Course,,course,,,active,18,70,,,,,,,10601 West Ridge Road,Girard,PA,16417,US,41.9851448,-80.3497568,2026-12-24T02:42:23Z
@@ -419,13 +424,11 @@ a67864b3-91d8-4caf-a5d0-6bcb0f43f71e,way/62119320,Brookside Country Club,,course
 a6c88289-1da3-429f-948e-3dc5f5f0e8a5,relation/3777072,Broad Run Golfer's Club,,course,,,active,18,71,,,,https://www.broadrungc.com/,,,,West Chester,PA,19382,US,39.9514044,-75.7086206,2026-11-22T18:30:55Z
 a6f4e465-b656-4f7b-b222-42f7c27f78e3,way/337111721,,,course,,,active,,,,,,,,,,,PA,,US,40.9979181,-76.0706387,2026-10-11T15:12:14Z
 a77de2a8-4433-4d31-a2cd-d269cab2f462,way/152720826,Radley Run Country Club,,course,,,active,,,,,,https://www.radleyruncountryclub.com/,,,1100 Country Club Road,Birmingham Township,PA,19382,US,39.9172977,-75.6233216,2026-10-11T15:12:00Z
-a85af27a-b523-4512-aa21-a18945b478b1,way/1422552494,,,course,,,active,,,,,,,,,,,PA,,US,41.1939383,-78.7309966,2026-10-11T15:12:29Z
 aa2900f7-af01-4c1f-86e2-21ceee69e732,way/830087521,Sinking Valley Country Club,,course,,,active,,,,,,https://www.sinkingvalley.com/,,,,Altoona,PA,16601,US,40.5968735,-78.273543,2026-11-20T19:04:08Z
 aa7d303f-920e-41c8-82bd-40aef3ecde63,way/555335001,Bellewood Country Club,,course,,,active,18,70,,,+1 610 718 9100,https://www.bellewoodgolf.com/,,,400 East Schuylkill Road,North Coventry,PA,19465,US,40.2305812,-75.6472184,2026-10-11T15:12:18Z
 ab18e844-5323-4ecb-af88-05187676c8ca,way/446746240,Indiana Country Club,,course,,,active,,,,,,https://indiana-countryclub.com/,,,,Indiana,PA,15701,US,40.6358966,-79.1303456,2026-11-23T22:37:46Z
 ab30f32a-29b5-43e2-abaa-0e6bb2d8eeaf,relation/10735354,Youghiogheny Country Club,,course,,,active,18,,,,,https://www.youghcc.com/Golf,,,1901 Greenock Buena Vista Road,McKeesport,PA,15135,US,40.3027668,-79.8159135,2026-12-20T19:28:48Z
 ab728889-bad2-4015-a1f0-0db4f2a7363b,way/485880727,Union League Golf Club,,course,,,active,,,,,,https://www.unionleague.org/,,,,Philadelphia,PA,19114,US,40.0659962,-74.9957979,2026-11-23T22:36:03Z
-ac8dd5a5-206d-4351-85c7-12018efe1908,way/1422510743,,,course,,,active,,,,,,,,,,,PA,,US,41.16004,-78.7078069,2026-10-11T15:12:29Z
 acebf86b-a763-4042-b417-ab11edcedb2f,way/205013552,Mountain View Golf Club,,course,,,active,18,71,,,,,,,,Gettysburg,PA,17325,US,39.8019364,-77.3580401,2026-10-11T15:12:03Z
 ad482ca6-9d57-4e14-97bd-ec6eb92dd836,relation/21460267,Saucon Valley Country Club,,facility,,,active,,,,,+1 610-758-7150,https://www.sauconvalleycc.org/,,,2050 Saucon Valley Road,Bethlehem,PA,18015,US,40.5548031,-75.3748116,2026-12-14T01:42:02Z
 ae8826ea-dd9f-4bf1-94e8-b74bb9cb1ac2,way/73025362,,,course,,,active,18,71,,,,,,,,,PA,,US,41.9481136,-79.6488218,2026-10-11T15:11:55Z
@@ -443,7 +446,6 @@ b1529ec5-dd97-4ded-831e-14f98b9a9a67,way/804451644,Fox Run Golf Course,,course,,
 b187e08b-ca8a-4666-bb48-b25aaf717103,relation/16860489,Greensburg Country Club,,course,,,active,18,70,,,+1-724-837-1810,https://www.greensburgcountryclub.golf/,,,309 Pleasant Valley Road,Jeannette,PA,15644,US,40.3201004,-79.5732056,2026-10-11T15:12:43Z
 b19a2f10-c54b-4f67-8b6d-50912fd501a7,way/692776015,Jericho National Golf Club,,course,,,active,18,71,,,,https://www.jerichonational.com/,,,,New Hope,PA,18938,US,40.307414,-74.9236837,2026-11-21T17:58:10Z
 b1d7eac9-d4d7-417a-8338-dae693d4e79d,way/1579586225,Castle Hills Golf Club,,course,,,active,18,72,,,,,,,,,PA,,US,41.0395759,-80.3653993,2026-12-24T02:42:39Z
-b24119e1-4466-42e7-ab96-f164571c18fe,way/1422552486,,,course,,,active,,,,,,,,,,,PA,,US,41.1871091,-78.7322075,2026-10-11T15:12:29Z
 b241fd38-0765-4900-bd13-d3af93f52fd4,way/1415475520,Berkleigh Golf Club,,course,,,active,18,72,,,,https://www.berkleighgolf.com/,,,14623 Kutztown Road,Kutztown,PA,19530,US,40.4970778,-75.8230918,2026-10-11T15:12:29Z
 b29396e7-8cd8-490e-80e7-d59797a4e497,way/625593459,Tyoga Country Club,,course,,,active,,,,,,https://tyogagolf.com/,,,,Wellsboro,PA,16901,US,41.7296512,-77.3396173,2026-12-24T02:42:17Z
 b2facf08-b741-4bb7-8895-a2f851c92e7d,way/727542876,Scott's Greens Golf Course,,course,,,active,9,33,,,,,,,455 Green Grove Road,Scott,PA,18447,US,41.5237889,-75.6120139,2026-12-24T02:42:19Z
@@ -497,7 +499,6 @@ c016e0fe-a976-4206-b1d5-398b3d320643,relation/14062785,White Deer County Golf Co
 c053548d-1551-4700-8f41-4444bc495a4f,way/115810261,Fox Hill Country Club,,course,,,active,,,,,,https://www.foxhillcountryclub.net/,,,,Pittston,PA,18643,US,41.3337957,-75.8114586,2026-11-21T18:01:14Z
 c1772640-03bb-447a-aa47-75dc3e37c2a4,way/469222348,,,course,,,active,,,,,,,,,,,PA,,US,40.5065386,-78.6302281,2026-10-11T13:30:48Z
 c1937643-6df0-4a9e-896f-4728cdb92f71,way/67539701,Pickering Valley Golf Course,,course,,,active,18,72,,,,,,,,Phoenixville,PA,19460,US,40.1006825,-75.5193357,2026-10-11T15:06:07Z
-c193f38e-a28c-4fde-b951-8c4d069c8e3b,way/1422510740,,,course,,,active,,,,,,,,,,,PA,,US,41.1552641,-78.7043649,2026-10-11T13:31:14Z
 c1b26b40-9222-429b-a77d-82818e97e91a,way/1363582890,,,course,,,active,,,,,,,,,,,PA,,US,39.9673035,-75.2648798,2026-10-11T15:12:29Z
 c20aaed8-aabe-4568-8a9c-78d4425aafb4,way/141910237,Green Valley Country Club,,course,,,active,18,72,,,,https://www.greenvalleycc.org/,,,,Plymouth Meeting,PA,19462,US,40.0934767,-75.2698491,2026-11-21T17:57:58Z
 c21423cf-e282-4e91-b582-5558d22468d5,way/387453116,,,course,,,active,,,,,,,,,,,PA,,US,41.0005472,-80.4425794,2026-10-11T15:12:14Z
@@ -540,7 +541,7 @@ d06c170e-63d5-4f07-9bf2-ca605cab8a5d,way/806654132,Orchard Ponds Golf Club,,cour
 d06f63d0-49e2-4863-b7cf-a370669d13f3,way/1079897592,Deer Trails Country Club,,course,,,active,,,,,,https://www.deertrailscc.com/,,,311 Engle Road,Industry,PA,15052,US,40.6662602,-80.4278164,2026-10-11T15:06:36Z
 d0937efd-3b5f-4d30-85f2-1e68ce05f344,way/789356804,Chartiers Country Club,,course,,,active,18,,,,,https://chartierscc.clubhouseonline-e3.com/,,,601 Baldwin Road,Pittsburgh,PA,15205,US,40.4340332,-80.099487,2026-11-23T22:36:51Z
 d1193e96-8d1e-48ff-bc33-7e4c5b9441b0,way/477181802,Blue Ridge Trail Golf Club,,course,,,active,,,,,+1-570-868-4653,https://www.blueridgetrail.com/,,,260 Country Club Drive,Mountain Top,PA,18707,US,41.1172393,-75.9721579,2026-10-11T15:12:17Z
-d19174b8-9ce4-41a3-b749-c52dfa9ca013,way/361816538,Butler's Golf Course,,course,,,active,,,,,,https://www.butlersgolf.com/,,,,Elizabeth,PA,15037,US,40.2653874,-79.8165867,2026-12-24T02:42:04Z
+d19174b8-9ce4-41a3-b749-c52dfa9ca013,way/361816538,Butler's Golf Course - Woodside,Butler's Golf Course,course,2c51a322-deab-4265-9910-7b79f812bd36,,active,,,,,,https://www.butlersgolf.com/,,,,Elizabeth,PA,15037,US,40.2653874,-79.8165867,2026-12-30T19:53:10Z
 d2047911-efb4-4bdc-beaf-e1c35d069bb7,way/680596629,,,course,,,active,,,,,,,,,,,PA,,US,41.4754793,-79.5018807,2026-10-11T15:12:20Z
 d247a87e-5c04-4e7e-a0d7-cb2e0f32cd6f,node/3840094556,,,practice,,,active,,,,,,,,,,,PA,,US,40.518772,-80.1525826,2026-10-11T15:05:59Z
 d24c35a3-c60f-4fb1-a4df-1f97696c2978,way/186995521,Nemacolin Country Club,,course,,,active,18,71,,,+1 724-632-3300,https://www.nemacolin.org/,,,Route 40 West,Beallsville,PA,15313,US,40.0579923,-80.0134915,2026-10-11T15:12:01Z
@@ -626,7 +627,7 @@ ef35f3e0-0905-48e1-8757-caed1e32f3e8,way/144667713,Corey Creek Golf Club,,course
 ef58e3ff-e91e-4b24-957b-ac9d451eaa02,way/680596630,,,course,,,active,,,,,,,,,,,PA,,US,41.4791989,-79.5016135,2026-10-11T15:12:20Z
 f0a88760-44fb-461d-a6f5-935ab234ee09,relation/14360477,Eagle Rock Championship Golf Course,,course,,,active,18,72,,,,,,,,Hazleton,PA,18202,US,40.925367,-76.1032785,2026-10-11T15:12:41Z
 f0c5903d-2937-415b-a4f6-c8a94a2877cf,way/1414460119,,,course,,,active,,,,,,,,,,,PA,,US,40.5991012,-79.0070155,2026-10-11T15:12:29Z
-f1660745-09d8-4564-b76b-db3e8f8ef8e6,way/1569269260,Butler's Golf Course - Lakeside,,course,,,active,,,,,,https://www.butlersgolf.com/,,,,,PA,,US,40.2632409,-79.8187959,2026-12-25T17:44:47Z
+f1660745-09d8-4564-b76b-db3e8f8ef8e6,way/1569269260,Butler's Golf Course - Lakeside,Butler's Golf Course,course,2c51a322-deab-4265-9910-7b79f812bd36,,active,,,,,,https://www.butlersgolf.com/,,,,,PA,,US,40.2632409,-79.8187959,2026-12-25T17:44:47Z
 f1dbea83-db5b-4fc5-8fff-33d1b38dcea9,relation/5597045,Wedgewood Golf Course,,course,,,active,,,,,+1-610-797-4551,https://www.wedge.distinctgolf.com/#,,,4875 Limeport Pike,Coopersburg,PA,18036,US,40.5425672,-75.4387998,2026-10-11T13:31:32Z
 f1e8ac36-0bcb-4e66-8de8-615511949786,way/267338268,Frosty Valley Country Club,,course,,,active,,,,,,https://frosty-valley.com/,,,1301 Bloom Road,Danville,PA,17821,US,40.9720203,-76.5735559,2026-11-21T18:01:17Z
 f2850b77-f2d4-47e1-a674-b8435e7caf03,way/126301303,Conley Golf Resort,,course,,,active,,,,,,https://conleyresort.com/,,,,Butler,PA,16002,US,40.7539055,-79.9278871,2026-11-23T22:37:00Z

@@ -5,7 +5,9 @@
 - [API documentation](https://loopdiaries.com/developers/docs)
 - [Python client](https://github.com/lukhed/yardage-hub-python) (`pip install yardage-hub`)
 - [Data coverage dashboard](https://lukeheide.com/sports/yardage-hub/coverage)
-- [Get help](#get-help): stuck, or found a bug?
+- [For coding agents](https://yardage-hub.lukhed.workers.dev/v1/agent-guide.md): the whole API in one file to give your agent
+- [Request an API feature](https://github.com/lukhed/yardage-hub-data/issues/new?template=api-request.yml) or [report a bug](https://github.com/lukhed/yardage-hub-data/issues/new?template=api-bug.yml)
+- [Get help](#get-help): stuck?
 
 yardage-hub is a **free golf course API** and open dataset: **16,000+ US courses**, free to use
 under the [Open Database License](#license). A [free key](https://loopdiaries.com/developers#key)
@@ -28,7 +30,11 @@ spreadsheet or load into anything.
 
 ## Get help
 
-Stuck, or found a bug in the API or the data?
+**Want the API to do something it can't?** [Request a feature](https://github.com/lukhed/yardage-hub-data/issues/new?template=api-request.yml).
+**Found a bug in it?** [Report it](https://github.com/lukhed/yardage-hub-data/issues/new?template=api-bug.yml).
+Both are public, so leave out your key and anything private.
+
+Stuck?
 
 1. **Start with the [API documentation](https://loopdiaries.com/developers/docs).** It covers
    keys, every endpoint, limits, and errors.
@@ -41,7 +47,7 @@ If it's about your key, send only its first few characters, never the whole key.
 
 ## How complete is the data
 
-Of **16,575 golf courses** in the 2026-12-28 snapshot, **63%** have a website, **43%** have their holes and pars, and **11%** have a scorecard. Every measure, by state and region, and how it's grown: the [coverage dashboard](https://lukeheide.com/sports/yardage-hub/coverage).
+Of **16,530 golf courses** in the 2027-01-01 snapshot, **63%** have a website, **43%** have their holes and pars, and **12%** have a scorecard. Every measure, by state and region, and how it's grown: the [coverage dashboard](https://lukeheide.com/sports/yardage-hub/coverage).
 
 ## Download
 
